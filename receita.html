@@ -1,0 +1,1218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rodada 2: negócios que já faturam lá fora · resumo visual</title>
+<meta name="description" content="Desta vez só entrou quem já fatura lá fora, com receita lida pela API de pagamento ou declarada com número.">
+<meta property="og:title" content="Rodada 2: negócios que já faturam lá fora">
+<meta property="og:description" content="Pesquisa de 23/12/2026 · 53 negócios com prova de receita em outro país · 56 linhas no ranking">
+<style>
+:root{--bg:#f6f5f2;--ink:#1d1d1f;--muted:#5f6368;--line:#e4e1da;--card:#fff;--accent:#0b6e4f;
+--a:#c2185b;--b:#1565c0;--c:#6a1b9a;--d:#2e7d32;--e:#00838f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--b)}
+header.hero{background:#13241d;color:#f3f1ea;padding:48px 20px 36px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.hero h1{font-size:clamp(28px,4.4vw,46px);line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+.hero .sub{color:#b9c7bf;margin:0 0 22px}
+.hero .lead p{font-size:clamp(17px,2vw,20px);max-width:880px;margin:0 0 10px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.facts li{background:#ffffff1a;border:1px solid #ffffff33;border-radius:999px;padding:6px 12px;font-size:14px}
+.note{font-size:13px;color:#b9c7bf;margin-top:14px}
+nav.top{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:18px;overflow-x:auto;padding:10px 20px;white-space:nowrap}
+nav.top a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+section.block{padding:36px 0 8px}
+h2{font-size:clamp(22px,3vw,30px);margin:0 0 6px;letter-spacing:-.01em}
+.intro{color:var(--muted);margin:0 0 20px;max-width:900px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card,.test{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.media{position:relative;aspect-ratio:4/3;background:#ddd}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.noimg{width:100%;height:100%;display:grid;place-items:center;color:#777;font-weight:700}
+.tag{position:absolute;left:10px;top:10px;color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px}
+.cat-a{background:var(--a)}.cat-b{background:var(--b)}.cat-c{background:var(--c)}.cat-d{background:var(--d)}.cat-e{background:var(--e)}
+.ribbon{position:absolute;right:10px;top:10px;background:#ffd54f;color:#3e2a00;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.score{background:var(--ink);color:#fff;font-weight:800;border-radius:8px;padding:2px 8px;font-size:15px}
+.conf{font-size:12px;font-weight:700;border-radius:999px;padding:3px 8px}
+.conf-hi{background:#dff3e6;color:#145a32}.conf-mid{background:#fff3cd;color:#6b4e00}.conf-midlo{background:#ffe3cc;color:#7a3300}.conf-lo{background:#fde0e0;color:#8a1c1c}
+.pid{font-size:12px;color:var(--muted);font-weight:600}
+.card h3,.test h3{font-size:18px;line-height:1.25;margin:2px 0 4px}
+dl{margin:0;display:grid;gap:2px}
+dt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-top:6px}
+dd{margin:0;font-size:14px}
+.lock{margin:2px 0 4px;background:#f1f7f4;border-left:4px solid var(--accent);padding:8px 10px;border-radius:6px;font-size:14px}
+.lock span{color:var(--muted)}
+.bars{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-top:10px;height:46px}
+.bar{position:relative;background:#f0eee9;border-radius:4px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.bar span{position:absolute;left:0;right:0;bottom:0;background:#9fbfb0}
+.bar b{position:relative;font-size:11px;padding-bottom:2px;color:#22332b}
+.tests{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.tests .test{border:2px solid #ffd54f}
+.cat{margin-top:26px}
+.cat-title{display:flex;align-items:center;gap:10px;font-size:20px;margin:0 0 12px}
+.cat-title small{color:var(--muted);font-weight:500;font-size:14px}
+.dot{width:14px;height:14px;border-radius:50%;display:inline-block}
+ul.disc{padding-left:18px;max-width:900px}ul.disc li{margin:0 0 10px}
+ul.weights{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px;max-width:900px}
+ul.weights li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px;display:flex;gap:8px}
+ul.weights li span{margin-left:auto;font-weight:800}
+footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
+</style>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Rodada 2: negócios que já faturam lá fora</h1>
+  <p class="sub">Pesquisa de 23/12/2026 · 53 negócios com prova de receita em outro país · 56 linhas no ranking</p>
+  <div class="lead"><p>Desta vez só entrou quem já fatura lá fora, com receita lida pela API de pagamento ou declarada com número.</p><p>A brecha está no anúncio, não no idioma: o líder ou um clone já tem ficha em português ou espanhol na loja, mas quase ninguém compra mídia no Brasil, no México ou na Espanha.</p><p>Três modelos estão vetados como descritos, por lei ou por termos de plataforma. Cada um tem uma versão que pode ser testada.</p></div>
+  <ul class="facts"><li>53 negócios com receita lá fora</li><li>15 com receita verificada por API</li><li>12 marcas-modelo com anúncios duráveis</li><li>3 vetos</li><li>3 testes de 14 dias</li></ul>
+  <p class="note">As imagens são simulações feitas por IA para ilustrar cada ideia; não são produtos reais. Toque em ♡ para curtir e filtre pela escala global em Ranking e filtros. O selo colorido é o veredito da checagem de lei e plataforma. O top 10 já tem o prompt para codar do zero; para as outras, curta e me peça.</p>
+  <p class="cross"><a href="index.html">← Ver a rodada 1 (42 ideias)</a></p>
+</div></header>
+<nav class="top"><div class="wrap">
+  <a href="#testes">3 testes primeiro</a><a href="#top10">Top 10</a><a href="#todas">Ranking e filtros</a><a href="#sairam">Vetos</a><a href="#regua">Como ler a nota</a><a href="index.html" class="nav-cross">← Rodada 1</a>
+</div></nav>
+<main class="wrap">
+  <section class="block" id="testes">
+    <h2>Os 3 testes para fazer primeiro</h2>
+    <p class="intro">Os limiares são experimentais e precisam ser recalibrados com os números das suas campanhas. O estêncil e o ranking dividem a mesma base web (quiz, paywall e checkout com Pix); o bloqueador precisa encomendar as etiquetas no primeiro dia.</p>
+    <div class="tests"><article class="test">
+  <div class="media"><img src="img2/K02.jpg" alt="Imagem simulada: Estêncil de tatuagem por IA para tatuadores" loading="lazy" width="960" height="720"></div>
+  <div class="body">
+    <span class="pid">K02</span>
+    <h3>Estêncil de tatuagem por IA</h3>
+    <dl>
+      <dt>Oferta</dt><dd>1 estêncil grátis; Hobby a R$ 29,90/mês; Pro a R$ 49,90/mês; anual de fundador a R$ 299. No México, MXN 199/mês.</dd>
+      <dt>Mídia</dt><dd>R$ 1.680 no BR (R$ 120/dia por 14 dias) e ~R$ 846 no MX, mais R$ 750 a 1.734 de UGC.</dd>
+      <dt>Continuar se</dt><dd>Custo por pagante até R$ 111 e pelo menos 15 pagantes em 14 dias.</dd>
+      <dt>Abandonar se</dt><dd>Estêncil grátis acima de R$ 20 ou menos de 5 pagantes, depois de 2 lotes de conceitos.</dd>
+    </dl>
+  </div>
+</article>
+<article class="test">
+  <div class="media"><img src="img2/K16.jpg" alt="Imagem simulada: Bloqueador físico de apps por NFC com app próprio" loading="lazy" width="960" height="720"></div>
+  <div class="body">
+    <span class="pid">K16</span>
+    <h3>Bloqueador físico de apps por NFC</h3>
+    <dl>
+      <dt>Oferta</dt><dd>Pré-venda de fundador a R$ 149 (cheio R$ 179); kit casal com 2 peças a R$ 249; frete incluso; 7 dias de arrependimento.</dd>
+      <dt>Mídia</dt><dd>R$ 1.500 de mídia (R$ 150/dia por 10 dias), mais 8 UGC (R$ 1.000 a 2.312).</dd>
+      <dt>Continuar se</dt><dd>Custo por pré-venda até R$ 110 (a margem) e pelo menos 30 pré-vendas.</dd>
+      <dt>Abandonar se</dt><dd>Custo por pré-venda acima de R$ 220 depois de 2 lotes, ou a Apple negar o acesso ao Screen Time.</dd>
+    </dl>
+  </div>
+</article>
+<article class="test">
+  <div class="media"><img src="img2/K08.jpg" alt="Imagem simulada: Ranking de força e ligas para academia em PT/ES" loading="lazy" width="960" height="720"></div>
+  <div class="body">
+    <span class="pid">K08</span>
+    <h3>Ranking de força e ligas para academia</h3>
+    <dl>
+      <dt>Oferta</dt><dd>Rank grátis numa calculadora web; pré-venda anual de fundador a R$ 89 (cheio R$ 119); liga da academia grátis para quem convidar 3 amigos.</dd>
+      <dt>Mídia</dt><dd>R$ 1.400 de mídia (R$ 100/dia por 14 dias), mais 6 UGC (R$ 750 a 1.734).</dd>
+      <dt>Continuar se</dt><dd>Custo por pré-venda até R$ 97 com pelo menos 25 pré-vendas, ou compartilhamento trazendo 30% dos ranks de graça.</dd>
+      <dt>Abandonar se</dt><dd>Custo por pré-venda acima de R$ 200 depois de 2 lotes.</dd>
+    </dl>
+  </div>
+</article></div>
+  </section>
+  <section class="block" id="top10">
+    <h2>Top 10</h2>
+    <p class="intro">Ordem pela nota de 0 a 100. A trava de CAC diz se a margem da primeira venda paga o custo de aquisição típico da Meta.</p>
+    <div class="grid"><article class="card">
+  <div class="media"><img src="img2/K08.jpg" alt="Imagem simulada: Ranking de força e ligas para academia em PT/ES" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span><span class="ribbon">Testar primeiro</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">71,0</span><span class="conf conf-mid">confiança média</span><span class="ver ver-verde" title="Veredito da checagem de lei e plataforma">verde: pode testar</span><span class="pid">K08</span></div>
+    <h3>Ranking de força e ligas para academia em PT/ES</h3>
+    <p class="lock"><b>#1</b> · Trava de CAC: No limite: LTV de R$ 129,89 no funil web; o custo por teste iniciado precisa ficar até R$ 27,93<br><span>Próximo passo: Testar já</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Praticantes de musculação de 18 a 34 anos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; ES; MX; AR; CO; PT</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual (web) + mensal · Liftoff US$ 3.99–14.99/mês ou US$ 39.99–79.99/ano; ~R$ 399/ano no BR</dd>
+      <dt>Prova principal</dt><dd>Liftoff 30º no top grossing de Saúde e Fitness dos EUA (RSS 23/12/2026); ~US$ 387 mil em 30 dias (TrendApps; estimativa de terceiro); 480 anúncios ativos com 105 dias e 0 no BR; 2931 avaliações no BR só em inglês <a href="https://trendapps.dev/app/ios/6448081563/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR no ranking de força sobre categoria (d); (d) MX pela Fitbod e pelo próprio Liftoff; (c) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 9/10"><span style="height:90%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K02.jpg" alt="Imagem simulada: Estêncil de tatuagem por IA para tatuadores" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span><span class="ribbon">Testar primeiro</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">70,1</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K02</span></div>
+    <h3>Estêncil de tatuagem por IA para tatuadores</h3>
+    <p class="lock"><b>#2</b> · Trava de CAC: Sim: margem de R$ 37,18/mês; com churn de 6%, LTV de R$ 619,67<br><span>Próximo passo: Testar já</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Tatuadores e estúdios de tatuagem</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Eslovênia → BR; MX; ES; AR; CO; PT</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal e anual · Stencil AI US$ 13.99/29.99/69.99 por mês; Tattoo Stencil Maker US$ 4.99/semana ou US$ 39.99/ano</dd>
+      <dt>Prova principal</dt><dd>Stencil AI com MRR de US$ 49531 e US$ 58574 em 30 dias; ~US$ 60 mil/mês desde julho; verificado por RevenueCat e Polar (TrustMRR 23/12/2026) <a href="https://trustmrr.com/startup/stencil-ai.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) líder já em PT/ES com 13 avaliações no BR; Meta (b) em BR, MX e ES; Play (c)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K19.jpg" alt="Imagem simulada: Caso de crime em episódios com suspeitos interrogáveis por IA" loading="lazy" width="960" height="720"><span class="tag cat-d">Jogos</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">69,3</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-verde" title="Veredito da checagem de lei e plataforma">verde: pode testar</span><span class="pid">K19</span></div>
+    <h3>Caso de crime em episódios com suspeitos interrogáveis por IA</h3>
+    <p class="lock"><b>#3</b> · Trava de CAC: Não no caso avulso (R$ 36,34 contra ~R$ 114); no limite com temporada de R$ 129<br><span>Próximo passo: Quarta opção: 100% digital, tíquete baixo</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Adultos de 25 a 45 anos; casais e grupos de amigos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → ES; MX; BR; AR; CO; PT</dd>
+      <dt>Como ganha</dt><dd>Caso avulso + temporada · Hunt A Killer US$ 29.99 por caso; Detective for a Day 29 €; Detective Codex US$ 16.99 por 4 casos</dd>
+      <dt>Prova principal</dt><dd>Hunt A Killer com US$ 27 mi em 2019 (Forbes) e US$ 200 mi acumulados até a venda em 2024 (Fortune); Detective for a Day na ES com anúncio de 482 dias <a href="https://fortune.com/2024/02/23/what-do-you-meme-relatable-murder-mystery-game-hunt-a-killer-acquisition" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR e MX; (d) ES em caixas; nenhum suspeito por IA com tração</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K01.jpg" alt="Imagem simulada: Treinador de boxe e muay thai pela câmera com IA" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,9</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K01</span></div>
+    <h3>Treinador de boxe e muay thai pela câmera com IA</h3>
+    <p class="lock"><b>#4</b> · Trava de CAC: No limite: LTV de R$ 89,01; o custo por teste precisa ficar até R$ 19,14<br><span>Próximo passo: Quinta opção: dezenas de clones com câmera</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que treinam luta em casa ou na academia</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; AR; CO</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual e mensal · Brawler US$ 5.99/mês ou US$ 29.99/ano; Corner Boxe R$ 17 vitalício</dd>
+      <dt>Prova principal</dt><dd>Brawler com MRR de US$ 33429 e US$ 62526 em novembro, verificado por RevenueCat (TrustMRR 23/12/2026); 41 anúncios com 111 dias só em US/GB/CA/AU <a href="https://trustmrr.com/startup/brawler.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d): líder já em PT/ES; BoxMaxxing 100 mil+ e JAB AI 50 mil+ no Play BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K03.jpg" alt="Imagem simulada: Simulado TCF/TEF Canadá com correção por IA e interface PT/ES" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,2</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K03</span></div>
+    <h3>Simulado TCF/TEF Canadá com correção por IA e interface PT/ES</h3>
+    <p class="lock"><b>#5</b> · Trava de CAC: Sim, se o preparo durar ~4 meses: LTV de R$ 188,72<br><span>Próximo passo: Público pequeno: testar com pouca verba</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Brasileiros, hispano-americanos e francófonos que querem imigrar ao Canadá</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Canadá → BR; MX; CO; ES; FR/EN para África e Magrebe</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal durante o preparo · TCF Canada Practice &amp; Tests US$ 9.99/semana ou US$ 19.99/mês; Packs Nabil US$ 14</dd>
+      <dt>Prova principal</dt><dd>FreeTCF com MRR de US$ 18902 verificado por RevenueCat, recuando desde setembro; 69500 convites de francês no Express Entry em 2026 (IRCC) <a href="https://trustmrr.com/startup/freetcf.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR (cursos; apps até 50 mil+); (b) MX; (a) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 9/10"><span style="height:90%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 6/10"><span style="height:60%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/R01.jpg" alt="Imagem simulada: Despertador com discursos motivacionais em PT/ES" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,2</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R01</span></div>
+    <h3>Despertador com discursos motivacionais em PT/ES</h3>
+    <p class="lock"><b>#6</b> · Trava de CAC: Não com instalação paga; o fosso do original é uma audiência no YouTube<br><span>Próximo passo: Não priorizar</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Jovens adultos em busca de motivação diária</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Canadá → BR; MX; ES; AR; CO</dd>
+      <dt>Como ganha</dt><dd>Assinatura semanal, mensal e anual · Mindset US$ 4.99/semana; US$ 9.99/mês; US$ 59.99/ano</dd>
+      <dt>Prova principal</dt><dd>Mindset com MRR de US$ 23975 verificado por RevenueCat (TrustMRR 23/12/2026); canal próprio no YouTube com mais de 1 bi de views <a href="https://trustmrr.com/startup/mindset-app.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a) nas lojas BR e MX (1 busca cada); YouTube grátis; teto C = 5</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K16.jpg" alt="Imagem simulada: Bloqueador físico de apps por NFC com app próprio" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span><span class="ribbon">Testar primeiro</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,1</span><span class="conf conf-mid">confiança média</span><span class="ver ver-verde" title="Veredito da checagem de lei e plataforma">verde: pode testar</span><span class="pid">K16</span></div>
+    <h3>Bloqueador físico de apps por NFC com app próprio</h3>
+    <p class="lock"><b>#7</b> · Trava de CAC: Quase: margem de R$ 110,18 contra ~R$ 114 de custo por compra mediano<br><span>Próximo passo: Testar já</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Jovens adultos, casais e famílias que querem usar menos o celular</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; PT; AR</dd>
+      <dt>Como ganha</dt><dd>Venda da peça + recompra (2ª peça e kit casal) · Brick US$ 59/129/159; Bloom US$ 39; Monk Tag 54.95 €</dd>
+      <dt>Prova principal</dt><dd>Brick com receita de multiple eight figures (Entrepreneur; só trecho) e 63947 avaliações nos EUA; Bloom com mais de 60 mil vendidos (Fortune) e anúncio de 266 dias; 0 anúncios no BR e no MX <a href="https://fortune.com/2026/02/13/analog-gen-z-phone-addiction-bloom-brick-app-blockers-dumb-phones-social-media/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a) BR no objeto; (b) MX; (c) ES pela Monk Tag; (d) em apps de software</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 10/10"><span style="height:100%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 10/10"><span style="height:100%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 6/10"><span style="height:60%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K10.jpg" alt="Imagem simulada: Lições interativas de raciocínio e matemática para adultos" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,1</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K10</span></div>
+    <h3>Lições interativas de raciocínio e matemática para adultos</h3>
+    <p class="lock"><b>#8</b> · Trava de CAC: Sim no anual web: margem de R$ 121,42 e LTV de R$ 161,89<br><span>Próximo passo: Landing em ES e MX com 3 lições grátis</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Adultos e profissionais que querem raciocinar melhor</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → ES; MX; CO; AR; BR</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual (web) · Brilliant US$ 24.99/mês; US$ 119.99–191.99/ano; infoprodutos BR de R$ 10 a 29.90</dd>
+      <dt>Prova principal</dt><dd>Brilliant com ~US$ 348 mil em 30 dias só no iOS (TrendApps; estimativa); anúncio de 244 dias entregando no BR, no MX e na ES; pedidos de espanhol nas avaliações do MX <a href="https://trendapps.dev/app/ios/913335252/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR por infoprodutos baratos e pelo Play; (c) MX e ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 10/10"><span style="height:100%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K06-S.jpg" alt="Imagem simulada: Copiloto de vagas com envio pelo usuário + simulador de entrevista por voz (sob condição do K06)" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,0</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K06-S</span></div>
+    <h3>Copiloto de vagas com envio pelo usuário + simulador de entrevista por voz (sob condição do K06)</h3>
+    <p class="lock"><b>#9</b> · Trava de CAC: No limite: margem de R$ 33,43/mês; com churn de 25%/mês, LTV de R$ 133,72<br><span>Próximo passo: Só como copiloto: quem envia é o usuário</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Quem procura emprego no BR e na América hispânica</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; CO; AR; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal ou passe de 7 dias · Final Round US$ 25+/mês; Tsenta abaixo de US$ 40; Wobo US$ 9.99/semana</dd>
+      <dt>Prova principal</dt><dd>Final Round AI de US$ 1 mi a US$ 10 mi de ARR (ARR.Club; estimativa); Tsenta ~US$ 3 mi anualizados (declarado); AIApply com anúncio de 211 dias inclusive no BR, no MX e na ES <a href="https://www.arr.club/final-round" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) AIApply e Huru em PT/ES; (d) portais no Play</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 4/10"><span style="height:40%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card">
+  <div class="media"><img src="img2/K18.jpg" alt="Imagem simulada: Assistente da família que transforma bilhete e mensagem em agenda (app próprio)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">66,8</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K18</span></div>
+    <h3>Assistente da família que transforma bilhete e mensagem em agenda (app próprio)</h3>
+    <p class="lock"><b>#10</b> · Trava de CAC: No limite: margem de R$ 81,60 a 93,50/ano; LTV de R$ 108,80<br><span>Próximo passo: App próprio, sem assistente de IA no WhatsApp</span></p>
+    <dl>
+      <dt>Para quem</dt><dd>Pais com filhos em idade escolar; casais que dividem a logística da casa</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; PT</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual · Skylight Plus US$ 79/ano; tela US$ 299.99</dd>
+      <dt>Prova principal</dt><dd>Skylight com US$ 75 mi de receita em 2021 (Forbes) e negócio que dobrou em 2026 (declarado); 956 anúncios de Natal só em US/CA/AU/GB <a href="https://finviz.com/news/397117/skylight-expands-credit-facility-to-75-million-to-help-families-share-the-load-through-every-stage-of-life" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c): Zapia grátis em PT/ES; FamilyWall 5 mi+; apps com IA de 0 a 16 avaliações</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article></div>
+  </section>
+  <section class="block" id="todas">
+    <h2>Ranking das 56 ideias</h2>
+    <p class="intro">Ordene pela nota geral, pela escala global ou por outro critério, filtre pela escala mínima e pela categoria, e curta as que você gostou. As curtidas ficam salvas neste navegador. O botão Copiar curtidas gera a lista com um link que abre a página com elas marcadas.</p>
+    <section class="cat" id="cat-a">
+  <h3 class="cat-title"><span class="dot cat-a"></span>A. Produtos uau e personalizados <small>6 ideias</small></h3>
+  <div class="grid"><article class="card" id="K16">
+  <div class="media"><img src="img2/K16.jpg" alt="Imagem simulada: Bloqueador físico de apps por NFC com app próprio" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span><span class="ribbon">Testar primeiro</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,1</span><span class="conf conf-mid">confiança média</span><span class="ver ver-verde" title="Veredito da checagem de lei e plataforma">verde: pode testar</span><span class="pid">K16</span></div>
+    <h3>Bloqueador físico de apps por NFC com app próprio</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Jovens adultos, casais e famílias que querem usar menos o celular</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; PT; AR</dd>
+      <dt>Como ganha</dt><dd>Venda da peça + recompra (2ª peça e kit casal) · Brick US$ 59/129/159; Bloom US$ 39; Monk Tag 54.95 €</dd>
+      <dt>Prova principal</dt><dd>Brick com receita de multiple eight figures (Entrepreneur; só trecho) e 63947 avaliações nos EUA; Bloom com mais de 60 mil vendidos (Fortune) e anúncio de 266 dias; 0 anúncios no BR e no MX <a href="https://fortune.com/2026/02/13/analog-gen-z-phone-addiction-bloom-brick-app-blockers-dumb-phones-social-media/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a) BR no objeto; (b) MX; (c) ES pela Monk Tag; (d) em apps de software</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 10/10"><span style="height:100%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 10/10"><span style="height:100%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 6/10"><span style="height:60%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K17">
+  <div class="media"><img src="img2/K17.jpg" alt="Imagem simulada: Mecânico no bolso: sensor OBD + app com IA e preço justo do reparo" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">59,1</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K17</span></div>
+    <h3>Mecânico no bolso: sensor OBD + app com IA e preço justo do reparo</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Motoristas com carro de 2010 em diante</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA; Alemanha → BR; MX; CO</dd>
+      <dt>Como ganha</dt><dd>Sensor + assinatura anual · FIXD sensor US$ 59.99; Premium US$ 5.85/mês no anual; Infocar PRO R$ 29.90/ano</dd>
+      <dt>Prova principal</dt><dd>FIXD com mais de 3 milhões de sensores (2 milhões na mesma página; declarado); Carly com 2 mi+ donos; FIXD com 164 anúncios na ES e anúncio de 104 dias <a href="https://www.fixd.com/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) ES; (c) BR na Meta e (d) no Play (Car Scanner 10 mi+)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R31">
+  <div class="media"><img src="img2/R31.jpg" alt="Imagem simulada: Kit de pintura feito da sua foto (por números ou com diamantes)" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">50,2</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R31</span></div>
+    <h3>Kit de pintura feito da sua foto (por números ou com diamantes)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que pintam por hobby</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA; França → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Avulso + recompra · Kits genéricos de R$ 65 a 150 no BR</dd>
+      <dt>Prova principal</dt><dd>Diamond Art Club com US$ 1.7–3.3 mi por mês contra ~US$ 2 mi por ano (estimativas conflitantes) <a href="https://www.copyfy.io/en/shops/diamondartclub.com" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR: vendedores estrangeiros e kits genéricos de R$ 65–150</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 4/10"><span style="height:40%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 4/10"><span style="height:40%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R32">
+  <div class="media"><img src="img2/R32.jpg" alt="Imagem simulada: Cerâmica em casa com aulas em vídeo" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">46,4</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R32</span></div>
+    <h3>Cerâmica em casa com aulas em vídeo</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos e casais em busca de hobby</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Kit + recompra de insumo · Sculpd kits US$ 65–75; argila extra US$ 18</dd>
+      <dt>Prova principal</dt><dd>Sculpd com 1 milhão de makers (declarado) contra ~US$ 40 mil por mês (Particl; estimativa) <a href="https://www.particl.com/company/sculpd" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>Não checada</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 3/10"><span style="height:30%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 3/10"><span style="height:30%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R30">
+  <div class="media"><img src="img2/R30.jpg" alt="Imagem simulada: Comedouro com câmera e IA que identifica aves" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">46,0</span><span class="conf conf-midlo">confiança média (prova); baixa (encaixe)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R30</span></div>
+    <h3>Comedouro com câmera e IA que identifica aves</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Quem gosta de aves e jardinagem</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Hardware + assinatura · Birdbuddy 2 US$ 199; Mini US$ 129</dd>
+      <dt>Prova principal</dt><dd>Bird Buddy com 350 mil comedouros vendidos (declarado) e ~US$ 10 mi em crowdfunding <a href="https://www.yahoo.com/news/smart-bird-feeders-gain-popularity-051416972.html" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR: Birdfy</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 10/10"><span style="height:100%"></span><b>D</b></div><div class="bar" title="Margem: 3/10"><span style="height:30%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 2/10"><span style="height:20%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 0/10"><span style="height:0%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R33">
+  <div class="media"><img src="img2/R33.jpg" alt="Imagem simulada: Modelos mecânicos de madeira" loading="lazy" width="960" height="720"><span class="tag cat-a">Produtos uau e personalizados</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">42,6</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R33</span></div>
+    <h3>Modelos mecânicos de madeira</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que montam modelos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Ucrânia → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Venda avulsa · Não verificado</dd>
+      <dt>Prova principal</dt><dd>Ugears com US$ 1.4 mi em 6 Kickstarters (declarado); receita não achada <a href="https://ugearsmodels.com/pages/about" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d)/(c) ES (El Corte Inglés)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 3/10"><span style="height:30%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 2/10"><span style="height:20%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 2/10"><span style="height:20%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article></div>
+</section>
+<section class="cat" id="cat-b">
+  <h3 class="cat-title"><span class="dot cat-b"></span>B. SaaS e ferramentas de IA <small>13 ideias</small></h3>
+  <div class="grid"><article class="card" id="K02">
+  <div class="media"><img src="img2/K02.jpg" alt="Imagem simulada: Estêncil de tatuagem por IA para tatuadores" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span><span class="ribbon">Testar primeiro</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">70,1</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K02</span></div>
+    <h3>Estêncil de tatuagem por IA para tatuadores</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Tatuadores e estúdios de tatuagem</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Eslovênia → BR; MX; ES; AR; CO; PT</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal e anual · Stencil AI US$ 13.99/29.99/69.99 por mês; Tattoo Stencil Maker US$ 4.99/semana ou US$ 39.99/ano</dd>
+      <dt>Prova principal</dt><dd>Stencil AI com MRR de US$ 49531 e US$ 58574 em 30 dias; ~US$ 60 mil/mês desde julho; verificado por RevenueCat e Polar (TrustMRR 23/12/2026) <a href="https://trustmrr.com/startup/stencil-ai.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) líder já em PT/ES com 13 avaliações no BR; Meta (b) em BR, MX e ES; Play (c)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K06-S">
+  <div class="media"><img src="img2/K06-S.jpg" alt="Imagem simulada: Copiloto de vagas com envio pelo usuário + simulador de entrevista por voz (sob condição do K06)" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,0</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K06-S</span></div>
+    <h3>Copiloto de vagas com envio pelo usuário + simulador de entrevista por voz (sob condição do K06)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Quem procura emprego no BR e na América hispânica</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; CO; AR; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal ou passe de 7 dias · Final Round US$ 25+/mês; Tsenta abaixo de US$ 40; Wobo US$ 9.99/semana</dd>
+      <dt>Prova principal</dt><dd>Final Round AI de US$ 1 mi a US$ 10 mi de ARR (ARR.Club; estimativa); Tsenta ~US$ 3 mi anualizados (declarado); AIApply com anúncio de 211 dias inclusive no BR, no MX e na ES <a href="https://www.arr.club/final-round" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) AIApply e Huru em PT/ES; (d) portais no Play</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 4/10"><span style="height:40%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R02">
+  <div class="media"><img src="img2/R02.jpg" alt="Imagem simulada: GEO/AEO: aparecer nas respostas das IAs (PME e e-commerce)" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">66,1</span><span class="conf conf-midlo">confiança média (receita); baixa (brecha)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R02</span></div>
+    <h3>GEO/AEO: aparecer nas respostas das IAs (PME e e-commerce)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>PMEs locais e e-commerces</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → MX; CO; AR; ES; BR</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal + serviço · AEO Engine US$ 1597–10000/mês; Gushwork a partir de US$ 800/mês; HubSpot AEO ~US$ 50/mês</dd>
+      <dt>Prova principal</dt><dd>AEO Engine com MRR de US$ 172203 e Rank Prompt com US$ 56305 verificados por Stripe (TrustMRR); GEO Metrics declara 3000 marcas na ES e na América Latina <a href="https://trustmrr.com/startup/rank-prompt.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) ES; (c)/(d) PT pela análise grátis da RD Station; sobrepõe C1-17</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 8/10"><span style="height:80%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K06">
+  <div class="media"><img src="img2/K06.jpg" alt="Imagem simulada: Agente que se candidata sozinho às vagas (vetado)" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">65,3</span><span class="conf conf-mid">confiança média</span><span class="ver ver-vermelho" title="Veredito da checagem de lei e plataforma">vermelho: vetado</span><span class="pid">K06</span></div>
+    <h3>Agente que se candidata sozinho às vagas (vetado)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Quem procura emprego</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · DirectRoles ~US$ 12 por assinatura a cada 30 dias</dd>
+      <dt>Prova principal</dt><dd>DirectRoles com US$ 24332 em 30 dias verificado por Whop (MRR contraditório); ApplyAll US$ 22 mil; Sprout ~US$ 250 mil de ARR (declarado) <a href="https://trustmrr.com/startup/directroles" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) AIApply em PT/ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 8/10"><span style="height:80%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 4/10"><span style="height:40%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 2/10"><span style="height:20%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K07">
+  <div class="media"><img src="img2/K07.jpg" alt="Imagem simulada: Copiloto de propostas para freelancers no 99Freelas e na Workana" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">63,6</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K07</span></div>
+    <h3>Copiloto de propostas para freelancers no 99Freelas e na Workana</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Freelancers do BR e da América hispânica</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; AR; CO; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal · GigRadar US$ 129–999/mês; curso Prisca Digital R$ 29.90–99</dd>
+      <dt>Prova principal</dt><dd>GigRadar com MRR de US$ 64390 e US$ 6.08 mi acumulados verificados por Stripe (TrustMRR); sem anúncios na Meta <a href="https://trustmrr.com/startup/gigradar" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR (só um curso de propostas com IA); (a) MX; (b) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 7/10"><span style="height:70%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R07">
+  <div class="media"><img src="img2/R07.jpg" alt="Imagem simulada: Crescimento no LinkedIn com IA" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">63,1</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R07</span></div>
+    <h3>Crescimento no LinkedIn com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Profissionais e criadores B2B</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>França; Índia → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal · Podawaa € 59–159/mês</dd>
+      <dt>Prova principal</dt><dd>Podawaa com MRR de US$ 56396 verificado por Stripe; Supergrow US$ 79479 (dado de 28/02/2026); HeyReach US$ 20 mi de ARR (declarado) <a href="https://trustmrr.com/startup/podawaa.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) MagicPost, RedactAI e Publer em PT</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 8/10"><span style="height:80%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 9/10"><span style="height:90%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 5/10"><span style="height:50%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 1/10"><span style="height:10%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R11">
+  <div class="media"><img src="img2/R11.jpg" alt="Imagem simulada: Confeitaria com IA: ficha técnica, preço e pedidos" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">62,8</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R11</span></div>
+    <h3>Confeitaria com IA: ficha técnica, preço e pedidos</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Confeiteiras que vendem doces</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Não informado (Flippa) → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal · Hipótese R$ 19.90–29.90/mês</dd>
+      <dt>Prova principal</dt><dd>App de confeitaria com IA com lucro de US$ 72–77 mil em 12 meses (Flippa; só trecho); o análogo atende amador <a href="https://flippa.com/13317216-profitable-ai-baking-ios-app-with-4-7-star-528-ratings-77k-ttm-net-profit-subscriptions-and-91k-2026-annualized-net" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR: 4 apps de custo com 2 a 57 avaliações e sem IA</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R10">
+  <div class="media"><img src="img2/R10.jpg" alt="Imagem simulada: Radar de produtos e anúncios para a América Latina (= P11 com prova nova)" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">61,2</span><span class="conf conf-midlo">confiança média (demanda); baixa (entrada)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R10</span></div>
+    <h3>Radar de produtos e anúncios para a América Latina (= P11 com prova nova)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>E-commerces, afiliados e gestores de tráfego</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>América Latina → BR; MX; CO; AR; CL</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal · ~US$ 18 por assinatura a cada 30 dias</dd>
+      <dt>Prova principal</dt><dd>Dropkiller com MRR de US$ 60179 e 2702 assinaturas verificados por Stripe (dado de 15/08/2026) <a href="https://trustmrr.com/startup/dropkiller" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d): o próprio Dropkiller e o BigSpy em PT</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 5/10"><span style="height:50%"></span><b>D</b></div><div class="bar" title="Margem: 5/10"><span style="height:50%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 10/10"><span style="height:100%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 9/10"><span style="height:90%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 2/10"><span style="height:20%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R15">
+  <div class="media"><img src="img2/R15.jpg" alt="Imagem simulada: Assistente de e-mail para profissionais" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">60,8</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R15</span></div>
+    <h3>Assistente de e-mail para profissionais</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Profissionais e equipes que atendem clientes por e-mail</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Reino Unido → ES; PT; MX; BR</dd>
+      <dt>Como ganha</dt><dd>Assinatura por usuário · Fyxer US$ 37/mês no anual ou US$ 49 no mensal</dd>
+      <dt>Prova principal</dt><dd>Fyxer com US$ 25 mi de ARR em 10 meses (declarado); US$ 35 mi em fev/2026 (Sacra; estimativa) <a href="https://uk.entrepreneur.com/entrepreneurs/uk100-start-ups-fyxer-ai" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) Gemini no Gmail; Copilot; GenMail em PT</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 8/10"><span style="height:80%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 3/10"><span style="height:30%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R05">
+  <div class="media"><img src="img2/R05.jpg" alt="Imagem simulada: Masterização e separação de faixas por IA para músicos" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">60,6</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R05</span></div>
+    <h3>Masterização e separação de faixas por IA para músicos</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Músicos independentes e produtores</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Turquia → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Ditto US$ 5 por faixa</dd>
+      <dt>Prova principal</dt><dd>SoundBoost.ai com ~US$ 46 mil em 30 dias e ~US$ 38 mil de MRR (declarado; Starter Story 09/12/2026) <a href="https://www.starterstory.com/stories/how-i-built-it-45k-month-ai-micro-saas" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) LANDR; Ditto; BandLab grátis</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 1/10"><span style="height:10%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R19">
+  <div class="media"><img src="img2/R19.jpg" alt="Imagem simulada: Assistente de IA para professores" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">54,6</span><span class="conf conf-mid">confiança média no (d)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R19</span></div>
+    <h3>Assistente de IA para professores</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Professores e escolas</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura e venda a escolas · Pilotos de US$ 1000 por escola</dd>
+      <dt>Prova principal</dt><dd>MagicSchool com US$ 44.9 mi de ARR contra ~US$ 3.7 mi por mês na mesma fonte (estimativa conflitante) <a href="https://www.openaitoolshub.org/ai-product-research/magicschool-ai" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR: Teachy com 3 mi+ de usuários</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 0/10"><span style="height:0%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R29">
+  <div class="media"><img src="img2/R29.jpg" alt="Imagem simulada: Apresentador de live por IA para vendedores (sobrepõe C2-29)" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">53,8</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R29</span></div>
+    <h3>Apresentador de live por IA para vendedores (sobrepõe C2-29)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Vendedores do TikTok Shop</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>China → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Assinatura ou por live · JD oferece de graça desde dez/2025</dd>
+      <dt>Prova principal</dt><dd>Avatares da Baidu venderam ~US$ 7.65 mi em mais de 6 horas numa live de 15/06/2025 (declarado) <a href="https://www.nbclosangeles.com/news/business/money-report/ai-humans-in-china-just-proved-they-are-better-influencers-it-only-took-a-duo-7-hours-to-rake-in-more-than-7-million/3727949/?os=v" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>Não classificável</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 2/10"><span style="height:20%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R16">
+  <div class="media"><img src="img2/R16.jpg" alt="Imagem simulada: Agente administrativo para psicólogos" loading="lazy" width="960" height="720"><span class="tag cat-b">SaaS e ferramentas de IA</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">47,6</span><span class="conf conf-hi">confiança alta no (d)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R16</span></div>
+    <h3>Agente administrativo para psicólogos</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Psicólogos e terapeutas</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Não divulgado</dd>
+      <dt>Prova principal</dt><dd>Klarify sem receita divulgada; de 6 mil a 12300 terapeutas (declarado) <a href="https://www.ycombinator.com/companies/klarify" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR: PsicoManager com 40 mil+ psicólogos e IA embutida</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 2/10"><span style="height:20%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 5/10"><span style="height:50%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 5/10"><span style="height:50%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 8/10"><span style="height:80%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 0/10"><span style="height:0%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 3/10"><span style="height:30%"></span><b>K</b></div></div>
+  </div>
+</article></div>
+</section>
+<section class="cat" id="cat-c">
+  <h3 class="cat-title"><span class="dot cat-c"></span>C. Apps mobile <small>26 ideias</small></h3>
+  <div class="grid"><article class="card" id="K08">
+  <div class="media"><img src="img2/K08.jpg" alt="Imagem simulada: Ranking de força e ligas para academia em PT/ES" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span><span class="ribbon">Testar primeiro</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">71,0</span><span class="conf conf-mid">confiança média</span><span class="ver ver-verde" title="Veredito da checagem de lei e plataforma">verde: pode testar</span><span class="pid">K08</span></div>
+    <h3>Ranking de força e ligas para academia em PT/ES</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Praticantes de musculação de 18 a 34 anos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; ES; MX; AR; CO; PT</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual (web) + mensal · Liftoff US$ 3.99–14.99/mês ou US$ 39.99–79.99/ano; ~R$ 399/ano no BR</dd>
+      <dt>Prova principal</dt><dd>Liftoff 30º no top grossing de Saúde e Fitness dos EUA (RSS 23/12/2026); ~US$ 387 mil em 30 dias (TrendApps; estimativa de terceiro); 480 anúncios ativos com 105 dias e 0 no BR; 2931 avaliações no BR só em inglês <a href="https://trendapps.dev/app/ios/6448081563/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR no ranking de força sobre categoria (d); (d) MX pela Fitbod e pelo próprio Liftoff; (c) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 9/10"><span style="height:90%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K01">
+  <div class="media"><img src="img2/K01.jpg" alt="Imagem simulada: Treinador de boxe e muay thai pela câmera com IA" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,9</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K01</span></div>
+    <h3>Treinador de boxe e muay thai pela câmera com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que treinam luta em casa ou na academia</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; AR; CO</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual e mensal · Brawler US$ 5.99/mês ou US$ 29.99/ano; Corner Boxe R$ 17 vitalício</dd>
+      <dt>Prova principal</dt><dd>Brawler com MRR de US$ 33429 e US$ 62526 em novembro, verificado por RevenueCat (TrustMRR 23/12/2026); 41 anúncios com 111 dias só em US/GB/CA/AU <a href="https://trustmrr.com/startup/brawler.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d): líder já em PT/ES; BoxMaxxing 100 mil+ e JAB AI 50 mil+ no Play BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K03">
+  <div class="media"><img src="img2/K03.jpg" alt="Imagem simulada: Simulado TCF/TEF Canadá com correção por IA e interface PT/ES" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,2</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K03</span></div>
+    <h3>Simulado TCF/TEF Canadá com correção por IA e interface PT/ES</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Brasileiros, hispano-americanos e francófonos que querem imigrar ao Canadá</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Canadá → BR; MX; CO; ES; FR/EN para África e Magrebe</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal durante o preparo · TCF Canada Practice &amp; Tests US$ 9.99/semana ou US$ 19.99/mês; Packs Nabil US$ 14</dd>
+      <dt>Prova principal</dt><dd>FreeTCF com MRR de US$ 18902 verificado por RevenueCat, recuando desde setembro; 69500 convites de francês no Express Entry em 2026 (IRCC) <a href="https://trustmrr.com/startup/freetcf.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR (cursos; apps até 50 mil+); (b) MX; (a) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 9/10"><span style="height:90%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 6/10"><span style="height:60%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R01">
+  <div class="media"><img src="img2/R01.jpg" alt="Imagem simulada: Despertador com discursos motivacionais em PT/ES" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,2</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R01</span></div>
+    <h3>Despertador com discursos motivacionais em PT/ES</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Jovens adultos em busca de motivação diária</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Canadá → BR; MX; ES; AR; CO</dd>
+      <dt>Como ganha</dt><dd>Assinatura semanal, mensal e anual · Mindset US$ 4.99/semana; US$ 9.99/mês; US$ 59.99/ano</dd>
+      <dt>Prova principal</dt><dd>Mindset com MRR de US$ 23975 verificado por RevenueCat (TrustMRR 23/12/2026); canal próprio no YouTube com mais de 1 bi de views <a href="https://trustmrr.com/startup/mindset-app.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a) nas lojas BR e MX (1 busca cada); YouTube grátis; teto C = 5</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K10">
+  <div class="media"><img src="img2/K10.jpg" alt="Imagem simulada: Lições interativas de raciocínio e matemática para adultos" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">67,1</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K10</span></div>
+    <h3>Lições interativas de raciocínio e matemática para adultos</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos e profissionais que querem raciocinar melhor</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → ES; MX; CO; AR; BR</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual (web) · Brilliant US$ 24.99/mês; US$ 119.99–191.99/ano; infoprodutos BR de R$ 10 a 29.90</dd>
+      <dt>Prova principal</dt><dd>Brilliant com ~US$ 348 mil em 30 dias só no iOS (TrendApps; estimativa); anúncio de 244 dias entregando no BR, no MX e na ES; pedidos de espanhol nas avaliações do MX <a href="https://trendapps.dev/app/ios/913335252/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR por infoprodutos baratos e pelo Play; (c) MX e ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 10/10"><span style="height:100%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K18">
+  <div class="media"><img src="img2/K18.jpg" alt="Imagem simulada: Assistente da família que transforma bilhete e mensagem em agenda (app próprio)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">66,8</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K18</span></div>
+    <h3>Assistente da família que transforma bilhete e mensagem em agenda (app próprio)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Pais com filhos em idade escolar; casais que dividem a logística da casa</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; PT</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual · Skylight Plus US$ 79/ano; tela US$ 299.99</dd>
+      <dt>Prova principal</dt><dd>Skylight com US$ 75 mi de receita em 2021 (Forbes) e negócio que dobrou em 2026 (declarado); 956 anúncios de Natal só em US/CA/AU/GB <a href="https://finviz.com/news/397117/skylight-expands-credit-facility-to-75-million-to-help-families-share-the-load-through-every-stage-of-life" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c): Zapia grátis em PT/ES; FamilyWall 5 mi+; apps com IA de 0 a 16 avaliações</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K05">
+  <div class="media"><img src="img2/K05.jpg" alt="Imagem simulada: Treinador de conversa e habilidades sociais com IA" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">66,7</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K05</span></div>
+    <h3>Treinador de conversa e habilidades sociais com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos tímidos ou que querem conversar melhor (anúncio 18+)</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; AR; CO</dd>
+      <dt>Como ganha</dt><dd>Assinatura anual e mensal · Escola do Carisma R$ 297 ou 12x R$ 29.70; hipótese R$ 29.90/mês ou R$ 149/ano</dd>
+      <dt>Prova principal</dt><dd>App de habilidades sociais à venda na Flippa com US$ 1.08 mi de receita e ~14 mil pagantes (só trecho); Smoothspeak com anúncio de 321 dias <a href="https://flippa.com/14217923-social-skills-app-for-ios-and-android-bite-sized-lessons-and-practice-scenarios-1-08m-revenue-361k-net-profit-14k-paying-subscribers" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d) BR: RIZZ 5 mi+ em PT no Play; (b)/(d) MX; (b) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R08">
+  <div class="media"><img src="img2/R08.jpg" alt="Imagem simulada: Estúdio de apps de nicho PT/ES-first (2 a 3 por trimestre)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">64,9</span><span class="conf conf-midlo">confiança média (padrão); baixa (nicho)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R08</span></div>
+    <h3>Estúdio de apps de nicho PT/ES-first (2 a 3 por trimestre)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Nichos de consumo com prova em inglês</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA; global → BR; MX; ES; AR; CO</dd>
+      <dt>Como ganha</dt><dd>Assinaturas de apps · Varia por nicho</dd>
+      <dt>Prova principal</dt><dd>App de câmera com US$ 35562 em 30 dias e app brasileiro com MRR de US$ 57462 verificados (TrustMRR); EF 97290 com lucro de US$ 287868 (selo EF) <a href="https://trustmrr.com/startup/stealth-02" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>Depende do nicho; teto C = 5; sobrepõe TT-3</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 5/10"><span style="height:50%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K11">
+  <div class="media"><img src="img2/K11.jpg" alt="Imagem simulada: Cardápio semanal dentro do orçamento com lista de mercado" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">64,6</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K11</span></div>
+    <h3>Cardápio semanal dentro do orçamento com lista de mercado</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Famílias que querem gastar menos no mercado</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA; Reino Unido → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal ou anual · Whipp US$ 7.99/mês ou US$ 39.99/ano; ReciMe US$ 6.99/mês</dd>
+      <dt>Prova principal</dt><dd>Whipp com ~US$ 280 mil em 30 dias (TrendApps; estimativa); 4 dos 16 primeiros em Food &amp; Drink nos EUA lançados em jun–jul/2026 <a href="https://trendapps.dev/app/ios/6778126199/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR (e-book de cardápio com anúncio de 338 dias; apps 1 mi+); (c)/(d) MX; (d) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K09">
+  <div class="media"><img src="img2/K09.jpg" alt="Imagem simulada: Valor da coleção de cartas colecionáveis em moeda local" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">64,0</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K09</span></div>
+    <h3>Valor da coleção de cartas colecionáveis em moeda local</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Colecionadores de Pokémon e TCG de 16 a 40 anos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES; AR</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Collectr Pro US$ 4.99/mês no anual ou US$ 7.99 no mensal</dd>
+      <dt>Prova principal</dt><dd>Collectr 5º em Reference no MX só em inglês (RSS) e ~US$ 691 mil em 30 dias (TrendApps; estimativa); Cardstock ~US$ 75 mil de MRR (declarado) <a href="https://trendapps.dev/app/ios/1603892248/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR (MonPrice 1 mi+ em PT); (c)/(d) MX; (b) ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K15">
+  <div class="media"><img src="img2/K15.jpg" alt="Imagem simulada: Scanner de alimentos e cosméticos para a América hispânica" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">62,9</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K15</span></div>
+    <h3>Scanner de alimentos e cosméticos para a América hispânica</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Consumidores atentos a rótulos no MX, CO, AR e CL</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>França → MX; CO; AR; CL</dd>
+      <dt>Como ganha</dt><dd>Premium anual · Yuka no Play MX de MXN 150 a 250; no BR de R$ 30 a 50</dd>
+      <dt>Prova principal</dt><dd>Yuka com receita de € 10283085 em 2025 (+62%) e lucro de € 4984859 (atestado de contador de 01/07/2026) <a href="https://yuka.io/wp-content/uploads/bilans/2025/bilan-yuka.pdf" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) MX na Meta, mas (d) no Play pelo próprio Yuka (10 mi+); (d) BR e ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 8/10"><span style="height:80%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 9/10"><span style="height:90%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R03">
+  <div class="media"><img src="img2/R03.jpg" alt="Imagem simulada: Busca reversa de imagem contra golpe do amor e perfil falso" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">62,9</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R03</span></div>
+    <h3>Busca reversa de imagem contra golpe do amor e perfil falso</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que usam apps de namoro e redes sociais</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura semanal, mensal, anual e vitalício · LensAI US$ 4.99/semana; US$ 12.99/mês; US$ 39.99/ano; US$ 59.99 vitalício</dd>
+      <dt>Prova principal</dt><dd>LensAI com MRR de US$ 41159 verificado pela App Store (TrustMRR); +12.5% em 30 dias <a href="https://trustmrr.com/startup/lensai-reverse-image-search.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d): LensAI já em PT no BR (178 avaliações); Google Lens grátis</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 8/10"><span style="height:80%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 2/10"><span style="height:20%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R09">
+  <div class="media"><img src="img2/R09.jpg" alt="Imagem simulada: App de jiu-jitsu feito no Brasil e vendido no mundo" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">62,9</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R09</span></div>
+    <h3>App de jiu-jitsu feito no Brasil e vendido no mundo</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Praticantes de jiu-jitsu</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Não informado (TrustMRR) → BR; EUA; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Hipótese US$ 7.99/mês ou US$ 59.99/ano</dd>
+      <dt>Prova principal</dt><dd>App de lutas com US$ 7527 em 30 dias (+65%) verificado por RevenueCat (TrustMRR) <a href="https://trustmrr.com/startup/hidden-business-90" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR (Jiu Jitsu App com 111 avaliações)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R06">
+  <div class="media"><img src="img2/R06.jpg" alt="Imagem simulada: Álbum de fotos do evento por QR" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">61,0</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R06</span></div>
+    <h3>Álbum de fotos do evento por QR</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Noivos e anfitriões de festas</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Não informado → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Por evento · Não informado</dd>
+      <dt>Prova principal</dt><dd>App anônimo com US$ 14621 em 30 dias verificado por RevenueCat (TrustMRR) <a href="https://trustmrr.com/startup/confidential-startup-93" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) WedShoots grátis; POV; 6+ entrantes</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 8/10"><span style="height:80%"></span><b>V</b></div><div class="bar" title="Recorrência: 3/10"><span style="height:30%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 1/10"><span style="height:10%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R13">
+  <div class="media"><img src="img2/R13.jpg" alt="Imagem simulada: Sons para foco e sono com IA" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">60,5</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R13</span></div>
+    <h3>Sons para foco e sono com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que querem dormir ou se concentrar</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · ~US$ 93 por assinante por ano</dd>
+      <dt>Prova principal</dt><dd>EF 96416 com receita de US$ 279857 e lucro de US$ 155164 (selo EF) <a href="https://empireflippers.com/listing/96416/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d): Anima com 3559 avaliações em PT/ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 5/10"><span style="height:50%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 2/10"><span style="height:20%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R17">
+  <div class="media"><img src="img2/R17.jpg" alt="Imagem simulada: Companheiro de GLP-1" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">59,9</span><span class="conf conf-hi">confiança alta no (d)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R17</span></div>
+    <h3>Companheiro de GLP-1</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Usuários de canetas de GLP-1</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Shotsy US$ 9.99–14.99/mês; US$ 39.99–59.99/ano</dd>
+      <dt>Prova principal</dt><dd>Shotsy com ~US$ 4.7 mi por ano (Trends.vc; reportado); outras estimativas de US$ 10 mil a 350 mil por mês <a href="https://trends.vc/opportunities/companies/shotsy" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR: Monju 29604 avaliações; OzemPro 19191</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 9/10"><span style="height:90%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 0/10"><span style="height:0%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 3/10"><span style="height:30%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K12-S">
+  <div class="media"><img src="img2/K12-S.jpg" alt="Imagem simulada: Desafio de hábito que cobra só na falha + cashback fixo pago pela marca (sob condição do K12)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">59,4</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K12-S</span></div>
+    <h3>Desafio de hábito que cobra só na falha + cashback fixo pago pela marca (sob condição do K12)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que querem cumprir metas; marcas D2C como pagantes</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Coreia do Sul; EUA → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Cobrança na falha + taxa de campanha da marca · Forfeit a partir de US$ 5.99/mês</dd>
+      <dt>Prova principal</dt><dd>Forfeit com 686 mil metas e US$ 8.7 mi em jogo (declarado); Challengers com ₩ 27.3 bi de receita em 2025 (declarado) <a href="https://forfeit.app/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a) nos três países; Chally 10 mil+ no Play BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 5/10"><span style="height:50%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 9/10"><span style="height:90%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R18">
+  <div class="media"><img src="img2/R18.jpg" alt="Imagem simulada: Sono do bebê com IA" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">59,1</span><span class="conf conf-hi">confiança alta no (d)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R18</span></div>
+    <h3>Sono do bebê com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Pais de bebês</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Huckleberry Premium US$ 14.99; plano de sono US$ 49.99</dd>
+      <dt>Prova principal</dt><dd>Huckleberry com estimativas de US$ 10 mil a 2 mi por mês (variação de 200 vezes); 5 mi+ de famílias (declarado) <a href="https://screensdesign.com/discover/apps/huckleberry-baby-child/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) Napper 3º em Saúde e Fitness no BR; Meu Bebê 31598 avaliações</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 0/10"><span style="height:0%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K12">
+  <div class="media"><img src="img2/K12.jpg" alt="Imagem simulada: Desafio com depósito e pote para quem cumpre (vetado)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">57,9</span><span class="conf conf-mid">confiança média</span><span class="ver ver-vermelho" title="Veredito da checagem de lei e plataforma">vermelho: vetado</span><span class="pid">K12</span></div>
+    <h3>Desafio com depósito e pote para quem cumpre (vetado)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que querem cumprir metas</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Coreia do Sul; EUA → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Inscrição com pote + taxa de 10 a 25% · DietBet taxa de 10 a 25% do pote</dd>
+      <dt>Prova principal</dt><dd>Challengers com ₩ 27.3 bi de receita em 2025 (declarado à MTN); StepBet e DietBet com 20 a 24 mil avaliações nos EUA <a href="https://news.mtn.co.kr/news-detail/2026062214005670349" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 5/10"><span style="height:50%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 9/10"><span style="height:90%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 2/10"><span style="height:20%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R22">
+  <div class="media"><img src="img2/R22.jpg" alt="Imagem simulada: Acompanhamento de SOP (síndrome dos ovários policísticos)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">57,9</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R22</span></div>
+    <h3>Acompanhamento de SOP (síndrome dos ovários policísticos)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Mulheres com SOP (anúncio 18+)</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Assinatura · PCOS Pal US$ 19.99/mês; US$ 69.99/ano</dd>
+      <dt>Prova principal</dt><dd>PCOS Pal com ~US$ 87.8 mil em 30 dias (TrendApps; estimativa); 10º em Medical nos EUA <a href="https://trendapps.dev/app/ios/6474100020/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) apps com 0 a 4 avaliações no BR e no MX</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 5/10"><span style="height:50%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 3/10"><span style="height:30%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R21">
+  <div class="media"><img src="img2/R21.jpg" alt="Imagem simulada: Microaprendizado visual (psicologia, filosofia, livros)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">57,5</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R21</span></div>
+    <h3>Microaprendizado visual (psicologia, filosofia, livros)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que querem aprender em minutos por dia</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → MX; ES; BR</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Imprint US$ 15.99/mês; US$ 29.99–99.99/ano</dd>
+      <dt>Prova principal</dt><dd>Imprint com ~US$ 190 mil em 30 dias (TrendApps; estimativa); pedidos de espanhol no MX <a href="https://trendapps.dev/app/ios/1482780647/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) Blinkist; Headway; Nibble em PT/ES</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 6/10"><span style="height:60%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R20">
+  <div class="media"><img src="img2/R20.jpg" alt="Imagem simulada: Programas de força guiados por treinador" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">57,4</span><span class="conf conf-lo">confiança baixa (brecha)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R20</span></div>
+    <h3>Programas de força guiados por treinador</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos que treinam força</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Ladder US$ 29.99–49.99/mês; US$ 179.99–479.99/ano</dd>
+      <dt>Prova principal</dt><dd>Ladder 1º no top grossing de Saúde e Fitness dos EUA; ~US$ 5.5–7.3 mi por mês (estimativas) <a href="https://trendapps.dev/app/ios/1502936453/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) FIT by You no MX; The Ginger Club na ES; Befit no BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 5/10"><span style="height:50%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 5/10"><span style="height:50%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 8/10"><span style="height:80%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R27">
+  <div class="media"><img src="img2/R27.jpg" alt="Imagem simulada: Coach financeiro com IA só por assinatura (México primeiro)" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">57,0</span><span class="conf conf-midlo">confiança média (MX); baixa (BR)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R27</span></div>
+    <h3>Coach financeiro com IA só por assinatura (México primeiro)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Jovens adultos com dinheiro curto no fim do mês</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Reino Unido → MX; CO</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Não verificado</dd>
+      <dt>Prova principal</dt><dd>Cleo com US$ 254.1 mi de receita em 2025 (Sacra; estimativa) e ARR de US$ 250 mi (declarado); 61.7% vem de adiantamento de salário <a href="https://sacra.com/c/cleo" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) MX (Kebo com 335 avaliações); (c)/(d) BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 6/10"><span style="height:60%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 3/10"><span style="height:30%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R23">
+  <div class="media"><img src="img2/R23.jpg" alt="Imagem simulada: Previsão e coach de pesca com IA" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">56,6</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R23</span></div>
+    <h3>Previsão e coach de pesca com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Pescadores amadores</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Fish AI US$ 9.99–12.99/mês; US$ 19.99–79.99/ano</dd>
+      <dt>Prova principal</dt><dd>Fish AI com ~US$ 100 mil em 30 dias (TrendApps; estimativa); 27725 avaliações nos EUA <a href="https://trendapps.dev/app/ios/6740141927/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d) Fishing Points com 10258 avaliações no BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 2/10"><span style="height:20%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R04">
+  <div class="media"><img src="img2/R04.jpg" alt="Imagem simulada: Coach de recuperação e sono com dados do relógio" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">55,6</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R04</span></div>
+    <h3>Coach de recuperação e sono com dados do relógio</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Usuários de relógio inteligente</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Não informado (à venda no TrustMRR) → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Não verificado</dd>
+      <dt>Prova principal</dt><dd>Livity com MRR de US$ 111009 verificado por RevenueCat, caindo desde agosto; outra página livity mostra US$ 2775 e nenhuma assinatura <a href="https://trustmrr.com/startup/stealth-venture-15.md" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c)/(d) líder já em 27 idiomas</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 6/10"><span style="height:60%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 2/10"><span style="height:20%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R24">
+  <div class="media"><img src="img2/R24.jpg" alt="Imagem simulada: Planejador colaborativo de viagem" loading="lazy" width="960" height="720"><span class="tag cat-c">Apps mobile</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">54,0</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R24</span></div>
+    <h3>Planejador colaborativo de viagem</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Viajantes em grupo</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura · Wanderlog US$ 5.99–16.99/mês; US$ 31.99–59.99/ano</dd>
+      <dt>Prova principal</dt><dd>Wanderlog com ~US$ 324 mil em 30 dias (TrendApps; estimativa); 7º em Travel nos EUA <a href="https://trendapps.dev/app/ios/1476732439/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR: Roterin 4969; Tripsy 3176; ChatGPT grátis</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 4/10"><span style="height:40%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 3/10"><span style="height:30%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 2/10"><span style="height:20%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article></div>
+</section>
+<section class="cat" id="cat-d">
+  <h3 class="cat-title"><span class="dot cat-d"></span>D. Jogos <small>2 ideias</small></h3>
+  <div class="grid"><article class="card" id="K19">
+  <div class="media"><img src="img2/K19.jpg" alt="Imagem simulada: Caso de crime em episódios com suspeitos interrogáveis por IA" loading="lazy" width="960" height="720"><span class="tag cat-d">Jogos</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">69,3</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-verde" title="Veredito da checagem de lei e plataforma">verde: pode testar</span><span class="pid">K19</span></div>
+    <h3>Caso de crime em episódios com suspeitos interrogáveis por IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos de 25 a 45 anos; casais e grupos de amigos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → ES; MX; BR; AR; CO; PT</dd>
+      <dt>Como ganha</dt><dd>Caso avulso + temporada · Hunt A Killer US$ 29.99 por caso; Detective for a Day 29 €; Detective Codex US$ 16.99 por 4 casos</dd>
+      <dt>Prova principal</dt><dd>Hunt A Killer com US$ 27 mi em 2019 (Forbes) e US$ 200 mi acumulados até a venda em 2024 (Fortune); Detective for a Day na ES com anúncio de 482 dias <a href="https://fortune.com/2024/02/23/what-do-you-meme-relatable-murder-mystery-game-hunt-a-killer-acquisition" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR e MX; (d) ES em caixas; nenhum suspeito por IA com tração</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 9/10"><span style="height:90%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R34">
+  <div class="media"><img src="img2/R34.jpg" alt="Imagem simulada: Caça ao tesouro urbana por app" loading="lazy" width="960" height="720"><span class="tag cat-d">Jogos</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">54,6</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R34</span></div>
+    <h3>Caça ao tesouro urbana por app</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Casais, amigos e equipes</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Avulso por evento · Não verificado</dd>
+      <dt>Prova principal</dt><dd>Let's Roam com ~US$ 5.3 mi por ano contra US$ 10–25 mi (estimativas conflitantes) <a href="https://www.zoominfo.com/c/lets-roam/451130996" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR: apps com 0 a 3 avaliações</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 8/10"><span style="height:80%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 3/10"><span style="height:30%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article></div>
+</section>
+<section class="cat" id="cat-e">
+  <h3 class="cat-title"><span class="dot cat-e"></span>E. Outras: marketplace, serviço e conteúdo <small>9 ideias</small></h3>
+  <div class="grid"><article class="card" id="K04">
+  <div class="media"><img src="img2/K04.jpg" alt="Imagem simulada: Vídeos de IA em massa para canal sem rosto (vetado)" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">65,0</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-vermelho" title="Veredito da checagem de lei e plataforma">vermelho: vetado</span><span class="pid">K04</span></div>
+    <h3>Vídeos de IA em massa para canal sem rosto (vetado)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Quem quer montar canal sem rosto no YouTube</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA; Espanha → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal · White Glove US$ 54–354/mês; Fábrica de Canais R$ 297/ano</dd>
+      <dt>Prova principal</dt><dd>White Glove Content com US$ 42026 em 30 dias verificado por Stripe; Gomotion com MRR de US$ 53995; Vid.AI com US$ 43 mil em 30 dias <a href="https://trustmrr.com/startup/white-glove-content" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) em cursos e ferramentas (≈482 anúncios de canal dark no BR); (b) no feito para você</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 9/10"><span style="height:90%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 7/10"><span style="height:70%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 2/10"><span style="height:20%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R12">
+  <div class="media"><img src="img2/R12.jpg" alt="Imagem simulada: Idioma com prazo e exame (ex.: alemão B1 para profissionais de saúde) com IA" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">63,2</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R12</span></div>
+    <h3>Idioma com prazo e exame (ex.: alemão B1 para profissionais de saúde) com IA</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Profissionais que precisam de certificado de idioma para emigrar</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Europa → BR; MX; CO; AR</dd>
+      <dt>Como ganha</dt><dd>Assinatura · EF 88253 ~US$ 82 por assinante por ano</dd>
+      <dt>Prova principal</dt><dd>EF 88253 com lucro de US$ 71198 sobre US$ 73483 de receita (97%; selo EF); app de árabe com US$ 1.93 mi (Flippa; só trecho) <a href="https://empireflippers.com/listing/88253/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) nos idiomas populares; nichos não checados</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 9/10"><span style="height:90%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 7/10"><span style="height:70%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 6/10"><span style="height:60%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 7/10"><span style="height:70%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K14">
+  <div class="media"><img src="img2/K14.jpg" alt="Imagem simulada: Mensagens do ídolo por assinatura com artistas latinos" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">62,1</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K14</span></div>
+    <h3>Mensagens do ídolo por assinatura com artistas latinos</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Fãs de artistas, atletas e influenciadores latinos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Coreia do Sul → BR; MX; CO; AR</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal com repasse ao artista · Bubble ₩ 4500 → ₩ 5000 por mês no app</dd>
+      <dt>Prova principal</dt><dd>DearU (Bubble) com receita de ₩ 22.8 bi e lucro operacional de ₩ 9.2 bi no 3º tri/2026 (declarado); 108 mil assinantes no Japão <a href="https://sports.khan.co.kr/en/article/202611261241007" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a) nos três países, fora os apps de K-pop da própria DearU</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 5/10"><span style="height:50%"></span><b>M</b></div><div class="bar" title="Escala internacional: 5/10"><span style="height:50%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 4/10"><span style="height:40%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 5/10"><span style="height:50%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 8/10"><span style="height:80%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K13">
+  <div class="media"><img src="img2/K13.jpg" alt="Imagem simulada: Editora com IA: tradução, audiolivro e distribuição para autores" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">61,6</span><span class="conf conf-mid">confiança média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K13</span></div>
+    <h3>Editora com IA: tradução, audiolivro e distribuição para autores</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Autores, profissionais liberais e consultores que querem publicar</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Israel → BR; MX; ES; PT</dd>
+      <dt>Como ganha</dt><dd>Pacote por livro · Spines US$ 3000–20000; Clube de Autores audiobook R$ 699 e tradução R$ 399</dd>
+      <dt>Prova principal</dt><dd>Spines com US$ 50 mi de run-rate e US$ 64 mi captados (declarado à Fortune em 09/11/2026); 615 anúncios com 218 dias <a href="https://fortune.com/2026/11/09/publisher-spines-raises-64-million-in-new-funding-to-accelerate-effort-to-automate-book-publishing-with-ai-agents/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) BR (Clube de Autores e UICLAP); (d) ES; (c) MX</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 7/10"><span style="height:70%"></span><b>M</b></div><div class="bar" title="Escala internacional: 8/10"><span style="height:80%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 8/10"><span style="height:80%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 3/10"><span style="height:30%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 4/10"><span style="height:40%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="K04-S">
+  <div class="media"><img src="img2/K04-S.jpg" alt="Imagem simulada: Estúdio de vídeo original com roteiro e edição humanos (sob condição do K04)" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">60,5</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">K04-S</span></div>
+    <h3>Estúdio de vídeo original com roteiro e edição humanos (sob condição do K04)</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Criadores e marcas com canal no YouTube</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Assinatura mensal · White Glove US$ 54–354/mês; Workana ~R$ 50–60 por vídeo</dd>
+      <dt>Prova principal</dt><dd>White Glove Content com US$ 42026 em 30 dias verificado por Stripe (TrustMRR) <a href="https://trustmrr.com/startup/white-glove-content" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) no feito para você; (d) no freelancer barato (Workana)</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 5/10"><span style="height:50%"></span><b>M</b></div><div class="bar" title="Escala internacional: 7/10"><span style="height:70%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 6/10"><span style="height:60%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 6/10"><span style="height:60%"></span><b>V</b></div><div class="bar" title="Recorrência: 7/10"><span style="height:70%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 5/10"><span style="height:50%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R14">
+  <div class="media"><img src="img2/R14.jpg" alt="Imagem simulada: Produtos digitais, templates e overlays" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">56,5</span><span class="conf conf-mid">confiança média (veredito)</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R14</span></div>
+    <h3>Produtos digitais, templates e overlays</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Criadores e streamers</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>EUA → BR; MX; ES</dd>
+      <dt>Como ganha</dt><dd>Avulso e clube · EF 96846 produtos de US$ 5 a 69</dd>
+      <dt>Prova principal</dt><dd>EF 96846 com lucro de US$ 56154 sobre US$ 69707 (81%; selo EF); PDF Vault com US$ 7.1 mil em 30 dias <a href="https://empireflippers.com/listing/96846/" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(d) overlays em ES e PT-BR</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 6/10"><span style="height:60%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 6/10"><span style="height:60%"></span><b>D</b></div><div class="bar" title="Margem: 9/10"><span style="height:90%"></span><b>M</b></div><div class="bar" title="Escala internacional: 6/10"><span style="height:60%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 4/10"><span style="height:40%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 8/10"><span style="height:80%"></span><b>V</b></div><div class="bar" title="Recorrência: 4/10"><span style="height:40%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 1/10"><span style="height:10%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 6/10"><span style="height:60%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R28">
+  <div class="media"><img src="img2/R28.jpg" alt="Imagem simulada: Viagens em grupo por faixa de idade com líder" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">49,0</span><span class="conf conf-midlo">confiança média-baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R28</span></div>
+    <h3>Viagens em grupo por faixa de idade com líder</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Adultos de 25 a 40 anos</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Itália → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Pacote de viagem · WeRoad US$ 576–1901 por viagem</dd>
+      <dt>Prova principal</dt><dd>WeRoad com € 130 mi de receita em 2025 e ~110 mil viajantes (declarado) <a href="https://travelmole.com/news/weroad-hails-record-revenue" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(b) BR e MX; (d) ES pelo próprio WeRoad</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 7/10"><span style="height:70%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 3/10"><span style="height:30%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 3/10"><span style="height:30%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 3/10"><span style="height:30%"></span><b>V</b></div><div class="bar" title="Recorrência: 4/10"><span style="height:40%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R25">
+  <div class="media"><img src="img2/R25.jpg" alt="Imagem simulada: Cashback de supermercado pago por marcas" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">47,4</span><span class="conf conf-midlo">confiança baixa-média</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R25</span></div>
+    <h3>Cashback de supermercado pago por marcas</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Compradores de supermercado; marcas como pagantes</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>França → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Taxa paga pela marca · Reembolso de até 100% em lançamentos</dd>
+      <dt>Prova principal</dt><dd>Shopmium sem receita achada; 53964 avaliações na França; versão americana fechada em nov/2024 <a href="https://itunes.apple.com/lookup?id=453007855&amp;country=fr" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(a)/(b): fora da loja brasileira</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 3/10"><span style="height:30%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 8/10"><span style="height:80%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 7/10"><span style="height:70%"></span><b>D</b></div><div class="bar" title="Margem: 5/10"><span style="height:50%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 4/10"><span style="height:40%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 5/10"><span style="height:50%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 5/10"><span style="height:50%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article>
+<article class="card" id="R26">
+  <div class="media"><img src="img2/R26.jpg" alt="Imagem simulada: App de ingredientes de cosmético como funil de marca própria" loading="lazy" width="960" height="720"><span class="tag cat-e">Outras: marketplace, serviço e conteúdo</span></div>
+  <div class="body">
+    <div class="meta"><span class="score" title="Nota de 0 a 100">46,0</span><span class="conf conf-lo">confiança baixa</span><span class="ver ver-amarelo" title="Veredito da checagem de lei e plataforma">amarelo: com condição</span><span class="pid">R26</span></div>
+    <h3>App de ingredientes de cosmético como funil de marca própria</h3>
+    
+    <dl>
+      <dt>Para quem</dt><dd>Consumidoras de skincare</dd>
+      <dt>Onde já vende → para onde levar</dt><dd>Coreia do Sul → BR; MX</dd>
+      <dt>Como ganha</dt><dd>Anúncio de marca + marca própria · Não aplicável</dd>
+      <dt>Prova principal</dt><dd>Hwahae com ₩ 21.459 bi em 2025 (-25.5%) e prejuízo operacional de ₩ 9.544 bi <a href="https://www.mt.co.kr/future/2026/03/26/2026032513570978582" target="_blank" rel="noopener">fonte</a></dd>
+      <dt>Concorrência</dt><dd>(c) BR: OnSkin com 1972 avaliações</dd>
+    </dl>
+    <div class="bars" aria-label="Notas por critério"><div class="bar" title="Força da evidência: 5/10"><span style="height:50%"></span><b>E</b></div><div class="bar" title="Benefício ou efeito uau: 7/10"><span style="height:70%"></span><b>U</b></div><div class="bar" title="Fácil de mostrar em anúncio: 8/10"><span style="height:80%"></span><b>D</b></div><div class="bar" title="Margem: 4/10"><span style="height:40%"></span><b>M</b></div><div class="bar" title="Escala internacional: 4/10"><span style="height:40%"></span><b>X</b></div><div class="bar" title="Encaixe com a experiência: 4/10"><span style="height:40%"></span><b>F</b></div><div class="bar" title="Facilidade de MVP: 4/10"><span style="height:40%"></span><b>V</b></div><div class="bar" title="Recorrência: 4/10"><span style="height:40%"></span><b>R</b></div><div class="bar" title="Espaço frente à concorrência: 3/10"><span style="height:30%"></span><b>C</b></div><div class="bar" title="Risco (10 = menor): 4/10"><span style="height:40%"></span><b>K</b></div></div>
+  </div>
+</article></div>
+</section>
+  </section>
+  <section class="block" id="sairam">
+    <h2>Vetados como descritos (e a versão que pode ser testada)</h2>
+    <ul class="disc"><li><b>Desafio com depósito e pote para quem cumpre</b> <span class="pid">K12</span><br>A MP 1.394 (25/09/2026) proibiu apostas de quota fixa, e a Stripe e o Google Play proíbem prêmio pago com o dinheiro de quem perde. Versão K12-S: cobrar só na falha, com o dinheiro indo para a empresa ou uma ONG, e cashback fixo pago pela marca, com parecer jurídico.</li><li><b>Agente que se candidata sozinho às vagas</b> <span class="pid">K06</span><br>Os termos da Gupy (01/07/2026) e do InfoJobs proíbem candidatura em nome de terceiros, scripts e inscrição em massa. Versão K06-S: copiloto que prepara tudo e deixa o envio com o usuário, mais simulador de entrevista.</li><li><b>Vídeos de IA em massa para canal sem rosto</b> <span class="pid">K04</span><br>Desde 15/07/2025 o YouTube não monetiza conteúdo de IA feito com templates em massa. Versão K04-S: estúdio de vídeo original com roteiro e edição humanos, sem promessa de renda.</li></ul>
+    <p class="intro">Os outros descartes saíram porque o original ou um clone já está forte em português ou espanhol, a prova é fraca ou a operação é pesada. A lista completa, com os motivos, está no relatório da rodada 2.</p>
+  </section>
+  <section class="block" id="regua">
+    <h2>Como ler a nota</h2>
+    <p class="intro">Cada ideia recebe de 0 a 10 em 10 critérios. Nota final = soma de (nota × peso) ÷ 10, de 0 a 100. A confiança é separada: diz quão sólida é a evidência.</p>
+    <ul class="weights"><li><b>E</b> Força da evidência <span>15</span></li><li><b>U</b> Benefício ou efeito uau <span>8</span></li><li><b>D</b> Fácil de mostrar em anúncio <span>8</span></li><li><b>M</b> Margem <span>12</span></li><li><b>X</b> Escala internacional <span>10</span></li><li><b>F</b> Encaixe com a experiência <span>10</span></li><li><b>V</b> Facilidade de MVP <span>8</span></li><li><b>R</b> Recorrência <span>10</span></li><li><b>C</b> Espaço frente à concorrência <span>11</span></li><li><b>K</b> Risco (10 = menor) <span>8</span></li></ul>
+  </section>
+  <footer>Imagens simuladas por IA para ilustrar cada ideia: não são produtos reais nem marcas existentes. Pesquisa de 23/12/2026 com TrustMRR, Indie Hackers, Starter Story, Acquire.com, Flippa, Empire Flippers, Y Combinator, a16z, lojas de apps, Biblioteca de Anúncios da Meta, Google Play e Google Trends. &quot;Verificado&quot; quer dizer receita lida pela API de pagamento, não auditoria. Anúncio ativo é indício de teste, não prova de venda.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

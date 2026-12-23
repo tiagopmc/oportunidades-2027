@@ -263,8 +263,10 @@
       pmText.scrollTop = 0;
       var words = t.split(/\s+/).filter(Boolean).length;
       pmInfo.textContent = '~' + words.toLocaleString('pt-BR') + ' palavras';
-    }).catch(function () {
-      pmText.textContent = 'Não consegui carregar o prompt agora. Tente de novo em instantes.';
+    }).catch(function (err) {
+      pmText.textContent = /404/.test(String(err && err.message))
+        ? 'O prompt completo desta ideia ainda não foi gerado. Curta a ideia (♡), use "Copiar curtidas" e me mande a lista: eu gero o prompt das que você curtir.'
+        : 'Não consegui carregar o prompt agora. Tente de novo em instantes.';
     });
   }
   function closePrompt() {

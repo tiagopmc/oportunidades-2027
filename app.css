@@ -34,3 +34,8 @@ body.pm-open{overflow:hidden}
 .pm-note{margin:0;padding:0 18px 10px;font-size:13px;color:#5f6368}
 .pm-text{margin:0;padding:14px 18px 20px;border-top:1px solid #e4e1da;background:#fbfaf7;overflow:auto;white-space:pre-wrap;word-wrap:break-word;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#1d1d1f;flex:1}
 @media (max-width:640px){.pm-overlay{padding:0;align-items:stretch}.pm-dialog{max-height:100vh;height:100%;border-radius:0}.pm-info{width:100%;margin-left:0}}
+/* Veredito da checagem (rodada 2) e link entre páginas */
+.ver{font-size:12px;font-weight:700;border-radius:999px;padding:3px 8px}
+.ver-verde{background:#dff3e6;color:#145a32}.ver-amarelo{background:#fff3cd;color:#6b4e00}.ver-vermelho{background:#fde0e0;color:#8a1c1c}
+.cross a{display:inline-block;margin-top:14px;background:#ffd54f;color:#3e2a00;font-weight:800;padding:11px 16px;border-radius:999px;text-decoration:none}
+nav.top a.nav-cross{color:#0b6e4f}
