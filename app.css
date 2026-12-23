@@ -1,0 +1,16 @@
+/* Curtidas, filtros e ranking — complementa o CSS embutido no index.html */
+.like{position:absolute;right:10px;bottom:10px;border:0;border-radius:999px;padding:7px 12px;font:700 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#ffffffeb;color:#1d1d1f;cursor:pointer;box-shadow:0 1px 4px #00000033}
+.like.on{background:#e53950;color:#fff}
+.like:focus-visible,.rk-bar button:focus-visible,.rk-bar select:focus-visible{outline:3px solid #0b6e4f;outline-offset:2px}
+.rk-rank{position:absolute;left:10px;bottom:10px;background:#1d1d1f;color:#fff;font-weight:800;font-size:14px;border-radius:8px;padding:4px 9px}
+.xg{font-size:12px;font-weight:700;border-radius:999px;padding:3px 8px;background:#e3eefc;color:#0d3c78}
+.rk-bar{position:sticky;top:42px;z-index:4;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#fffffff5;border:1px solid #e4e1da;border-radius:12px;padding:12px 14px;margin:0 0 16px;backdrop-filter:blur(6px)}
+.rk-bar label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px}
+.rk-bar select{font:inherit;font-weight:500;padding:6px 8px;border:1px solid #cfcac0;border-radius:8px;background:#fff;color:#1d1d1f}
+.rk-cats{display:flex;flex-wrap:wrap;gap:6px}
+.rk-cats button,.rk-only,.rk-copy{font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;border:1px solid #cfcac0;background:#fff;border-radius:999px;padding:8px 12px;cursor:pointer;color:#1d1d1f}
+.rk-cats button.on{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
+.rk-only.on{background:#e53950;border-color:#e53950;color:#fff}
+.rk-copy{background:#0b6e4f;border-color:#0b6e4f;color:#fff}
+.rk-count{font-size:13px;color:#5f6368;margin-left:auto}
+@media (max-width:640px){.rk-bar{position:static}.rk-count{margin-left:0;width:100%}}
