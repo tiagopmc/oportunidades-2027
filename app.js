@@ -211,6 +211,110 @@
     document.body.removeChild(ta);
   }
 
+  // Popup com o prompt completo de cada ideia: prompts/<ID>.md + prompts/_base.md (parte comum).
+  var promptCache = {};
+  function fetchText(url) {
+    if (promptCache[url]) return Promise.resolve(promptCache[url]);
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (t) { promptCache[url] = t; return t; });
+  }
+  function fullPrompt(id) {
+    return Promise.all([fetchText('prompts/' + encodeURIComponent(id) + '.md'), fetchText('prompts/_base.md')])
+      .then(function (parts) { return parts[0].replace(/\s+$/, '') + '\n\n' + parts[1]; });
+  }
+
+  var modal = document.createElement('div');
+  modal.className = 'pm-overlay';
+  modal.hidden = true;
+  modal.innerHTML =
+    '<div class="pm-dialog" role="dialog" aria-modal="true" aria-labelledby="pm-title">' +
+      '<div class="pm-head">' +
+        '<div><span class="pm-id" id="pm-id"></span><h3 id="pm-title">Prompt para codar</h3></div>' +
+        '<button type="button" class="pm-close" id="pm-close" aria-label="Fechar">×</button>' +
+      '</div>' +
+      '<div class="pm-actions">' +
+        '<button type="button" class="pm-copy" id="pm-copy">Copiar prompt completo</button>' +
+        '<button type="button" class="pm-dl" id="pm-dl">Baixar .md</button>' +
+        '<span class="pm-info" id="pm-info"></span>' +
+      '</div>' +
+      '<p class="pm-note">Duas partes: a específica desta ideia e, no fim, a parte comum (regras de execução, IA só pelo kie.ai com teto de US$ 50, pilha, pagamento, medição, privacidade e entrega). Cole tudo numa sessão nova do Claude Code.</p>' +
+      '<pre class="pm-text" id="pm-text" tabindex="0"></pre>' +
+    '</div>';
+  document.body.appendChild(modal);
+  var pmText = document.getElementById('pm-text');
+  var pmInfo = document.getElementById('pm-info');
+  var current = { id: '', text: '', opener: null };
+
+  function openPrompt(id, name, opener) {
+    current = { id: id, text: '', opener: opener || null };
+    document.getElementById('pm-id').textContent = id;
+    document.getElementById('pm-title').textContent = name || 'Prompt para codar';
+    pmText.textContent = 'Carregando o prompt…';
+    pmInfo.textContent = '';
+    modal.hidden = false;
+    document.body.classList.add('pm-open');
+    document.getElementById('pm-close').focus();
+    fullPrompt(id).then(function (t) {
+      if (current.id !== id) return;
+      current.text = t;
+      pmText.textContent = t;
+      pmText.scrollTop = 0;
+      var words = t.split(/\s+/).filter(Boolean).length;
+      pmInfo.textContent = '~' + words.toLocaleString('pt-BR') + ' palavras';
+    }).catch(function () {
+      pmText.textContent = 'Não consegui carregar o prompt agora. Tente de novo em instantes.';
+    });
+  }
+  function closePrompt() {
+    modal.hidden = true;
+    document.body.classList.remove('pm-open');
+    if (current.opener) current.opener.focus();
+  }
+  document.getElementById('pm-close').addEventListener('click', closePrompt);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closePrompt(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closePrompt(); });
+  document.getElementById('pm-copy').addEventListener('click', function () {
+    var btn = document.getElementById('pm-copy');
+    if (!current.text) return;
+    var done = function () { btn.textContent = 'Copiado!'; setTimeout(function () { btn.textContent = 'Copiar prompt completo'; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(current.text).then(done, function () { fallbackCopy(current.text); done(); });
+    } else { fallbackCopy(current.text); done(); }
+  });
+  document.getElementById('pm-dl').addEventListener('click', function () {
+    if (!current.text) return;
+    var blob = new Blob([current.text], { type: 'text/markdown;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'prompt-' + current.id + '.md';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.parentNode.removeChild(a); }, 500);
+  });
+
+  // Botão "Prompt para codar" em todos os cartões (testes, top 10 e ranking).
+  document.querySelectorAll('article.card, article.test').forEach(function (card) {
+    var d = cardData(card);
+    if (!d.id) return;
+    var body = card.querySelector('.body') || card;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'pm-open-btn';
+    b.textContent = 'Prompt para codar do zero';
+    b.addEventListener('click', function () { openPrompt(d.id, d.name, b); });
+    body.appendChild(b);
+  });
+
+  // Link direto: ...#prompt=P06 abre o popup daquela ideia.
+  var fromHash = location.hash.match(/prompt=([^&]+)/);
+  if (fromHash) {
+    var pid = decodeURIComponent(fromHash[1]);
+    var card = Array.prototype.find.call(document.querySelectorAll('article.card'), function (c) { return cardData(c).id === pid; });
+    openPrompt(pid, card ? cardData(card).name : pid, null);
+  }
+
   paintLikes();
   render();
 })();
