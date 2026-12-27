@@ -1,0 +1,129 @@
+{
+  "id": "Q10",
+  "ideia": "Orçamento do veterinário e plano pet explicados por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Plano pet da Petlove com 4.400 reclamações em 6 meses (26,6% cobrança indevida); lojas sem app que explique orçamento"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "A Barkibu vende seguro com assistente de IA (~€ 20/mês) e a Adeslas anuncia plano pet há 715 dias: o tutor já paga"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Na Meta só seguradoras (Platina, 10 anúncios de até 126 dias); ninguém explica orçamento"
+    },
+    {
+      "cc": "GB",
+      "pais": "Reino Unido",
+      "prioridade": 4,
+      "motivo": "Desde 23/12/2026 a CMA exige orçamento escrito acima de £ 500; menos de 40% das clínicas publicam preço"
+    }
+  ],
+  "concorrente": {
+    "nome": "Barkibu",
+    "site": "https://www.barkibu.com/es",
+    "sede": "Espanha",
+    "o_que_vende": "Seguro de saúde para cães e gatos com assistente de IA, vendido online",
+    "preco": "Cerca de € 20 por mês",
+    "por_que_principal": "Vizinho: seguro pet com assistente de IA e 100 mil+ pets declarados na ES prova que o tutor paga por IA no cuidado. Ninguém vende só a explicação do orçamento",
+    "meta": {
+      "status": "ok",
+      "pagina": "Barkibu Portugal",
+      "page_id": "508389435688525",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=508389435688525",
+      "ativos_total": 82,
+      "por_pais": {
+        "BR": 0,
+        "ES": 0,
+        "MX": 0,
+        "GB": 0,
+        "PT": 67,
+        "US": 0
+      },
+      "mais_antigo_dias": 178
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2216983195755418",
+      "inicio": "2026-07-02",
+      "dias": 178,
+      "formato": "dinâmico",
+      "titulo": "O Melhor Seguro Veterinário",
+      "texto": "🐶 Mais saúde, menos contas. Vê quanto custa proteger o teu melhor amigo com Barkibu.",
+      "cta": "Get quote",
+      "destino": "https://landings.barkibu.com/pt/b-lovable",
+      "pais": "PT",
+      "pagina": "Barkibu Portugal",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Petlove",
+      "site": "https://saude.petlove.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Petlove",
+        "page_id": "365193906877141",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=365193906877141",
+        "ativos_total": 1145,
+        "por_pais": {
+          "BR": 864,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 229
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1326305606039021",
+        "dias": 229
+      }
+    },
+    {
+      "nome": "Dog Life Saúde para Pets",
+      "site": "https://doglife.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Dog Life Saúde para Pets",
+        "page_id": "520664747969396",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=520664747969396",
+        "ativos_total": 94,
+        "por_pais": {
+          "BR": 56,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 185
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1415761047265754",
+        "dias": 185
+      }
+    }
+  ],
+  "leitura": "Brecha: na mídia só os próprios planos e seguradoras; ninguém explica o orçamento do lado do tutor, e o RU acaba de obrigar orçamento escrito. Risco: diagnóstico é ato do veterinário, conflito se virar afiliado de plano e base de preços enviesada no início.",
+  "fontes": [
+    {
+      "titulo": "CMA conclui investigação do setor veterinário",
+      "url": "https://www.gov.uk/government/news/cma-concludes-market-investigation-with-major-reforms-to-veterinary-sector"
+    },
+    {
+      "titulo": "Plano de saúde pet no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/empresa/porto-pet-saude/"
+    },
+    {
+      "titulo": "Barkibu",
+      "url": "https://www.barkibu.com/es"
+    }
+  ]
+}

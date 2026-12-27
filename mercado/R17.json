@@ -1,0 +1,119 @@
+{
+  "id": "R17",
+  "ideia": "Companheiro de GLP-1",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Fora do BR lotado, mas o MX já tem Monju (1.560 avaliações), Shotsy (678) e OzemPro (555)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "O Shotsy já tem espanhol; concorrência espanhola não checada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Shotsy",
+    "site": "https://apps.apple.com/us/app/id6499510249",
+    "sede": "EUA",
+    "o_que_vende": "Registra doses de GLP-1, efeitos colaterais, peso, proteína e água e estima o nível do remédio no corpo",
+    "preco": "US$ 9,99–14,99/mês; US$ 39,99–59,99/ano",
+    "por_que_principal": "~US$ 4,7 mi por ano (Trends.vc, «reportado»), com outras estimativas de US$ 10 mil a 350 mil/mês; 17 idiomas, inclusive PT e ES",
+    "meta": {
+      "status": "ok",
+      "pagina": "Shotsy App",
+      "page_id": "395893520263618",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=395893520263618",
+      "ativos_total": 95,
+      "por_pais": {
+        "MX": 5,
+        "ES": 5,
+        "CO": 5,
+        "BR": 5,
+        "PT": 5,
+        "US": 70
+      },
+      "mais_antigo_dias": 14
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1411912034142193",
+      "inicio": "2026-12-13",
+      "dias": 14,
+      "formato": "vídeo",
+      "titulo": "Start tracking GLP-1 shots today!",
+      "texto": "The GLP-1 tracker people keep recommending. Rated 4.8 on the App Store.",
+      "cta": "Download",
+      "destino": "https://app.appsflyer.com/id6499510249",
+      "pais": "US",
+      "pagina": "Shotsy App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Monju",
+      "site": "https://apps.apple.com/br/app/id6761790660",
+      "meta": {
+        "status": "ok",
+        "pagina": "Monju - Seu App para Acompanhar a Canetina",
+        "page_id": "1058139154060308",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1058139154060308",
+        "ativos_total": 85,
+        "por_pais": {
+          "BR": 54,
+          "MX": 4,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 54
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1479823204068555",
+        "dias": 54
+      }
+    },
+    {
+      "nome": "OzemPro",
+      "site": "https://www.ozempro.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Ozempro BR",
+        "page_id": "1081432005051440",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1081432005051440",
+        "ativos_total": 63,
+        "por_pais": {
+          "BR": 61,
+          "MX": 2,
+          "ES": 2,
+          "PT": 2
+        },
+        "mais_antigo_dias": 18
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1172525121852424",
+        "dias": 18
+      }
+    }
+  ],
+  "leitura": "Janela fechada no BR: o Monju juntou 29.604 avaliações em 7 meses. MX e ES têm o Shotsy já traduzido e clones; sobra pouco. Risco: política de saúde da Meta e categoria lotada. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "Trends.vc: receita reportada do Shotsy",
+      "url": "https://trends.vc/opportunities/companies/shotsy"
+    },
+    {
+      "titulo": "App Store BR: busca «mounjaro»",
+      "url": "https://itunes.apple.com/search?term=mounjaro&country=br&entity=software&limit=15"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "K15",
+  "ideia": "Scanner de alimentos e cosméticos para a América hispânica",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Na Meta, nenhum scanner com vencedor; mas o próprio Yuka tem 10 mi+ e nota 4,8 no Play do MX, e a busca «yuka» sobe"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "Na Meta, só criadores anunciando um contador de calorias; loja colombiana não checada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Mesmo cenário da Colômbia; a base de produtos argentinos teria de ser montada por foto do rótulo"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 4,
+      "motivo": "Não checado nesta rodada; entra pelo mesmo plano hispânico de base local de produtos"
+    }
+  ],
+  "concorrente": {
+    "nome": "Yuka",
+    "site": "https://yuka.io/",
+    "sede": "França",
+    "o_que_vende": "App grátis que escaneia o código de barras de alimentos e cosméticos e dá nota de impacto na saúde; ganha com o Premium",
+    "preco": "No Play, de MXN 150 a 250 no MX e de R$ 30 a 50 no BR",
+    "por_que_principal": "Receita de € 10.283.085 em 2025 (+62%) e lucro de € 4.984.859 (atestado de contador de 01/07/2026); já traduzido e com 10 mi+ no Play",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "MyRealFood",
+      "site": "https://www.myrealfood.app",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Uvita",
+      "site": "https://apps.apple.com/mx/app/id6759628198",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Prova de receita mais limpa do lote, mas o Yuka já está traduzido e forte no MX, e só ~0,2% dos usuários pagam, o que não paga mídia. Brecha estreita: base local de produtos para CO, AR e CL. BR (Desrotulando) e ES (o próprio Yuka) estão ocupados.",
+  "fontes": [
+    {
+      "titulo": "Yuka: demonstrativo de 2025",
+      "url": "https://yuka.io/wp-content/uploads/bilans/2025/bilan-yuka.pdf"
+    },
+    {
+      "titulo": "Maddyness: usuários e conversão do Yuka",
+      "url": "https://www.maddyness.com/2025/03/20/rentabilite-impact-expansion-americaine-la-recette-magique-de-yuka/"
+    },
+    {
+      "titulo": "Yuka no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=io.yuka.android"
+    }
+  ]
+}

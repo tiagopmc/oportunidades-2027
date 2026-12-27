@@ -1,0 +1,115 @@
+{
+  "id": "W50",
+  "ideia": "Balança de bioimpedância com app de IA em português",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Hume não anuncia no Brasil; a mídia é de balanças genéricas (Shein, Omron há 76 dias, Relaxmedic há 121)."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "O Hume tem 93 anúncios em inglês e só 10 dias; ninguém vende balança com app em português."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Prioridade menor: o Hume já anuncia em espanhol (196 anúncios) e a Syytop vende balança há 115 dias."
+    }
+  ],
+  "concorrente": {
+    "nome": "Hume Health",
+    "site": "https://humehealth.com",
+    "o_que_vende": "Balança de bioimpedância e pulseira (Hume Band) com app de saúde; anuncia em espanhol no México e na Espanha.",
+    "por_que_principal": "É o líder que prova o modelo: 9º em Saúde e Fitness nos EUA, 80,8 mil avaliações e 2.268 anúncios nos EUA (até 254 dias); ausente no Brasil.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Hume Health",
+      "page_id": "107120738537338",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107120738537338",
+      "ativos_total": 4458,
+      "por_pais": {
+        "BR": 0,
+        "PT": 93,
+        "MX": 196,
+        "ES": 229,
+        "US": 2274
+      },
+      "mais_antigo_dias": 312
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2102944630544278",
+      "inicio": "2026-02-18",
+      "dias": 312,
+      "formato": "dinâmico",
+      "titulo": "The Secret to Living Longer | 40% OFF",
+      "texto": "Hume band is like your personal longevity coach, analyzing your body data to help you make small adjustments for a longer, healthier life. 🧬 Track your Metabolic Momentum Score 🚩 Spot early signs of chronic illness…",
+      "cta": "Shop now",
+      "destino": "https://humehealth.com/pages/hume-band",
+      "pagina": "Hume Health",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Omron Healthcare",
+      "site": "https://omronhealthcare.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Omron Healthcare",
+        "page_id": "1598972913662636",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1598972913662636",
+        "ativos_total": 6,
+        "por_pais": {
+          "BR": 5,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 76
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1609775324188589",
+        "dias": 76
+      }
+    },
+    {
+      "nome": "Relaxmedic",
+      "site": "https://relaxmedic.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Relaxmedic",
+        "page_id": "348425175197287",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=348425175197287",
+        "ativos_total": 135,
+        "por_pais": {
+          "BR": 77,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 147
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1804000500767884",
+        "dias": 147
+      }
+    }
+  ],
+  "leitura": "O Brasil é a janela, porque o Hume já entrou em espanhol. Mas é hardware: estoque, importação, garantia e regulação não verificada, contra balanças baratas (OKOK com 104 mil avaliações). Sede e preço do Hume não verificados.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Hume Health",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107120738537338"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Omron no Brasil",
+      "url": "https://www.facebook.com/ads/library/?id=1644797997005305"
+    }
+  ]
+}

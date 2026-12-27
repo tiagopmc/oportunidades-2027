@@ -1,0 +1,103 @@
+{
+  "id": "Q45-S",
+  "ideia": "Dossiê de imigração conferido com alerta de canais novos, sem robô que reserve (sob condição do Q45)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Cita de 8 a 14 semanas e mercado negro de € 50 a 200; a versão legal só prepara o dossiê e avisa de canais novos"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Depois: 319 anúncios de «AIMA» e, nas lojas, só apps privados de 2026 sem tração (0 a 1 avaliação)"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "Depois: quem vai emigrar começa no BR, onde «imigração» tem 2.240 anúncios e advogados anunciam há até 587 dias"
+    }
+  ],
+  "concorrente": {
+    "nome": "Extranjería App",
+    "site": "https://apps.apple.com/app/id6450997467",
+    "o_que_vende": "App privado que acompanha lotes de TIE e NIE por província, dá acesso ao BOE, treina o teste de nacionalidade e avisa de citas",
+    "por_que_principal": "É o app forte do tema: 14,9 mil avaliações no Play ES (nota 4,61), e já acompanha e avisa sem reservar cita",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2628910930942501",
+      "inicio": "2026-12-06",
+      "dias": 21,
+      "formato": "imagem",
+      "titulo": "Cita Previa Extranjería Rápida",
+      "texto": "Cita Previa de Extranjería en 24 horas!",
+      "cta": "Contact us",
+      "destino": "https://t.me/cita_extranjeria",
+      "pais": "ES",
+      "pagina": "DBAS Agency",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Unik Abogados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Unik Abogados",
+        "page_id": "110475121969714",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110475121969714",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 4,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1137
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=653865203607168",
+        "dias": 1137
+      }
+    },
+    {
+      "nome": "Tramitex Abogados de Extranjería",
+      "site": "https://tramitex.es/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tramitex Abogados de Extranjería en Madrid",
+        "page_id": "136258349791473",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=136258349791473",
+        "ativos_total": 16,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 12,
+          "PT": 0
+        },
+        "mais_antigo_dias": 95
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=974159242401609",
+        "dias": 95
+      }
+    }
+  ],
+  "leitura": "Brecha estreita: o app privado líder já acompanha e avisa, e os advogados dominam a mídia (até 1.134 dias). A versão legal vende só o preparo do dossiê e o alerta, sem reservar cita. Risco: pouco valor percebido e erro de prazo.",
+  "fontes": [
+    {
+      "titulo": "Caos nas citas de residência na Espanha (Euro Weekly News, 03/04/2026)",
+      "url": "https://euroweeklynews.com/2026/04/03/spanish-residency-appointments-chaos-con-artists-call-into-question-government-preparedness-ahead-of-500000"
+    },
+    {
+      "titulo": "Extranjería App na App Store",
+      "url": "https://apps.apple.com/app/id6450997467"
+    }
+  ]
+}

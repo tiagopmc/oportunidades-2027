@@ -1,0 +1,117 @@
+{
+  "id": "W18",
+  "ideia": "Padel pela câmera: replay, números e correção da dupla",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Centro do padel (~6 mi de jogadores); na loja, 6 apps de análise de 2025 e 2026 com 0 a 16 avaliações."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 2,
+      "motivo": "Nenhum app de análise anuncia; a mídia é de reserva de quadras e de lojas."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "O Acepad vende gravação de partidas em clube há 95 dias; app de análise pessoal ainda ausente."
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 4,
+      "motivo": "O SwingVision tem o Brasil como 3º mercado no tênis; na Meta, só vizinhos do padel."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 5,
+      "motivo": "1,4 mil anúncios de 'padel', todos de lojas, academias e reservas; nenhum app de análise."
+    }
+  ],
+  "concorrente": {
+    "nome": "SwingVision",
+    "site": "https://swing.vision",
+    "sede": "EUA",
+    "o_que_vende": "App que filma tênis e pickleball com o celular e mostra replay e estatísticas de cada golpe; não tem padel.",
+    "preco": "US$ 14,99–39,99/mês ou US$ 95,99–299,99/ano",
+    "por_que_principal": "Prova o modelo de análise pela câmera: ~US$ 127 mil em 30 dias (estimativa de terceiro), com o Brasil como 3º mercado; 0 anúncios nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "SwingVision",
+      "page_id": "1554101661525003",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1554101661525003",
+      "ativos_total": 23,
+      "por_pais": {
+        "ES": 0,
+        "AR": 0,
+        "MX": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 22
+      },
+      "mais_antigo_dias": 55
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1118907930730745",
+      "inicio": "2026-11-02",
+      "dias": 55,
+      "formato": "imagem",
+      "titulo": "The Fastest Way to Improve Your Game.",
+      "texto": "Track Your Shots. 📈 Improve Faster. 🎾 Win More Matches. 🏆 SwingVision's AI records your matches, analyzes every rally, and shows you exactly what to fix.",
+      "cta": "Sign up",
+      "destino": "https://swing.vision/",
+      "pagina": "SwingVision",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Acepad",
+      "meta": {
+        "status": "ok",
+        "pagina": "Acepad",
+        "page_id": "422415770954223",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=422415770954223",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 2,
+          "MX": 4,
+          "ES": 4,
+          "PT": 3
+        },
+        "mais_antigo_dias": 95
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1098915822681807",
+        "dias": 95
+      }
+    },
+    {
+      "nome": "Playtomic",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "A prova de receita vem do tênis, esporte vizinho, e a técnica é difícil (vidro e bola rápida). No México e na Espanha a gravação em clube já vende. O Playtomic domina o termo nas lojas, com reserva de quadra.",
+  "fontes": [
+    {
+      "titulo": "trendapps: SwingVision",
+      "url": "https://trendapps.dev/app/ios/989461317/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Acepad",
+      "url": "https://www.facebook.com/ads/library/?id=1098915822681807"
+    },
+    {
+      "titulo": "Playtomic e PwC: relatório global do padel 2026",
+      "url": "https://www.pwc.es/es/sala-prensa/notas-prensa/2026/playtomic-global-padel-report-2026.pdf"
+    }
+  ]
+}

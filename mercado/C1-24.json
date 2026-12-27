@@ -1,0 +1,67 @@
+{
+  "id": "C1-24",
+  "ideia": "Scanner de ração por foto, com tradutor de miado como isca",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Leo, líder do scanner, não tem português, e nenhum scanner de ração está no top 100 de Lifestyle do BR (a/b)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O PetMira (tradutor e cuidados) é #24 no MX: tutores pagam app de pet com IA; o Leo já tem espanhol"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "PetMira em #48 na Espanha; o Leo já fala espanhol, então a entrada é por preço e base local de rações (hipótese)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O Leo não tem português: mesmo espaço (a/b) do BR na língua"
+    },
+    {
+      "cc": "PL",
+      "pais": "Polônia",
+      "prioridade": 5,
+      "motivo": "O Leo não tem polonês: espaço (a/b) na língua"
+    }
+  ],
+  "concorrente": {
+    "nome": "Cat Food Scanner - Leo",
+    "site": "https://pet-smart.lovable.app/support",
+    "o_que_vende": "App que dá nota à ração do gato a partir de foto do rótulo, conforme o perfil do pet, por assinatura semanal ou anual",
+    "preco": "€ 4,99–9,99/semana; € 19,99–29,99/ano; vitalício € 29,99",
+    "por_que_principal": "Prova o modelo do scanner: #57 em Lifestyle na França (23/09/2026) e 22 idiomas, mas sem português nem polonês",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "PetMira",
+      "site": "https://petmira.ai",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha de idioma em PT e PL, mas a evidência é o ranking de um app pequeno (330 avaliações) e o 'tradutor de miado' é só isca; o PetMira já tem PT. Riscos: montar a base de rótulos locais e reclamação de marcas pela nota dada.",
+  "fontes": [
+    {
+      "titulo": "Leo na App Store da França",
+      "url": "https://apps.apple.com/fr/app/id6747179357"
+    },
+    {
+      "titulo": "PetMira na App Store dos EUA",
+      "url": "https://apps.apple.com/us/app/id6776477513"
+    }
+  ]
+}

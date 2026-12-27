@@ -1,0 +1,72 @@
+{
+  "id": "Q21",
+  "ideia": "Parar de apostar: bloqueio com a pessoa de confiança e coach de IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "17% apostaram em 2025 e 11% estão em risco problemático; o Bet Block tem 19 das 50 avaliações recentes em 1 estrela"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Bloqueadores em espanhol com até 45 avaliações no iOS; na Meta só 6 anúncios, de clínicas e apps de meditação"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Idioma: mesma versão em espanhol do México; a dor não foi medida na Colômbia"
+    }
+  ],
+  "concorrente": {
+    "nome": "Bet Block",
+    "site": "https://apps.apple.com/br/app/id6744109036",
+    "sede": "Brasil",
+    "o_que_vende": "App que bloqueia sites e apps de apostas no celular",
+    "preco": "R$ 49,90",
+    "por_que_principal": "Domina o BR: 2.942 avaliações na App Store e versão para Portugal, mas 19 das 50 avaliações recentes são de 1 estrela, 9 por não bloquear",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1856417182449449",
+      "inicio": "2026-10-23",
+      "dias": 65,
+      "formato": "imagem",
+      "texto": "***Isso é o que acontece quando você une estratégia e posicionamento no seu negócio!*** Resultados não são sorte. São processo. Por trás de cada número desses, existe um negócio que decidiu parar de apostar no…",
+      "cta": "Contact us",
+      "destino": "http://instagram.com/holteboni",
+      "pais": "BR",
+      "pagina": "holteboni",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Gamban",
+      "site": "https://gamban.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: o líder no BR decepciona (1 estrela por não bloquear) e a Meta só tem clínicas e cursos. Risco alto: a MP 1.394 proibiu as bets e o mercado legal acabou, as lojas restringem VPN e bloqueio e a copy não pode dizer «você é viciado?».",
+  "fontes": [
+    {
+      "titulo": "Avaliações recentes do Bet Block na App Store",
+      "url": "https://itunes.apple.com/br/rss/customerreviews/page=1/id=6744109036/sortby=mostrecent/json"
+    },
+    {
+      "titulo": "Apostas e risco, pesquisa Anbima (IstoÉ Dinheiro)",
+      "url": "https://istoedinheiro.com.br/bets-apostas-vicio-anbima"
+    },
+    {
+      "titulo": "Medida Provisória 1.394",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm"
+    }
+  ]
+}

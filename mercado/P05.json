@@ -1,0 +1,132 @@
+{
+  "id": "P05",
+  "ideia": "Pacotes de fotos-tendência com IA e rosto fiel",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "O gancho da 'sesión de cumpleaños' a partir de selfie já anuncia, de $ 65 a 100; poucos anunciantes, todos pequenos (c)"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "A Bella Foto vende 4 fotos de aniversário por COP 19.900, com anúncio de 58 dias; concorrência fraca (c)"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Mesmo gancho de aniversário (Lari Alves, 32 dias); concorrência fraca (c), com o app Pixelcut no topo de impressões"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "A Avai vende com 'mira tus fotos antes de pagar' a € 7, 23 e 27; poucos anunciantes de consumo (b)"
+    },
+    {
+      "cc": "FR",
+      "pais": "França",
+      "prioridade": 5,
+      "motivo": "O iaPhoto.fr anuncia há 57 dias e 'editar foto com IA' aparece no Year in Search 2026 da França; concorrência fraca (c)"
+    }
+  ],
+  "concorrente": {
+    "nome": "Fotosprofissional.ia",
+    "sede": "Brasil",
+    "o_que_vende": "Ensaio de fotos profissionais feito com IA a partir de selfies, vendido e entregue pelo WhatsApp",
+    "por_que_principal": "Prova o modelo: venda manual durável no BR, com o top 10 de impressões no ar há 90+ dias desde 14/12/2025 e 37 anúncios ativos em 22/12/2026",
+    "meta": {
+      "status": "ok",
+      "pagina": "Fotosprofissional.ia",
+      "page_id": "801229213079897",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=801229213079897",
+      "ativos_total": 51,
+      "por_pais": {
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "ES": 0,
+        "FR": 0,
+        "BR": 51,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 16
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1087846714316343",
+      "inicio": "2026-12-11",
+      "dias": 16,
+      "formato": "imagem",
+      "titulo": "Converse conosco",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Fotosprofissional.ia",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Avai",
+      "site": "https://avai.app",
+      "meta": {
+        "status": "ok",
+        "pagina": "Avai - Sesión de fotos con IA",
+        "page_id": "1567219853133629",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1567219853133629",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 2,
+          "PT": 0
+        },
+        "mais_antigo_dias": 26
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1635720828328689",
+        "dias": 26
+      }
+    },
+    {
+      "nome": "Bella Foto",
+      "meta": {
+        "status": "ok",
+        "pagina": "Bella Foto",
+        "page_id": "1322401490954727",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1322401490954727",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 63
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1804952880425261",
+        "dias": 63
+      }
+    }
+  ],
+  "leitura": "A demanda é real, mas o grátis (Gemini, ChatGPT, efeitos do Instagram) puxa o preço: no cenário base, a margem de R$ 22,92 por pacote paga um quinto do custo por compra mediano da Meta. Só fecha com ticket maior ou recompra alta.",
+  "fontes": [
+    {
+      "titulo": "Anúncio da Fotosprofissional.ia na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=2335078273598139"
+    },
+    {
+      "titulo": "Anúncio da Avai na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1635720828328689"
+    },
+    {
+      "titulo": "Anúncio da Bella Foto na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1804952880425261"
+    }
+  ]
+}

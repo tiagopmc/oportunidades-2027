@@ -1,0 +1,60 @@
+{
+  "id": "R26",
+  "ideia": "App de ingredientes de cosmético como funil de marca própria",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "OnSkin com 1.972 avaliações, «Scanner Alimentos e Cosméticos» com 285 e Lovi com 102"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Espanhol não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Hwahae (화해)",
+    "site": "https://www.hwahae.co.kr",
+    "sede": "Coreia do Sul",
+    "o_que_vende": "App de ingredientes de cosméticos com ranking por avaliações; ganha com anúncio de marca, comércio e marca própria",
+    "preco": "Não aplicável (receita vem de marcas e marca própria)",
+    "por_que_principal": "Receita de ₩ 21,459 bi em 2025 (−25,5%) e prejuízo operacional de ₩ 9,544 bi; o valor veio da marca própria beplain, vendida por ₩ 81,2 bi",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "OnSkin",
+      "site": "https://aiby.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "O formato vale como funil de marca própria, não como app: a plataforma coreana encolheu e dá prejuízo. No BR já há o OnSkin. Risco: conflito de interesse entre ranking e marca própria, justamente a independência que o Yuka vende.",
+  "fontes": [
+    {
+      "titulo": "Money Today: resultado da Hwahae em 2025",
+      "url": "https://www.mt.co.kr/future/2026/03/26/2026032513570978582"
+    },
+    {
+      "titulo": "Unicorn Factory: receita da Hwahae em 2024",
+      "url": "https://www.unicornfactory.co.kr/article/2025030709591562223"
+    },
+    {
+      "titulo": "App Store BR: busca «ingredientes cosméticos»",
+      "url": "https://itunes.apple.com/search?term=ingredientes+cosmeticos&country=br&entity=software&limit=6"
+    }
+  ]
+}

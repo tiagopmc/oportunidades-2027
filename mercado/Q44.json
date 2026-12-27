@@ -1,0 +1,40 @@
+{
+  "id": "Q44",
+  "ideia": "Comparador de preço entre apps de corrida e entrega",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Preço e taxas são 26,7% das queixas de 1 estrela de transporte no Play BR; nenhum comparador anuncia"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Preço e taxas são 34,2% das queixas de 1 estrela de transporte no Play MX (inDrive 44%); lojas vazias"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: 42 das 50 avaliações recentes do Uber Eats na App Store ES são de 1 estrela, 7 sobre tarifas"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Ninguém compara preços entre apps de corrida e entrega; as plataformas não têm API pública e os termos podem barrar a coleta (não verificado)"
+  },
+  "outros": [],
+  "leitura": "Sem concorrente claro: a dor do preço é grande no BR e no MX e ninguém compara apps, mas falta API e os termos de uso podem barrar a coleta (não verificado). Receita só de afiliado, e as plataformas podem reagir.",
+  "fontes": [
+    {
+      "titulo": "Avaliação do inDrive no Play BR",
+      "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver&hl=pt&gl=BR&reviewId=d180db68-335a-495b-98f8-f1230912ab0e"
+    },
+    {
+      "titulo": "Avaliações recentes do Uber Eats na App Store ES",
+      "url": "https://itunes.apple.com/es/rss/customerreviews/page=1/id=1058959277/sortby=mostrecent/json"
+    }
+  ]
+}

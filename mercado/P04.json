@@ -1,0 +1,119 @@
+{
+  "id": "P04",
+  "ideia": "Lotería, tômbola ou bingo da família com fotos e cantador por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "US",
+      "pais": "Estados Unidos (hispânicos)",
+      "prioridade": 1,
+      "motivo": "A Lotería Mi Gente vende lotería impressa com fotos a US$ 113–250; a versão digital com fotos e cantador não apareceu (b)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Imprimível genérico lotado (MXN 36–64 e Canva grátis), mas só 3 anúncios de 'lotería personalizada': o digital com fotos está vazio"
+    },
+    {
+      "cc": "IT",
+      "pais": "Itália",
+      "prioridade": 3,
+      "motivo": "O Tombolando faz a tômbola digital com fotos, TV e QR, mas o plano PRO 'non è in vendita': há demanda sem oferta paga"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 4,
+      "motivo": "Bingo de chá personalizado já anuncia há 162 dias (Lu Inova); bingo com fotos não apareceu na busca (a)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Nenhum anunciante relevante de 'bingo personalizado' (a); o bingo com fotos ainda não foi pesquisado na Espanha"
+    }
+  ],
+  "concorrente": {
+    "nome": "Lotería Mi Gente",
+    "site": "https://loteriamigente.com/",
+    "sede": "EUA",
+    "o_que_vende": "Lotería impressa com as fotos da família: 54 cartas e 12 ou 16 tabuleiros, com prazo informado de até 24 h",
+    "preco": "Classic US$ 113–125; Deluxe US$ 209–225 (moeda não explícita)",
+    "por_que_principal": "É a prova de pagamento do formato no principal mercado de entrada: famílias hispânicas pagam de US$ 113 a 250 por lotería com as próprias fotos",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1741522973619590",
+      "inicio": "2026-10-28",
+      "dias": 60,
+      "formato": "imagem",
+      "texto": "FICHAS DE LOTERÍA PERSONALIZADAS ¿Quieres tener tu propia lotería personalizada? ❤️ Realizamos fichas personalizadas en formato plano, con impresión a una sola cara. ✨ Características: • 📏 Medida aproximada: 1.4 cm de…",
+      "cta": "Send message",
+      "pais": "MX",
+      "pagina": "Yumi ventas",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Tombolando",
+      "site": "https://www.tombolando.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tombolando",
+        "page_id": "1595766813609795",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1595766813609795",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 10
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1206187918569316",
+        "dias": 10
+      }
+    },
+    {
+      "nome": "Yumi ventas",
+      "meta": {
+        "status": "ok",
+        "pagina": "Yumi ventas",
+        "page_id": "106106784712357",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106106784712357",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 0,
+          "MX": 4,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 64
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1781334783088505",
+        "dias": 64
+      }
+    }
+  ],
+  "leitura": "Há os dois extremos, imprimível quase grátis e kit impresso premium, e o meio-termo digital com fotos e cantador não apareceu. Risco: o Canva grátis bastar e o custo por compra (~US$ 50 nos EUA) passar dos US$ 14,30 de margem por venda.",
+  "fontes": [
+    {
+      "titulo": "Lotería Mi Gente",
+      "url": "https://loteriamigente.com/"
+    },
+    {
+      "titulo": "Anúncio do Tombolando na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1249787301045866"
+    },
+    {
+      "titulo": "Anúncio da Yumi ventas na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1741522973619590"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "K02",
+  "ideia": "Estêncil de tatuagem por IA para tatuadores",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta, nenhum app de estêncil com marca anuncia; o líder tem só 13 avaliações na loja BR e nota 2,5 no Play"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só a StencilPro anuncia em espanhol (2 anúncios desde 30/11); o líder tem 4 avaliações na loja MX"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na Meta, só os mesmos 2 anúncios da StencilPro; nenhum app local de estêncil anunciando"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita o produto e os criativos do MX; número de tatuadores e concorrência não checados"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita o produto e os criativos do MX; concorrência colombiana não checada"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 6,
+      "motivo": "Português reaproveita a versão brasileira; Portugal não foi checado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Stencil AI",
+    "site": "https://stencilai.app/",
+    "sede": "Eslovênia",
+    "o_que_vende": "App que transforma foto, esboço ou arte em estêncil de tatuagem pronto para imprimir, com ajuste de linha e hachura; 16 idiomas",
+    "preco": "Hobby US$ 13,99, Pro US$ 29,99 e Studio a partir de US$ 69,99 por mês",
+    "por_que_principal": "MRR de US$ 49.531 e US$ 58.574 em 30 dias, verificados por RevenueCat e Polar (TrustMRR, 23/12/2026); negócio de uma pessoa, já com ficha em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "StencilPro",
+      "site": "https://stencil-pro.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Stencil Pro",
+        "page_id": "113011918054622",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113011918054622",
+        "ativos_total": 11,
+        "por_pais": {
+          "BR": 0,
+          "MX": 2,
+          "ES": 2,
+          "PT": 0
+        },
+        "mais_antigo_dias": 70
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1145394204719553",
+        "dias": 70
+      }
+    },
+    {
+      "nome": "Tattoostencilpro",
+      "site": "https://tattoostencilpro.app/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tattoostencilpro",
+        "page_id": "456912890829509",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=456912890829509",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 159
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1587378393029872",
+        "dias": 159
+      }
+    }
+  ],
+  "leitura": "Brecha no anúncio: nenhum app de estêncil por IA anuncia no BR e só a StencilPro testa espanhol. Risco: o líder já fala PT/ES e pode ligar campanhas, há 10+ clones de 2026 e o mercado por país é pequeno. O Stencil AI não tem página de anúncios.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Stencil AI, receita verificada",
+      "url": "https://trustmrr.com/startup/stencil-ai.md"
+    },
+    {
+      "titulo": "Stencil AI no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=app.stencilai.android"
+    },
+    {
+      "titulo": "Anúncios da StencilPro na Biblioteca da Meta",
+      "url": "https://www.facebook.com/ads/library/?view_all_page_id=113011918054622"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "C1-05",
+  "ideia": "Figura 3D do casal ou dos noivos (topo de bolo)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Não pesquisado no BR; a Meshy vende figura de 2 pessoas em dólar sem envio confirmado, e o topo de bolo é costume local (hipótese)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Não pesquisado no MX; a mesma oferta global em dólar (Meshy, US$ 49), com envio ao MX não confirmado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Meshy",
+    "site": "https://www.meshy.ai/shop",
+    "sede": "EUA",
+    "o_que_vende": "Figuras impressas a partir de foto (pessoa, duas pessoas e pet) e chaveiro, com páginas em PT, ES, DE, FR e IT, cobrando em dólar",
+    "preco": "Duas pessoas US$ 49; pessoa US$ 34; pet US$ 41",
+    "por_que_principal": "Oferta global que já fala português e espanhol, com figura de casal a US$ 49; a FigMee prova o formato no Japão, sem número de vendas",
+    "meta": {
+      "status": "ok",
+      "pagina": "Meshy",
+      "page_id": "356321574233840",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=356321574233840",
+      "ativos_total": 486,
+      "por_pais": {
+        "BR": 76,
+        "MX": 72,
+        "ES": 168,
+        "PT": 164,
+        "US": 94
+      },
+      "mais_antigo_dias": 83
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4759714080927657",
+      "inicio": "2026-10-05",
+      "dias": 83,
+      "formato": "dinâmico",
+      "titulo": "Your Build, Not a Preset",
+      "texto": "Your character sheet says one thing. Every mini on the shelf says something else. ✅ Written notes or your own artwork both work as the starting point ✅ Body type, outfit, weapon and pose come from your notes, not a…",
+      "cta": "Sign up",
+      "destino": "https://www.meshy.ai/3d-printing-makers",
+      "pagina": "Meshy",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "FigMee",
+      "meta": {
+        "status": "ok",
+        "pagina": "Figmee",
+        "page_id": "1431579250048319",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1431579250048319",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 2
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2010446749922906",
+        "dias": 2
+      }
+    },
+    {
+      "nome": "MyPopMee",
+      "site": "https://mypopmee.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "MyPopMee",
+        "page_id": "1272768589263590",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1272768589263590",
+        "ativos_total": 5,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 10
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1981881929441713",
+        "dias": 10
+      }
+    }
+  ],
+  "leitura": "Evidência fraca: nenhum número de vendas, e o rosto humano eleva o risco de reembolso ('não parece'). Concorrência global (d) em dólar; BR e MX não foram pesquisados. É físico, com frete, quebra e atraso.",
+  "fontes": [
+    {
+      "titulo": "PR Times sobre a FigMee",
+      "url": "https://prtimes.com/main/html/rd/p/000000034.000025751.html"
+    },
+    {
+      "titulo": "Loja de figuras da Meshy",
+      "url": "https://www.meshy.ai/shop"
+    }
+  ]
+}

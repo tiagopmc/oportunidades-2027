@@ -1,0 +1,36 @@
+{
+  "id": "TT-2",
+  "ideia": "App-brinquedo de efeito físico (o celular vira skate ou instrumento)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Vídeo do app de 'skate' com 1,8 mi de plays e 33% de intenção ('como se llama'); pedidos de versão para Android e PC"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 2,
+      "motivo": "Mercado mais monetizado por anúncio no TikTok (22% dos virais com selo); formato não pesquisado em PT"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 3,
+      "motivo": "Mais contas de desenvolvedor de app entre os virais (17 em inglês); formato não pesquisado em inglês"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Sem concorrente claro: o app do vídeo-modelo não foi identificado nas notas e nenhum vizinho foi pesquisado"
+  },
+  "outros": [],
+  "leitura": "Só atenção: um vídeo viral no MX, sem preço, receita nem concorrente pesquisados. Hits desse tipo são efêmeros e copiados rápido; a demanda por Android e PC nos comentários é o único sinal útil.",
+  "fontes": [
+    {
+      "titulo": "Vídeo do app de skate no TikTok",
+      "url": "https://www.tiktok.com/@cote___r/video/7714378191049116961"
+    }
+  ]
+}

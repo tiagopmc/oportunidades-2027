@@ -1,0 +1,92 @@
+{
+  "id": "Q07",
+  "ideia": "Filtro antigolpe do CNPJ: boleto de proposta, falso Google e fornecedor que trocou de banco",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Costa Nera com 1.478 reclamações em 6 meses por boleto de proposta no DDA; Meta e lojas sem quem venda o filtro"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Lojas vazias nas duas plataformas e Meta sem quem venda; o motor troca o boleto por fatura e IBAN"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "A Trustpair tem site em espanhol, mas só atende grandes empresas (600+); nada achado para micro e pequena empresa"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Só a Iscor anuncia proteção de e-mail contra fatura falsa (23 dias); no iOS só apps sem avaliação"
+    }
+  ],
+  "concorrente": {
+    "nome": "Trustpair",
+    "site": "https://trustpair.com/",
+    "sede": "França",
+    "o_que_vende": "Validação de contas bancárias de fornecedores para evitar fraude de pagamento em médias e grandes empresas",
+    "preco": "Sem preço público (grandes empresas)",
+    "por_que_principal": "Prova que empresa paga para não cair em golpe de fornecedor: 600+ grandes clientes e contas validadas em 190 países, mas não atende micro e pequena empresa",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1857444855295507",
+      "inicio": "2026-11-24",
+      "dias": 33,
+      "formato": "vídeo",
+      "titulo": "Converse conosco",
+      "texto": "Vítima de golpe do Pix, boleto falso ou compra fraudulenta no Instagram, OLX ou Marketplace? O que você faz nas primeiras horas é decisivo para aumentar as chances de recuperar o seu dinheiro. No caso do Pix, existe o…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Andrade, Galeno & Sá Advogados",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Iscor Soluciones",
+      "meta": {
+        "status": "ok",
+        "pagina": "Iscor Soluciones S.A. de C.V.",
+        "page_id": "223937310955048",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=223937310955048",
+        "ativos_total": 11,
+        "por_pais": {
+          "BR": 0,
+          "MX": 11,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 26
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1158599290249577",
+        "dias": 26
+      }
+    }
+  ],
+  "leitura": "Brecha: verde, com Meta e lojas vazias para MEI e PME (no BR só advogados falam de golpe do boleto, até 163 dias), e reaproveita o motor do escudo pessoal. Risco: acusar empresa pelo nome gera processo e a IA no WhatsApp é barrada no MX.",
+  "fontes": [
+    {
+      "titulo": "Boleto de proposta contra CNPJ no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/costa-nera-participacoes/cobranca-indevida-por-boleto-emitido-sem-autorizacao-e-uso-indevido-de-dados-empresariais_-sZ1j_kEz2J2HLdS/"
+    },
+    {
+      "titulo": "FBI IC3, relatório de 2024",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+    },
+    {
+      "titulo": "Trustpair",
+      "url": "https://trustpair.com/"
+    }
+  ]
+}

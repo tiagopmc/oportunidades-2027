@@ -1,0 +1,125 @@
+{
+  "id": "C2-23",
+  "ideia": "Proteção de receita do infoprodutor (chargeback e retenção de fundos)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Dor documentada: conta bloqueada e fundos retidos de 90 a 180 dias nas plataformas de infoproduto; o rival americano não integra Hotmart e Kiwify"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Entrada depois do BR pela Hotmart, que atende o México (hipótese das notas); nenhum rival local mapeado"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Mesma rota pela Hotmart (hipótese das notas); nenhum rival local mapeado"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Mesma rota pela Hotmart (hipótese das notas); nenhum rival local mapeado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Chargeflow",
+    "site": "https://www.chargeflow.io",
+    "sede": "EUA",
+    "o_que_vende": "Plataforma de IA que contesta chargebacks de forma automática e cobra só pelo que recupera",
+    "preco": "25% do valor recuperado",
+    "por_que_principal": "Prova o modelo de cobrar só pelo que recupera ('20,000+' marcas declaradas), mas não integra Hotmart nem Kiwify, onde está o infoprodutor brasileiro",
+    "meta": {
+      "status": "ok",
+      "pagina": "Chargeflow",
+      "page_id": "424692484749067",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=424692484749067",
+      "ativos_total": 43,
+      "por_pais": {
+        "BR": 4,
+        "MX": 4,
+        "CO": 2,
+        "AR": 4,
+        "ES": 4,
+        "PT": 9,
+        "US": 43
+      },
+      "mais_antigo_dias": 48
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1663707665257379",
+      "inicio": "2026-11-09",
+      "dias": 48,
+      "formato": "dinâmico",
+      "titulo": "Stop the Repeat Losses",
+      "texto": "You’ve seen the impact of chargebacks. Now see the solution.",
+      "cta": "Sign up",
+      "destino": "https://chargeflow.io/",
+      "pais": "US",
+      "pagina": "Chargeflow",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "TheMembers",
+      "site": "https://themembers.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "TheMembers",
+        "page_id": "111858404440177",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111858404440177",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 13
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1890310315303255",
+        "dias": 13
+      }
+    },
+    {
+      "nome": "Chargeblast",
+      "meta": {
+        "status": "ok",
+        "pagina": "Chargeblast",
+        "page_id": "124092310793482",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=124092310793482",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 11
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1693842135857919",
+        "dias": 11
+      }
+    }
+  ],
+  "leitura": "A brecha (b) vem de pesquisa de jun/2026, não reverificada. Riscos: categoria financeira restrita na Meta, API de disputa das plataformas não confirmada e o Chargeblast já ter entrado no BR em jul/2025.",
+  "fontes": [
+    {
+      "titulo": "Chargeflow",
+      "url": "https://www.chargeflow.io"
+    },
+    {
+      "titulo": "TheMembers",
+      "url": "https://themembers.com.br/"
+    }
+  ]
+}

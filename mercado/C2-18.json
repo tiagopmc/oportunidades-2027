@@ -1,0 +1,122 @@
+{
+  "id": "C2-18",
+  "ideia": "Copiloto de conta pós-Andromeda (auditor de diversidade + agente com aprovação no WhatsApp)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Os líderes não têm português (a Atria só tem espanhol); o gestor brasileiro já trabalha no WhatsApp, usado por 85%"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum copiloto nativo em espanhol identificado (busca rasa); só a Atria tem espanhol, com planos de US$ 39 a 959/mês"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Nenhum copiloto nativo identificado; mensagem de WhatsApp a ~US$ 0,0008 barateia a aprovação pelo app"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Nenhum copiloto nativo identificado; WhatsApp em 80% e CPM de ~US$ 3,62 para captar gestores"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "A Atria já vende em espanhol: prova de demanda no idioma, mas também o rival a bater"
+    }
+  ],
+  "concorrente": {
+    "nome": "Adspirer",
+    "site": "https://www.adspirer.com",
+    "sede": "EUA",
+    "o_que_vende": "Agente de IA de mídia paga que gerencia anúncios do Google, da Meta, do LinkedIn e do TikTok por conversa com um assistente",
+    "preco": "US$ 485–2.000/ano",
+    "por_que_principal": "Prova o modelo do agente com receita verificada pela Stripe: US$ 54.684 de MRR e 742 assinaturas (dados de 29/06/2026)",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1685230046315887",
+      "inicio": "2026-11-30",
+      "dias": 27,
+      "formato": "dinâmico",
+      "titulo": "Sem mensalidades · Acesso imediato",
+      "texto": "Tenha um Gestor de Tráfego com IA por R$ 25,98",
+      "cta": "Learn more",
+      "destino": "https://guilhermeferre.online/",
+      "pais": "BR",
+      "pagina": "UpscalySoftware",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Madgicx",
+      "site": "https://madgicx.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "madgicx.com",
+        "page_id": "1937146806314136",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1937146806314136",
+        "ativos_total": 421,
+        "por_pais": {
+          "BR": 222,
+          "MX": 229,
+          "ES": 199,
+          "PT": 216
+        },
+        "mais_antigo_dias": 187
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1384110253598217",
+        "dias": 187
+      }
+    },
+    {
+      "nome": "Motion",
+      "site": "https://motionapp.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Motion",
+        "page_id": "101486688686771",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101486688686771",
+        "ativos_total": 37,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 115
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1728953535039172",
+        "dias": 115
+      }
+    }
+  ],
+  "leitura": "Brecha de idioma e de canal (aprovação pelo WhatsApp), mas a concorrência em inglês é forte e a própria Meta (Advantage+, Manus no Gerenciador) pode absorver a função. PT e ES não tiveram busca dedicada: o mapa local ainda é hipótese.",
+  "fontes": [
+    {
+      "titulo": "Adspirer no TrustMRR",
+      "url": "https://trustmrr.com/startup/adspirer"
+    },
+    {
+      "titulo": "Preços da Madgicx",
+      "url": "https://madgicx.com/pricing"
+    },
+    {
+      "titulo": "Preços da Atria",
+      "url": "https://www.tryatria.com/pricing"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "R05",
+  "ideia": "Masterização e separação de faixas por IA para músicos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado: LANDR, Ditto e BandLab grátis já falam PT; a diferença seriam predefinições de funk, sertanejo e gospel"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Predefinições de reggaeton como diferença; concorrência em espanhol não checada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Mesma ferramenta em espanhol; concorrência espanhola não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "SoundBoost.ai",
+    "site": "https://soundboost.ai/",
+    "sede": "Turquia",
+    "o_que_vende": "Estúdio de IA para músicos: masterização por texto com faixa do Spotify como referência, separação de faixas e gerador de clipe",
+    "por_que_principal": "~US$ 46 mil em 30 dias e ~US$ 38 mil de MRR, com ~3.200 assinantes (declarado, Starter Story, 09/12/2026); gasta ~US$ 1 mil/mês na Meta",
+    "meta": {
+      "status": "ok",
+      "pagina": "SoundBoost",
+      "page_id": "102643939390632",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102643939390632",
+      "ativos_total": 47,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 40,
+        "PT": 0,
+        "US": 44
+      },
+      "mais_antigo_dias": 44
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1156425310658876",
+      "inicio": "2026-11-13",
+      "dias": 44,
+      "formato": "vídeo",
+      "titulo": "AI Music Video Generator",
+      "texto": "Your song, directed. Upload a track and our AI music video generator storyboards every scene for you to approve, then cuts a full-length music video to your beat. Start with a free 30-second storyboard preview.",
+      "cta": "See details",
+      "destino": "https://soundboost.ai/music-video-generator",
+      "pais": "ES",
+      "pagina": "SoundBoost",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Ditto Music",
+      "site": "https://dittomusic.com/pt/mastering",
+      "meta": {
+        "status": "ok",
+        "pagina": "Ditto Music",
+        "page_id": "123964770978398",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=123964770978398",
+        "ativos_total": 152,
+        "por_pais": {
+          "BR": 5,
+          "MX": 19,
+          "ES": 22,
+          "PT": 0
+        },
+        "mais_antigo_dias": 601
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1015172707423271",
+        "dias": 601
+      }
+    },
+    {
+      "nome": "LANDR",
+      "site": "https://blog.landr.com/pt-br/synapse/",
+      "meta": {
+        "status": "ok",
+        "pagina": "LANDR",
+        "page_id": "1446078905621594",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1446078905621594",
+        "ativos_total": 102,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 54,
+          "PT": 54
+        },
+        "mais_antigo_dias": 101
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2020961851922587",
+        "dias": 101
+      }
+    }
+  ],
+  "leitura": "Lotado: LANDR, Ditto (US$ 5 por faixa) e BandLab grátis já falam PT. Diferença possível: predefinições de gêneros locais. Risco: categoria com opção grátis e receita só declarada. Preço do SoundBoost não visto.",
+  "fontes": [
+    {
+      "titulo": "Starter Story: receita declarada do SoundBoost.ai",
+      "url": "https://www.starterstory.com/stories/how-i-built-it-45k-month-ai-micro-saas"
+    },
+    {
+      "titulo": "SoundBoost.ai",
+      "url": "https://soundboost.ai/"
+    },
+    {
+      "titulo": "Ditto Music: masterização por IA em PT",
+      "url": "https://dittomusic.com/pt/mastering"
+    }
+  ]
+}

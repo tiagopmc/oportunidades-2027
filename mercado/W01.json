@@ -1,0 +1,78 @@
+{
+  "id": "W01",
+  "ideia": "Moderação de comentários de anúncios com IA (Facebook, Instagram e TikTok)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum anunciante da solução na Biblioteca de Anúncios em 26/12/2026 e nenhum app do tipo nas lojas; o público é quem já anuncia com verba."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só vizinhos anunciam no México; o único concorrente localizado, o NapoleonCat, começa em US$ 119/mês e o degrau de US$ 29 só existe em inglês."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Mídia vazia na Espanha; o líder italiano cobra de US$ 29 a 249 só em inglês, e o NapoleonCat em espanhol parte de US$ 119/mês."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Frase exata sem nenhum anúncio em Portugal e mesmo idioma do Brasil, o que reaproveita produto e criativos."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Só 1 anúncio na frase exata e nenhum vendedor da solução; usa a mesma versão em espanhol do México."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Zero anúncios na frase exata e nenhum vendedor da solução; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "NapoleonCat",
+    "site": "https://napoleoncat.com",
+    "sede": "Polônia",
+    "o_que_vende": "Gestão de redes sociais que modera comentários de anúncios, inclusive dark posts, 24 h por dia; site em 8 idiomas, com português e espanhol.",
+    "preco": "A partir de US$ 139/mês, ou US$ 119/mês no plano anual (Expert)",
+    "por_que_principal": "É o único concorrente localizado em português e espanhol que modera anúncios; a receita do modelo é provada por uma startup italiana e pela FeedGuardians.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "FeedGuardians",
+      "site": "https://feedguardians.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha de preço e de degrau: ninguém vende moderação barata em PT/ES e a mídia está vazia. A startup italiana que mais fatura é anônima. Risco: depende da aprovação da Meta para mexer em comentários, e a Meta pode lançar moderação nativa.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: startup italiana de moderação de comentários",
+      "url": "https://trustmrr.com/startup/confidential-startup-72"
+    },
+    {
+      "titulo": "TrustMRR: FeedGuardians",
+      "url": "https://trustmrr.com/startup/feedguardians"
+    },
+    {
+      "titulo": "NapoleonCat: preços",
+      "url": "https://napoleoncat.com/pricing/"
+    }
+  ]
+}

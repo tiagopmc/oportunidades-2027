@@ -1,0 +1,111 @@
+{
+  "id": "W16",
+  "ideia": "Cartão animado de ocasião com o rosto da família: dança com ritmo local e abraço à distância",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O JibJab tem 20.601 avaliações no Brasil sem português e acabou de ligar anúncios em inglês; dança com ritmo local é a diferença."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Nenhum anúncio do tema em Portugal antes do JibJab, que entrou com 14 anúncios em inglês."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Só um convite animado com o rosto do bebê anuncia há 77 dias; o JibJab entrou em inglês."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Mídia fraca (o JibJab, em inglês, há 1 dia), mas lojas lotadas por apps de dança com o rosto."
+    }
+  ],
+  "concorrente": {
+    "nome": "JibJab",
+    "site": "https://www.jibjab.com",
+    "sede": "EUA",
+    "o_que_vende": "Cartões, convites e vídeos animados com o rosto da pessoa, e pacotes de fotos com IA, em inglês e espanhol.",
+    "por_que_principal": "É o líder que prova o modelo: 263.178 avaliações nos EUA e 20.601 no Brasil; ligou anúncios em inglês no BR, MX, ES e PT na véspera da coleta (26/12/2026).",
+    "meta": {
+      "status": "ok",
+      "pagina": "JibJab",
+      "page_id": "7504006361",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=7504006361",
+      "ativos_total": 48,
+      "por_pais": {
+        "BR": 16,
+        "PT": 15,
+        "MX": 16,
+        "ES": 16,
+        "US": 16
+      },
+      "mais_antigo_dias": 815
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1375599063404123",
+      "inicio": "2024-10-03",
+      "dias": 815,
+      "formato": "dinâmico",
+      "titulo": "Stick Your Face In Personalized Birthday Invites",
+      "texto": "Make your invites as fun as you are with a range of personalized online invitations!",
+      "cta": "Learn more",
+      "destino": "https://www.jibjab.com/invites/browse/birthday-party-invitations-online",
+      "pais": "US",
+      "pagina": "JibJab",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Revivapic (abraço com IA)",
+      "site": "https://abraco.revivapic.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Restauração de fotos e edição RevivaPic",
+        "page_id": "899980499857573",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=899980499857573",
+        "ativos_total": 96,
+        "por_pais": {
+          "BR": 96,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 81
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4476048105968554",
+        "dias": 81
+      }
+    },
+    {
+      "nome": "Face Dance",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "A janela fecha: o JibJab entrou nos 4 países em inglês e a primeira cópia que traduzir a copy fecha a brecha. Lojas lotadas (FaceDance com 153,9 mil no Play) e ticket baixo. Preço do JibJab não coletado.",
+  "fontes": [
+    {
+      "titulo": "App Store Brasil: JibJab",
+      "url": "https://apps.apple.com/br/app/jibjab-christmas-cards-ai/id875561136"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: JibJab",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=7504006361"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do abraço (Revivapic)",
+      "url": "https://www.facebook.com/ads/library/?id=2825353074515768"
+    }
+  ]
+}

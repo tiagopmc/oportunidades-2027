@@ -1,0 +1,134 @@
+{
+  "id": "P01",
+  "ideia": "Miniatura 3D do pet a partir de foto, com prévia 3D grátis (físico sob demanda)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Só artesãos anunciam (amigujuli, amigurumi, 207 dias), e loja estrangeira não certificada paga 60% de imposto de importação"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só artesãos e estúdios 3D locais (c), como Hexalab ('desde $600', 60 dias); a Meshy cobra em dólar e não confirma envio ao MX"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Só artesãos nas buscas feitas; cobrança local pelo Mercado Pago (34% do e-commerce) via EBANX"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Só artesãos nas buscas feitas; Nequi e PSE somam 55% do e-commerce e pedem rota local (EBANX ou dLocal Go)"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 5,
+      "motivo": "Só artesãos nas buscas feitas; cartão com 44% de bandeiras locais e Webpay pedem rota local de cobrança"
+    }
+  ],
+  "concorrente": {
+    "nome": "shingirl.com",
+    "site": "https://www.shingirl.com",
+    "o_que_vende": "Figura realista do pet feita a partir de foto (e almofada de pelúcia), vendida por anúncio nos EUA, no Reino Unido e na Austrália",
+    "por_que_principal": "Anunciante que domina a categoria em inglês: 182 anúncios ativos nos EUA e o top 10 de impressões inteiro no ar há 90+ dias desde 18/06/2026",
+    "meta": {
+      "status": "ok",
+      "pagina": "shingirl.com",
+      "page_id": "113965256955235",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113965256955235",
+      "ativos_total": 181,
+      "por_pais": {
+        "BR": 0,
+        "MX": 163,
+        "AR": 0,
+        "CO": 0,
+        "CL": 0,
+        "ES": 164,
+        "PT": 163,
+        "US": 164
+      },
+      "mais_antigo_dias": 192
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2065245800727803",
+      "inicio": "2026-06-18",
+      "dias": 192,
+      "formato": "dinâmico",
+      "titulo": "Turn Your Pet Photo Into Art",
+      "texto": "Turn your favorite pet photo into a lifelike custom figurine. A beautiful keepsake that keeps their sweetest look close forever. -> https://www.shingirl.com/5150",
+      "cta": "Shop now",
+      "destino": "https://www.shingirl.com/5150",
+      "pais": "MX",
+      "pagina": "shingirl.com",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Meshy",
+      "site": "https://www.meshy.ai/shop",
+      "meta": {
+        "status": "ok",
+        "pagina": "Meshy",
+        "page_id": "356321574233840",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=356321574233840",
+        "ativos_total": 486,
+        "por_pais": {
+          "BR": 76,
+          "MX": 72,
+          "ES": 168,
+          "PT": 164
+        },
+        "mais_antigo_dias": 83
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4759714080927657",
+        "dias": 83
+      }
+    },
+    {
+      "nome": "amigujuli",
+      "meta": {
+        "status": "ok",
+        "pagina": "amigujuli",
+        "page_id": "103718331584767",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103718331584767",
+        "ativos_total": 13,
+        "por_pais": {
+          "BR": 8,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 212
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1021801097463481",
+        "dias": 212
+      }
+    }
+  ],
+  "leitura": "A prova de pagamento mais forte é japonesa: a DMM vendeu 10 mil peças até 17/08/2026. No BR e no MX só há artesão, mas é físico: margem de ~40%, quebra, atraso e o 'não parece o meu pet'. A prévia 3D antes de pagar já existe em inglês.",
+  "fontes": [
+    {
+      "titulo": "MONOist sobre as 10 mil peças da DMM",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/31/news011.html"
+    },
+    {
+      "titulo": "Anúncio da shingirl.com na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=2065245800727803"
+    },
+    {
+      "titulo": "Anúncio da amigujuli na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1738752757152035"
+    }
+  ]
+}

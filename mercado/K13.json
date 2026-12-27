@@ -1,0 +1,124 @@
+{
+  "id": "K13",
+  "ideia": "Editora com IA: tradução, audiolivro e distribuição para autores",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado: Clube de Autores (183 dias; audiobook R$ 699, tradução R$ 399) e Uiclap grátis; sobra tradução e audiolivro com a voz do autor"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Concorrentes fracos (Blogui, Ciberautores); a Spines começou em espanhol em 02/11, com 24 anúncios"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Lotado: Club de Autores (184 dias), Spines (22 anúncios) e Editorial Círculo Rojo"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O Clube de Autores já atua em Portugal; o resto do mercado não foi checado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Spines",
+    "site": "https://spines.com/",
+    "sede": "Israel",
+    "o_que_vende": "Editora com agentes de IA: revisão, capa, diagramação, e-book, impresso sob demanda, audiolivro com voz clonada do autor e tradução",
+    "preco": "Pacotes de US$ 3 mil a 20 mil, a maioria de US$ 5 mil a 7 mil",
+    "por_que_principal": "US$ 50 mi de run-rate (+400%) e US$ 64 mi captados (declarado à Fortune em 09/11/2026); 615 anúncios, com cartão de 218 dias e espanhol no MX e na ES",
+    "meta": {
+      "status": "ok",
+      "pagina": "Spines US",
+      "page_id": "623758871767087",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=623758871767087",
+      "ativos_total": 579,
+      "por_pais": {
+        "BR": 1,
+        "MX": 13,
+        "ES": 13,
+        "PT": 1,
+        "US": 366
+      },
+      "mais_antigo_dias": 222
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4521199068155699",
+      "inicio": "2026-05-19",
+      "dias": 222,
+      "formato": "vídeo",
+      "texto": "✨ No one believed I could publish my book - until 𝐒𝐩𝐢𝐧𝐞𝐬 made it happen. Five weeks later, my story was live on Amazon. Smooth, easy, empowering. This isn’t just publishing. It’s partnership.",
+      "pagina": "Spines US",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Clube de Autores",
+      "site": "https://clubedeautores.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Clube de Autores",
+        "page_id": "123478361028950",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=123478361028950",
+        "ativos_total": 79,
+        "por_pais": {
+          "BR": 28,
+          "MX": 0,
+          "ES": 0,
+          "PT": 15
+        },
+        "mais_antigo_dias": 188
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1059430169742815",
+        "dias": 188
+      }
+    },
+    {
+      "nome": "Uiclap",
+      "site": "https://uiclap.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Uiclap",
+        "page_id": "632207097294769",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=632207097294769",
+        "ativos_total": 28,
+        "por_pais": {
+          "BR": 14,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 82
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1115920117631639",
+        "dias": 82
+      }
+    }
+  ],
+  "leitura": "Tíquete alto paga o CAC, mas o Clube de Autores já vende serviços de IA no BR e na ES com anúncios duráveis, e a Spines entrou em espanhol. Brecha: tradução e audiolivro com a voz do autor para livros de autoridade. Risco: reputação do livro feito com IA e regras da KDP.",
+  "fontes": [
+    {
+      "titulo": "Fortune: captação e receita da Spines",
+      "url": "https://fortune.com/2026/11/09/publisher-spines-raises-64-million-in-new-funding-to-accelerate-effort-to-automate-book-publishing-with-ai-agents/"
+    },
+    {
+      "titulo": "Anúncio da Spines na Biblioteca da Meta (218 dias)",
+      "url": "https://www.facebook.com/ads/library/?id=4521199068155699"
+    },
+    {
+      "titulo": "Clube de Autores",
+      "url": "https://clubedeautores.com.br/"
+    }
+  ]
+}

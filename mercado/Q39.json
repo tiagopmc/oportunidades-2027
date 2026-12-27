@@ -1,0 +1,105 @@
+{
+  "id": "Q39",
+  "ideia": "Apelação assistida de conta suspensa pela rota oficial de cada país",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Na UE, 12 órgãos certificados do DSA resolvem de graça ou barato; o ADR Center já anuncia na ES há 136 dias, com 308 mil de alcance"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "O WhatsApp tem 9,7% de solução e 13,3/100 de satisfação no Portal da Queixa; as queixas citam falta de suporte humano"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "Instagram, WhatsApp e Google respondem 0% no Reclame Aqui; golpistas cobram R$ 75 por Pix para «recuperar» a conta"
+    }
+  ],
+  "concorrente": {
+    "nome": "ADR Center (ODS)",
+    "site": "https://ods.adrcenter.it/",
+    "sede": "Itália (Roma)",
+    "o_que_vende": "Órgão de resolução extrajudicial certificado pelo DSA: revisa conta, post ou página removidos por plataformas",
+    "preco": "Grátis para o usuário; a plataforma paga o procedimento",
+    "por_que_principal": "É a rota oficial que compete com o produto: certificada pela AGCOM e já anunciando na ES (136 dias, 308 mil de alcance)",
+    "meta": {
+      "status": "ok",
+      "pagina": "ADR Center",
+      "page_id": "104297939724808",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104297939724808",
+      "ativos_total": 10,
+      "por_pais": {
+        "ES": 1,
+        "PT": 1,
+        "BR": 0,
+        "MX": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 185
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1563752258466637",
+      "inicio": "2026-06-25",
+      "dias": 185,
+      "formato": "imagem",
+      "titulo": "Avvia Reclamo",
+      "texto": "Un post rimosso. Un account bloccato. Una pagina chiusa. Succede a milioni di utenti in Europa, spesso anche dopo aver presentato un reclamo direttamente alla piattaforma. Il Digital Services Act europeo ti dà il…",
+      "cta": "See details",
+      "destino": "https://ods.adrcenter.it/it/dispute/start",
+      "pagina": "ADR Center",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Sterling Sky",
+      "site": "https://www.sterlingsky.ca/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Guimarães & Gallucci Advogados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Guimarães & Gallucci Advogados Associados",
+        "page_id": "585318034893165",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=585318034893165",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 3,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 90
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1330925550106380",
+        "dias": 90
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR só advogados e golpistas de recuperação falam com quem teve a conta suspensa; na UE a rota oficial é grátis e já anuncia. Risco: anúncio de recuperação de conta tende a ser reprovado, não há garantia de êxito e há a OAB no BR.",
+  "fontes": [
+    {
+      "titulo": "Comissão Europeia: resolução extrajudicial do DSA",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement"
+    },
+    {
+      "titulo": "ADR Center: serviço ODS",
+      "url": "https://ods.adrcenter.it/"
+    },
+    {
+      "titulo": "Sterling Sky: resgate de perfil suspenso",
+      "url": "https://www.sterlingsky.ca/google-business-profile-suspension-help/"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "K06",
+  "ideia": "Agente que se candidata sozinho às vagas (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Dor de massa e AIApply com 94 anúncios em inglês; mas a Gupy proíbe candidatura em nome de terceiros"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "AIApply com 94 anúncios em inglês e nenhum anunciante local de candidatura automática; termos locais não checados"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "AIApply com 93 anúncios; o InfoJobs proíbe «software o scripts» e bloqueia inscrição em massa"
+    }
+  ],
+  "concorrente": {
+    "nome": "Tsenta",
+    "site": "https://tsenta.com/",
+    "sede": "EUA",
+    "o_que_vende": "Agente de IA que se candidata sozinho às vagas em nome de quem procura emprego; tem ficha em PT no Play, com 10 mil+ instalações",
+    "preco": "Menos de US$ 40 por mês (copy dos anúncios)",
+    "por_que_principal": "Declara ~US$ 3 mi anualizados em três meses (YC); anuncia por parceria com criadores, com 13 anúncios e cartões de 132 dias, quase todos nos EUA",
+    "meta": {
+      "status": "ok",
+      "pagina": "Singh in USA",
+      "page_id": "1177104278811699",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1177104278811699",
+      "ativos_total": 13,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 12
+      },
+      "mais_antigo_dias": 136
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2556149754848162",
+      "inicio": "2026-08-13",
+      "dias": 136,
+      "formato": "vídeo",
+      "texto": "Comment ‘Job’ to receive my special link to get 25% discount for the first month. Or use coupon code ‘SRIRAM25’ in Tsenta.com #tsenta #tsentaai #jobsearch #jobs #internationalstudents",
+      "cta": "Sign up",
+      "destino": "https://tsenta.com/r/sriram",
+      "pais": "US",
+      "pagina": "Singh in USA",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "AI Apply",
+      "site": "https://aiapply.co/",
+      "meta": {
+        "status": "ok",
+        "pagina": "AI Apply",
+        "page_id": "156455650886383",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=156455650886383",
+        "ativos_total": 418,
+        "por_pais": {
+          "BR": 94,
+          "MX": 94,
+          "ES": 94,
+          "PT": 91
+        },
+        "mais_antigo_dias": 215
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1322117609986431",
+        "dias": 215
+      }
+    },
+    {
+      "nome": "DirectRoles",
+      "site": "https://directroles.net/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Vetado: a Gupy proíbe candidatar-se em nome de terceiros e o InfoJobs bloqueia inscrição em massa, e quem perde a conta é o candidato. A demanda existe e a AIApply já anuncia nos três países. A versão testável é o K06-S, com envio pelo próprio candidato.",
+  "fontes": [
+    {
+      "titulo": "Termos de uso da Gupy para candidatos",
+      "url": "https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos"
+    },
+    {
+      "titulo": "Condições de uso do InfoJobs",
+      "url": "https://www.infojobs.net/lex.xhtml"
+    },
+    {
+      "titulo": "TrustMRR: DirectRoles, receita verificada",
+      "url": "https://trustmrr.com/startup/directroles"
+    }
+  ]
+}

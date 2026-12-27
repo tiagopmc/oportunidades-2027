@@ -1,0 +1,88 @@
+{
+  "id": "C1-10",
+  "ideia": "Cômodo Novo: redecorar por foto ou vídeo, com lista de compras",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Candidato das notas pela cultura de reforma; a busca por IA de decoração só foi verificada na França e no BR"
+    },
+    {
+      "cc": "IT",
+      "pais": "Itália",
+      "prioridade": 2,
+      "motivo": "Candidato pela cultura de reforma (hipótese); busca por IA de decoração não verificada na Itália"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "Candidato pela cultura de reforma (hipótese); no BR, 'prompt para decorar ambientes' é o 10º termo de IA, sinal na mesma língua"
+    },
+    {
+      "cc": "DE",
+      "pais": "Alemanha",
+      "prioridade": 4,
+      "motivo": "Candidato pela cultura de reforma (hipótese); o checkout pede PayPal, 33% do e-commerce"
+    }
+  ],
+  "concorrente": {
+    "nome": "Google Gemini",
+    "site": "https://gemini.google.com",
+    "sede": "EUA",
+    "o_que_vende": "Assistente de IA do Google que gera e edita imagens a partir de uma foto; redesenhar um cômodo sai de graça no uso básico",
+    "preco": "Grátis no uso básico",
+    "por_que_principal": "Vizinho, não concorrente dedicado: nenhum app de redecoração foi pesquisado, e o que mais pesa é o grátis. Gemini e ChatGPT já 'fazem de graça' o redesenho a partir da foto",
+    "meta": {
+      "status": "ok",
+      "pagina": "Google Gemini App",
+      "page_id": "454530611082670",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=454530611082670",
+      "ativos_total": 819,
+      "por_pais": {
+        "ES": 30,
+        "IT": 20,
+        "PT": 1,
+        "DE": 42,
+        "BR": 14,
+        "MX": 7,
+        "US": 239
+      },
+      "mais_antigo_dias": 160
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1574427457418510",
+      "inicio": "2026-07-20",
+      "dias": 160,
+      "formato": "dinâmico",
+      "texto": "Get custom meal plans and streamline your grocery shopping. Download Gemini today.",
+      "cta": "Download",
+      "destino": "http://itunes.apple.com/app/id6477489729",
+      "pais": "MX",
+      "pagina": "Google Gemini App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "ChatGPT",
+      "site": "https://chatgpt.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Só há sinal de atenção (buscas na França e no BR) e nenhum app dedicado foi pesquisado. O grátis já faz o redesenho; a brecha seria a lista de compras e o lead para lojas (B2B), sem prova de que alguém pague.",
+  "fontes": [
+    {
+      "titulo": "Year in Search 2026 da França",
+      "url": "https://trends.withgoogle.com/year-in-search/2026/fr/"
+    },
+    {
+      "titulo": "Year in Search 2026 do Brasil",
+      "url": "https://trends.withgoogle.com/year-in-search/2026/br/"
+    }
+  ]
+}

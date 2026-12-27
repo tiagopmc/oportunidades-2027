@@ -1,0 +1,115 @@
+{
+  "id": "K03",
+  "ideia": "Simulado TCF/TEF Canadá com correção por IA e interface PT/ES",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Tatiana Rebello anuncia preparatório TCF/TEF há 248 dias, sem simulado nem IA; o FreeTCF tem só 10 mil+ instalações no Play BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, só a Ruta B2 · TCF para Latinos, com 1 anúncio de 23/12; nenhum app de TCF passa de 100 mil+ no Play MX"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita o produto do MX; a demanda colombiana pelo TCF não foi medida nesta rodada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Nenhum anunciante de TCF na Espanha; o elo dos hispânicos com o Canadá não foi medido"
+    },
+    {
+      "cc": "MA",
+      "pais": "Marrocos",
+      "prioridade": 5,
+      "motivo": "Packs Nabil anuncia simulado TCF a US$ 14 no Marrocos; africanos e magrebinos são o grosso dos convidados (versão FR/EN)"
+    },
+    {
+      "cc": "DZ",
+      "pais": "Argélia",
+      "prioridade": 6,
+      "motivo": "Packs Nabil também anuncia na Argélia; público francófono, atendido pela versão FR/EN do simulado"
+    }
+  ],
+  "concorrente": {
+    "nome": "FreeTCF",
+    "site": "https://play.google.com/store/apps/details?id=com.freetcf",
+    "sede": "Canadá",
+    "o_que_vende": "Simulados do TCF Canada, a prova de francês aceita pela imigração canadense; o app tem ficha em português no Play",
+    "preco": "US$ 9,99/semana ou US$ 19,99/mês (app TCF Canada Practice & Tests)",
+    "por_que_principal": "MRR de US$ 18.902 verificado por RevenueCat, recuando desde o pico de setembro (TrustMRR, 23/12/2026); 1º no Play BR para «TCF Canada» e sem página de anúncios",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Fluenzu - TEF Canada",
+      "site": "https://tefcanada.fluenzu.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Fluenzu - TEF Canada",
+        "page_id": "746098498584300",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=746098498584300",
+        "ativos_total": 160,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 95
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1635707178573788",
+        "dias": 95
+      }
+    },
+    {
+      "nome": "Tatiana Rebello Francês",
+      "site": "https://tatianarebellofrances.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tatiana Rebello Francês",
+        "page_id": "113398278367721",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113398278367721",
+        "ativos_total": 118,
+        "por_pais": {
+          "BR": 53,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 252
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1887362452395055",
+        "dias": 252
+      }
+    }
+  ],
+  "leitura": "Brecha: ninguém vende simulado com IA em PT/ES na Meta, e a Espanha está vazia. Risco: receita pequena e recuando, demanda lusófona e hispânica não medida e regras do IRCC que mudam todo ano; o grosso dos convidados é francófono, o que pede versão FR/EN.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: FreeTCF, receita verificada",
+      "url": "https://trustmrr.com/startup/freetcf.md"
+    },
+    {
+      "titulo": "IRCC: rodadas do Express Entry em 2026",
+      "url": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
+    },
+    {
+      "titulo": "Anúncio de Tatiana Rebello Francês na Biblioteca da Meta",
+      "url": "https://www.facebook.com/ads/library/?id=1318308889639813"
+    }
+  ]
+}

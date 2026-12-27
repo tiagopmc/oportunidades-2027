@@ -1,0 +1,67 @@
+{
+  "id": "R07",
+  "ideia": "Crescimento no LinkedIn com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado: MagicPost, RedactAI e Publer já falam PT; a diferença possível é «voz vira post» pelo WhatsApp"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Espanhol não checado nesta rodada; ferramentas francesas do setor já estão traduzidas"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Espanhol não checado; esse público B2B se compra melhor dentro do LinkedIn que na Meta"
+    }
+  ],
+  "concorrente": {
+    "nome": "Podawaa",
+    "site": "https://podawaa.com/",
+    "sede": "França",
+    "o_que_vende": "Ferramenta para publicar, agendar, engajar e medir resultados no LinkedIn",
+    "preco": "€ 59 a 159 por mês",
+    "por_que_principal": "MRR de US$ 56.396 com 571 assinaturas e 90% de margem, verificado por Stripe (TrustMRR, 23/12/2026); estável entre US$ 55 e 72 mil/mês em 2026",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "MagicPost",
+      "site": "https://magicpost.in/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Supergrow",
+      "site": "https://supergrow.ai/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Lotado: MagicPost, RedactAI e Publer já falam PT, e o LinkedIn tem IA própria e é contra automação. Diferença possível: «voz vira post». Risco: canal fraco na Meta, porque esse público se compra dentro do LinkedIn. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Podawaa, receita verificada",
+      "url": "https://trustmrr.com/startup/podawaa.md"
+    },
+    {
+      "titulo": "MagicPost: ferramentas de LinkedIn em PT",
+      "url": "https://magicpost.in/pt-br/blog/melhores-ferramentas-linkedin-para-ghostwriters"
+    },
+    {
+      "titulo": "Publer: gerador de posts para LinkedIn em PT",
+      "url": "https://publer.com/pt/tools/linkedin-post-generator"
+    }
+  ]
+}

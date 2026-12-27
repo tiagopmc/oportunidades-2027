@@ -1,0 +1,55 @@
+{
+  "id": "W35",
+  "ideia": "Entrevista animada da criança com a voz real, em desenho",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta só há vizinhos (o desenho da criança que vira produto) e nas lojas poucos apps: formato inédito em português."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum vendedor do formato; só vizinhos, como camiseta feita do desenho da criança."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "Formato inédito em português e lojas com poucos apps; reaproveita a versão do Brasil."
+    }
+  ],
+  "concorrente": {
+    "nome": "ToonyVision",
+    "site": "https://toonyvision.com",
+    "o_que_vende": "Vídeo-presente em que um desenho fala com o rosto e a voz de quem manda, para o Dia das Mães e mais 15 ocasiões.",
+    "preco": "A partir de US$ 14,99",
+    "por_que_principal": "É a única oferta pronta achada do formato, com preço público, mas sem nenhuma avaliação; sem página achada na Meta.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Send A Scene",
+      "site": "https://www.send-a-scene.co.uk",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro e sem prova de pagamento. A ElevenLabs proíbe voz ou avatar com semelhança de menor real, mesmo com os pais de acordo, e a LGPD exige consentimento dos pais. Sede da ToonyVision não verificada.",
+  "fontes": [
+    {
+      "titulo": "ToonyVision: vídeo de Dia das Mães",
+      "url": "https://toonyvision.com/collections/mothers-day-personalized-cartoon-video-gift"
+    },
+    {
+      "titulo": "Send A Scene: vídeo de presente a partir de fotos",
+      "url": "https://www.send-a-scene.co.uk/post/personalised-mothers-day-video-gift-from-photos"
+    }
+  ]
+}

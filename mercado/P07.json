@@ -1,0 +1,90 @@
+{
+  "id": "P07",
+  "ideia": "App de casal diário em PT-BR",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app de casal no top 100; o Couple Joy já tem PT, mas só 1,2 mil avaliações, e o Paired não tem PT (146 no BR)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Mesma língua do app; mercado não medido nas notas"
+    }
+  ],
+  "concorrente": {
+    "nome": "Couple Joy",
+    "site": "https://couplejoyapp.com",
+    "o_que_vende": "App de casal com pergunta do dia, widget, sequências e jogos, em 15 idiomas, incluindo português e espanhol",
+    "preco": "R$ 14,90 / 39,90 / 49,90; 'reparar sequência' R$ 1,90–9,90",
+    "por_que_principal": "Único app de casal já traduzido para PT: domina o MX (~28 mil avaliações) e a ES (10 mil), mas tem só 1,2 mil avaliações no BR",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Paired",
+      "site": "https://www.paired.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Paired",
+        "page_id": "107665994137268",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107665994137268",
+        "ativos_total": 57,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 185
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4253700428107841",
+        "dias": 185
+      }
+    },
+    {
+      "nome": "Couple App para casais",
+      "site": "https://www.coupleapp.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Couple App para casais",
+        "page_id": "1396514913553690",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1396514913553690",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 39
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=965310993033232",
+        "dias": 39
+      }
+    }
+  ],
+  "leitura": "O BR é o único espaço (c): ninguém domina, mas a disposição a pagar é baixa e o Couple Joy já fala PT. Zero anúncio na Biblioteca não é gap: o Couple Joy vende pela loja. Os dois parceiros precisam instalar.",
+  "fontes": [
+    {
+      "titulo": "Couple Joy na App Store do México",
+      "url": "https://apps.apple.com/mx/app/couple-joy-relationship-app/id1624758651"
+    },
+    {
+      "titulo": "Couple Joy na App Store do Brasil",
+      "url": "https://apps.apple.com/br/app/id1624758651"
+    },
+    {
+      "titulo": "Anúncio do Paired na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=4253700428107841"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "Q36",
+  "ideia": "Vigia fiscal do CNPJ independente do contador",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "PGDAS-D entregue com atraso sem aviso e guias não geradas por contadores online (Reclame Aqui, 2026); na Meta só contadores"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Depois: «opinión de cumplimiento» tem 255 anúncios e assessorias prometem evitar multas do SAT (até 156 dias); nenhum vigia para o dono"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: um escritório vende por € 19,95/mês o controle das notificações da Fazenda (91 dias), sinal de que se paga"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Nenhum produto para o dono achado; há APIs de certidões (Infosimples), e contadores e assessorias ocupam a mídia",
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1493322871881417",
+      "inicio": "2025-11-18",
+      "dias": 404,
+      "formato": "vídeo",
+      "texto": "🚨 MEI com DAS atrasado, atenção! Muita gente deixa acumular achando que “dá pra resolver depois”, mas o problema só cresce: ❌ Juros e multas aumentam todo mês ❌ Seu CNPJ pode ser bloqueado ❌ E você perde seus direitos…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Seuassessormei",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Seuassessormei",
+      "meta": {
+        "status": "ok",
+        "pagina": "Seuassessormei",
+        "page_id": "260110990529521",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=260110990529521",
+        "ativos_total": 5,
+        "por_pais": {
+          "BR": 4,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 404
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1493322871881417",
+        "dias": 404
+      }
+    },
+    {
+      "nome": "Gonzalbes España",
+      "meta": {
+        "status": "ok",
+        "pagina": "Gonzalbes España",
+        "page_id": "116016484846693",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=116016484846693",
+        "ativos_total": 27,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 23,
+          "PT": 0
+        },
+        "mais_antigo_dias": 474
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1133482582055166",
+        "dias": 474
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: no BR só contadores e assessorias de MEI anunciam (até 401 dias) e ninguém vende o vigia independente. Risco: escrituração e declaração são do contador, procuração e certificado digital viram risco de segurança e é um motor por país.",
+  "fontes": [
+    {
+      "titulo": "PGDAS-D entregue com atraso no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/contaagil-contabilidade/atraso-na-entrega-do-pgdas-d-sem-aviso-risco-grave-ao-cnpj-e-ao-cpf-alem-de-cobranca-por-certidoes-nao-prestadas_lbWoT7TBFb01uNB0/"
+    },
+    {
+      "titulo": "Multas por atraso de contas no Reino Unido (gov.uk)",
+      "url": "https://www.gov.uk/annual-accounts/penalties-for-late-filing"
+    }
+  ]
+}

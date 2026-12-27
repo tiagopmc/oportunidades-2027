@@ -1,0 +1,90 @@
+{
+  "id": "Q50",
+  "ideia": "Busca de academias pelo plano do agregador, com mapa",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Acesso e planos são 45% das queixas de 1 estrela das academias no Play BR (Wellhub 42%), com pedido de mapa"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "A Wellhub anuncia há 135 dias e revendedores do TotalPass há até 248; a falta de mapa por plano não foi checada no MX"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: Wellhub e Urban Sports Club anunciam pouco na ES (5 e 8 anúncios); a Espanha não foi pesquisada a fundo"
+    }
+  ],
+  "concorrente": {
+    "nome": "Wellhub",
+    "site": "https://wellhub.com/",
+    "sede": "EUA (Nova York)",
+    "o_que_vende": "Assinatura corporativa que dá acesso a academias, aulas e apps de bem-estar (ex-Gympass)",
+    "por_que_principal": "Vizinho: é o próprio agregador, com anúncios de até 218 dias no BR; pode corrigir a falta de mapa e tirar o espaço do app independente",
+    "meta": {
+      "status": "ok",
+      "pagina": "Wellhub",
+      "page_id": "227209097375810",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=227209097375810",
+      "ativos_total": 166,
+      "por_pais": {
+        "BR": 143,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 221
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1278884264227548",
+      "inicio": "2026-05-20",
+      "dias": 221,
+      "formato": "carrossel",
+      "titulo": "Wellhub",
+      "texto": "Os melhores treinos, aulas com personal e apps de bem-estar por um preço que cabe no seu bolso.",
+      "cta": "Subscribe",
+      "destino": "https://wellhub.com/pt-br/recursos/bem-estar-ilimitado-sempre/",
+      "pais": "BR",
+      "pagina": "Wellhub",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "TotalPass",
+      "meta": {
+        "status": "ok",
+        "pagina": "TotalPass",
+        "page_id": "221221331699166",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=221221331699166",
+        "ativos_total": 106,
+        "por_pais": {
+          "BR": 68,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 33
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1080978304985325",
+        "dias": 33
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: o pedido de mapa vem dos próprios usuários dos agregadores, que podem resolver a falha a qualquer momento. Risco: depende dos dados e dos termos de uso do agregador e a receita é só de afiliado.",
+  "fontes": [
+    {
+      "titulo": "Avaliação da Wellhub no Play BR",
+      "url": "https://play.google.com/store/apps/details?id=com.gympass&hl=pt&gl=BR&reviewId=ae893a4a-a7dc-4230-9f9c-0db559174368"
+    }
+  ]
+}

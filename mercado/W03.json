@@ -1,0 +1,100 @@
+{
+  "id": "W03",
+  "ideia": "Scanner de revenda: foto do objeto, quanto vale e anúncio pronto para marketplaces de usados",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta só anunciam verticais (imóvel, carro, iPhone); ninguém vende o scanner genérico, e nas lojas o maior tem 182 avaliações."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "O Preloved AI vende em 8 idiomas e não tem português; o alvo é quem revende na Vinted em Portugal."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Busca com 979 anúncios, todos de verticais (câmeras, carros, casas); nenhum scanner genérico anuncia na Espanha."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Só verticais anunciam (iPhone, carro); o Stamp Value, que avalia selos, roda 2 anúncios há 486 dias."
+    }
+  ],
+  "concorrente": {
+    "nome": "Preloved AI",
+    "site": "https://apps.apple.com/gb/app/id6749449859",
+    "sede": "Reino Unido",
+    "o_que_vende": "App que transforma a foto da peça em título, descrição e preço para a Vinted e outros; 8 idiomas, sem português; quem vende copia e cola.",
+    "preco": "£ 4,99 (20 anúncios) a £ 29,99 (1.000 anúncios)",
+    "por_que_principal": "Prova o modelo com receita verificada pela RevenueCat: MRR de US$ 2.971 e 341 assinaturas em 26/12/2026, mas caiu 16,1% em 30 dias e não fala português.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1343138873927509",
+      "inicio": "2026-07-03",
+      "dias": 177,
+      "formato": "vídeo",
+      "titulo": "✨Seu novo Smartphone na Magazine Couto!",
+      "texto": "🍎📱 Tá pensando em sair do Android e finalmente ter um iPhone? Na Magazine Couto, a troca é simples! Pegamos o seu Android como parte do pagamento e te ajudamos a sair com um iPhone 12, 13, 14 ou 15. 💥 Avaliamos seu…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Magazine Couto",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Stamp Value",
+      "site": "https://apps.apple.com/app/id6504604156",
+      "meta": {
+        "status": "ok",
+        "pagina": "Stamp Value - Stamp Identifier",
+        "page_id": "660913507107986",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=660913507107986",
+        "ativos_total": 80,
+        "por_pais": {
+          "BR": 0,
+          "MX": 2,
+          "ES": 0,
+          "PT": 2
+        },
+        "mais_antigo_dias": 517
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1491522792226419",
+        "dias": 517
+      }
+    },
+    {
+      "nome": "BrocScan",
+      "site": "https://apps.apple.com/fr/app/id6820578685",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "A demonstração é forte e a mídia não tem scanner genérico em PT/ES, mas a receita de referência é pequena e em queda, há clones na Europa e o Google Lens é grátis. A Vinted exige primeira foto real, tirada pelo vendedor.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Preloved AI",
+      "url": "https://trustmrr.com/startup/startup-317809acec3d"
+    },
+    {
+      "titulo": "App Store Reino Unido: Preloved AI",
+      "url": "https://apps.apple.com/gb/app/id6749449859"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: Stamp Value",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=660913507107986"
+    }
+  ]
+}

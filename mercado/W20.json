@@ -1,0 +1,114 @@
+{
+  "id": "W20",
+  "ideia": "Vídeo de efeito em tendência a partir de 1 foto, com modelos de datas locais",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado: o CapCut anuncia há 88 dias e o DanceHit entrou há 18; a brecha seria só de modelos de datas locais (Carnaval, São João)."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "CapCut com 102 dias e Video Generator com 155; o AI Maker é o 20º em Graphics & Design no México."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Video Generator com 155 dias e DanceHit com 44 anúncios; o Kling AI é o 1º em Graphics & Design."
+    }
+  ],
+  "concorrente": {
+    "nome": "CapCut",
+    "site": "https://www.capcut.com",
+    "o_que_vende": "Editor de vídeo com IA que anima fotos e aplica efeitos de tendência, anunciado em português e espanhol.",
+    "por_que_principal": "Domina a mídia nos países de entrada com o mesmo gancho ('sua foto ganha vida com IA'): anúncios de 88 dias no Brasil e de 102 dias no México.",
+    "meta": {
+      "status": "ok",
+      "pagina": "CapCut",
+      "page_id": "100742038248287",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100742038248287",
+      "ativos_total": 467,
+      "por_pais": {
+        "BR": 47,
+        "MX": 45,
+        "ES": 14,
+        "PT": 1,
+        "US": 52
+      },
+      "mais_antigo_dias": 268
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2145302686258520",
+      "inicio": "2026-04-03",
+      "dias": 268,
+      "formato": "vídeo",
+      "titulo": "Edit Like a Pro with CapCut",
+      "texto": "Bring your ideas to life with powerful yet easy-to-use editing tools.",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+      "pagina": "CapCut",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "DanceHit",
+      "site": "https://dancehit.ai",
+      "meta": {
+        "status": "ok",
+        "pagina": "Make Your Move",
+        "page_id": "1360841187102318",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1360841187102318",
+        "ativos_total": 273,
+        "por_pais": {
+          "BR": 44,
+          "MX": 0,
+          "ES": 39,
+          "PT": 39
+        },
+        "mais_antigo_dias": 58
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1010855485367470",
+        "dias": 58
+      }
+    },
+    {
+      "nome": "AI Maker",
+      "meta": {
+        "status": "ok",
+        "pagina": "AI Maker - Go Viral with Trend Video Effects",
+        "page_id": "1252851871255324",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1252851871255324",
+        "ativos_total": 10,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 55
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1140140911897738",
+        "dias": 55
+      }
+    }
+  ],
+  "leitura": "Mercado lotado por CapCut, DanceHit e Kling AI, 1º em Graphics & Design nos 6 países. Quem usa muito come a margem e a Apple barra clones (regra 4.3b). Só vale com modelos de datas locais. Sede e preço do CapCut não coletados.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do CapCut no Brasil",
+      "url": "https://www.facebook.com/ads/library/?id=1558776615562169"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: DanceHit",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1360841187102318"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "P19",
+  "ideia": "Mini-jogos de marca com IA, sem prêmio por sorte",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Drimify tem site em PT, mas nenhum player brasileiro foi buscado (c); prêmio por sorte exige autorização da SPA, e o jogo de habilidade escapa"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum anunciante de 'gamificación para empresas' (a); a Easypromos atende em espanhol a partir de $ 29/mês"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "A busca de 'gamificación' só trouxe escolas e software de academia: nenhum SaaS de jogos de marca anunciando"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "'Gamificación' tem 169 anúncios, de escolas e software, sem jogos de marca"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 5,
+      "motivo": "Não pesquisado; a mesma oferta em espanhol da Easypromos alcança o país"
+    }
+  ],
+  "concorrente": {
+    "nome": "Easypromos",
+    "site": "https://www.easypromosapp.com/",
+    "sede": "Espanha",
+    "o_que_vende": "Plataforma para criar promoções, quizzes, jogos de habilidade e roletas de marca, em espanhol, com opção white label",
+    "preco": "$ 29, 49, 199 e 399/mês (moeda não informada) e plano Corporate",
+    "por_que_principal": "Domina a oferta em espanhol, idioma de 4 dos 5 países da lista, com entrada a $ 29/mês; a Drimify é o rival premium com site em PT",
+    "meta": {
+      "status": "ok",
+      "pagina": "Easypromos",
+      "page_id": "320613524647126",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=320613524647126",
+      "ativos_total": 8,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "CL": 0,
+        "ES": 3,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 67
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2414298569315407",
+      "inicio": "2026-10-21",
+      "dias": 67,
+      "formato": "imagem",
+      "titulo": "Guía para sorteos en Instagram",
+      "texto": "¿Vas a organizar un sorteo en Instagram? No se trata solo de publicar, recibir comentarios y elegir un ganador. Cuando detrás hay una marca, hay mucho más que controlar. Descubre cómo plantear un sorteo paso a paso…",
+      "cta": "Watch more",
+      "destino": "https://www.easypromosapp.com/blog/guia-completa-sorteo-comentarios-instagram/",
+      "pais": "ES",
+      "pagina": "Easypromos",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Drimify",
+      "site": "https://drimify.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "A Meta não é o canal: Drimify e similares quase não anunciam. No BR, sorteio, vale-brinde ou concurso exige autorização prévia da SPA (multa de até 100% dos prêmios); o produto precisa ser quiz ou habilidade, com cupom igual para todos.",
+  "fontes": [
+    {
+      "titulo": "Preços da Easypromos",
+      "url": "https://www.easypromosapp.com/pricing/"
+    },
+    {
+      "titulo": "Preços da Drimify",
+      "url": "https://drimify.com/en/pricing/"
+    },
+    {
+      "titulo": "Lei 5.768 (promoções comerciais)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5768.htm"
+    }
+  ]
+}

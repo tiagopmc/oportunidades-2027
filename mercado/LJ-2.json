@@ -1,0 +1,121 @@
+{
+  "id": "LJ-2",
+  "ideia": "Calorias por foto com base de pratos e porções brasileiros",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum contador de calorias no top grossing iOS do BR em 22/12/2026; a Fitia já está em português, mas tem só 891 avaliações aqui"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Mesma língua da base de pratos; CPM médio de US$ 5,88 na Meta e cobrança com MB WAY e Multibanco pela conta Stripe dos EUA"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Contadores com IA já faturam na América hispânica (Fitia no CL e na AR, BitePal no CL): há pagamento, mas também rival"
+    }
+  ],
+  "concorrente": {
+    "nome": "Fitia",
+    "site": "https://fitia.app/",
+    "o_que_vende": "App de contagem de calorias e plano alimentar com IA, com registro de refeição por foto no Premium; já tem português e espanhol",
+    "preco": "No BR: R$ 23,90–56,90/mês e R$ 143,90–185,90/ano (App Store, 26/12/2026)",
+    "por_que_principal": "Fatura na América hispânica (top grossing iOS: CL #32, AR #57) e já está em português na loja brasileira: é o mais perto de ocupar o BR",
+    "meta": {
+      "status": "ok",
+      "pagina": "Fitia Español",
+      "page_id": "317466899151325",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=317466899151325",
+      "ativos_total": 112,
+      "por_pais": {
+        "BR": 10,
+        "PT": 0,
+        "MX": 59,
+        "ES": 20,
+        "US": 23
+      },
+      "mais_antigo_dias": 23
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1670039334813294",
+      "inicio": "2026-12-04",
+      "dias": 23,
+      "formato": "vídeo",
+      "titulo": "Tu menú de la semana está listo",
+      "texto": "Como tener un nutricionista en tu celular. Pero sin pagar consulta.",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=com.nutrition.technologies.Fitia",
+      "pais": "MX",
+      "pagina": "Fitia Español",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "MyFitnessPal",
+      "site": "https://www.myfitnesspal.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "MyFitnessPal",
+        "page_id": "105630153496",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105630153496",
+        "ativos_total": 214,
+        "por_pais": {
+          "BR": 0,
+          "MX": 1,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 128
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=916912974809352",
+        "dias": 128
+      }
+    },
+    {
+      "nome": "YAZIO",
+      "site": "https://www.yazio.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "YAZIO",
+        "page_id": "610997525626131",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=610997525626131",
+        "ativos_total": 246,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 40,
+          "PT": 0
+        },
+        "mais_antigo_dias": 18
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1019508171216815",
+        "dias": 18
+      }
+    }
+  ],
+  "leitura": "O ranking sugere espaço no BR, mas a ausência pode ser falta de disposição a pagar, e a Fitia já fala português. Anúncio de dieta segue a política de saúde da Meta (18+, sem antes e depois), que pode tirar a otimização para compra.",
+  "fontes": [
+    {
+      "titulo": "Top grossing iOS do Brasil (RSS da Apple)",
+      "url": "https://itunes.apple.com/br/rss/topgrossingapplications/limit=200/json"
+    },
+    {
+      "titulo": "Fitia na App Store do Brasil",
+      "url": "https://apps.apple.com/br/app/id1448277011"
+    },
+    {
+      "titulo": "Política de saúde e bem-estar da Meta",
+      "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "W33",
+  "ideia": "Diagnóstico grátis da presença on-line do restaurante e site com pedido próprio",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "21,6 mil anúncios de 'cardápio digital', mas de restaurantes e plataformas; ninguém vende o diagnóstico grátis."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Ocupado: o Maspedidos anuncia há 122 dias para restaurantes; o Owner.com não chegou."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O Umappi anuncia 'sin comisiones' há 96 dias; o Owner.com não chegou."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O Owner.com anuncia só nos EUA; reaproveita a versão em português do Brasil."
+    }
+  ],
+  "concorrente": {
+    "nome": "Owner.com",
+    "site": "https://www.owner.com",
+    "sede": "EUA",
+    "o_que_vende": "Site e marketing com IA para restaurantes, com relatório grátis da presença on-line (Google, site, avaliações) como isca.",
+    "por_que_principal": "Prova a isca do diagnóstico grátis: 376 anúncios, um de 267 dias, só nos EUA, rodados numa página com o nome de um apresentador de TV do setor.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Owner.com",
+      "page_id": "583616842053401",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=583616842053401",
+      "ativos_total": 376,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 303
+      },
+      "mais_antigo_dias": 267
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=962127783012440",
+      "inicio": "2026-04-04",
+      "dias": 267,
+      "formato": "vídeo",
+      "titulo": "Fight back against predatory fees.",
+      "texto": "Restaurant owner? We'll save you thousands in fees vs. other third party apps. No fine print, asterisk, or questions asked. You’ve got nothing to lose and everything to gain. Get your free demo now.",
+      "cta": "Learn more",
+      "destino": "https://www.owner.com/demo",
+      "pais": "US",
+      "pagina": "Owner.com",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Maspedidos",
+      "site": "https://maspedidos.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Maspedidos Software para restaurantes",
+        "page_id": "220327851170054",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=220327851170054",
+        "ativos_total": 87,
+        "por_pais": {
+          "BR": 0,
+          "MX": 64,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 122
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1639102464512925",
+        "dias": 122
+      }
+    },
+    {
+      "nome": "Umappi",
+      "meta": {
+        "status": "ok",
+        "pagina": "Umappi",
+        "page_id": "1396340690496378",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1396340690496378",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 1,
+          "PT": 0
+        },
+        "mais_antigo_dias": 96
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=991999369966935",
+        "dias": 96
+      }
+    }
+  ],
+  "leitura": "Ocupado no México e na Espanha e, no Brasil, plataformas de delivery próprio são fortes. A diferença seria o diagnóstico grátis como porta de entrada. A coleta de dados das plataformas tem termos próprios. Preço do Owner.com não coletado.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: página que roda os anúncios do Owner.com",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=583616842053401"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Umappi",
+      "url": "https://www.facebook.com/ads/library/?id=991999369966935"
+    }
+  ]
+}

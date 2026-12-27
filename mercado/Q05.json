@@ -1,0 +1,110 @@
+{
+  "id": "Q05",
+  "ideia": "Prova por vídeo com IA para quem aluga carro ou imóvel",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~29,9 mil reclamações em 6 meses nas 10 locadoras do topo do Reclame Aqui, ~35% por cobrança indevida; só um app de vistoria com 0 avaliações"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Lojas vazias para vistoria de carro alugado (iOS e Play); na Meta só locadoras e rent-a-car"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Caução, dano e seguro são 42,5% das queixas de aluguel de carro no Trustpilot (Sixt 55,7%); só um app de vistoria, com 2 avaliações"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "iOS sem app de vistoria para quem aluga; na Meta só locadoras (uma com 274 dias)"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Na Meta só locadoras; nenhum anúncio de proteção contra cobrança de dano"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Na Meta só locadoras e imobiliárias; ninguém vende a prova do lado do cliente"
+    }
+  ],
+  "concorrente": {
+    "nome": "RentalCover",
+    "site": "https://www.rentalcover.com/",
+    "sede": "EUA (operado pela Cover Genius)",
+    "o_que_vende": "Seguro de franquia para carro alugado: cobre dano e roubo com franquia zero, comprado à parte da locadora",
+    "por_que_principal": "Prova que o cliente paga para não levar cobrança de dano: declara 10 mi de clientes. Anuncia em inglês (71 ativos no mundo) e tem 0 anúncios nos 6 países medidos",
+    "meta": {
+      "status": "ok",
+      "pagina": "RentalCover",
+      "page_id": "1021031007757266",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1021031007757266",
+      "ativos_total": 69,
+      "por_pais": {
+        "BR": 0,
+        "PT": 0,
+        "ES": 0,
+        "MX": 0,
+        "AR": 0,
+        "CO": 0,
+        "US": 8
+      },
+      "mais_antigo_dias": 69
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1054272924339155",
+      "inicio": "2026-10-19",
+      "dias": 69,
+      "formato": "dinâmico",
+      "titulo": "Get car rental covered in 15 seconds.",
+      "texto": "Your car rental is booked. Your cover is not. That is an easy fix. 15 seconds. Zero excess. Full damage protection for up to 50% less than the rental desk †. Trusted by 10+M travellers. Book your car rental cover now.…",
+      "cta": "Get offer",
+      "destino": "https://rentalcover.com/en",
+      "pagina": "RentalCover",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Proofr",
+      "site": "https://proofr.app/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Scratchless",
+      "site": "https://apps.apple.com/br/app/id6832898624",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: Meta e lojas vazias para a prova do lado do cliente; o único app brasileiro saiu em 25/11/2026 com 0 avaliações. Risco: tíquete por viagem baixo para pagar anúncio direto, laudo unilateral e nada de vender como perícia.",
+  "fontes": [
+    {
+      "titulo": "Scanners de IA da Hertz e da Sixt cobram dano (Hawaii News Now, 29/06/2026)",
+      "url": "https://www.hawaiinewsnow.com/2026/06/29/rental-car-ai-scanners-flag-alleged-damage-leaving-customers-with-surprise-bills/"
+    },
+    {
+      "titulo": "RentalCover",
+      "url": "https://www.rentalcover.com/"
+    },
+    {
+      "titulo": "Movida no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/empresa/movida-rent-a-car/"
+    }
+  ]
+}

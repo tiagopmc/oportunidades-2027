@@ -1,0 +1,81 @@
+{
+  "id": "C1-26",
+  "ideia": "Língua de herança por voz com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 1,
+      "motivo": "Público de espanhol e de português de herança; nenhum app de português de herança encontrado (a), e o espanhol não foi pesquisado"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Hipótese das notas pela diáspora brasileira; tamanho não verificado e sem busca de concorrentes locais"
+    },
+    {
+      "cc": "GB",
+      "pais": "Reino Unido",
+      "prioridade": 3,
+      "motivo": "Hipótese das notas pela diáspora brasileira; tamanho não verificado e sem busca de concorrentes locais"
+    },
+    {
+      "cc": "JP",
+      "pais": "Japão",
+      "prioridade": 4,
+      "motivo": "Hipótese das notas pela diáspora brasileira; tamanho não verificado e sem busca de concorrentes locais"
+    }
+  ],
+  "concorrente": {
+    "nome": "Darij AI",
+    "site": "https://darij.ai",
+    "o_que_vende": "App de conversa por voz com IA para aprender o árabe dialetal do Magrebe (darija), com aulas, chat e tradução",
+    "preco": "€ 9,99/mês; € 39,99/ano; recarga € 4,99",
+    "por_que_principal": "Vizinho que prova o modelo em outra língua: língua de herança por voz com IA, #12 em Educação na França com ~250 avaliações; não há app de português de herança",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Kalam",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Dialect",
+      "meta": {
+        "status": "ok",
+        "pagina": "dialect.app",
+        "page_id": "1180241878504515",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1180241878504515",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 169
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1008253165458796",
+        "dias": 169
+      }
+    }
+  ],
+  "leitura": "O formato fatura com pouca base (Darij AI, #12 na França com ~250 avaliações), mas a demanda por português de herança não foi medida e a diáspora é difícil de segmentar no anúncio. Voz por IA custa caro por minuto.",
+  "fontes": [
+    {
+      "titulo": "Darij AI na App Store da França",
+      "url": "https://apps.apple.com/fr/app/id6773266276"
+    },
+    {
+      "titulo": "Site do Darij AI",
+      "url": "https://darij.ai"
+    }
+  ]
+}

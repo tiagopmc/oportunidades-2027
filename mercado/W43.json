@@ -1,0 +1,95 @@
+{
+  "id": "W43",
+  "ideia": "Arte em aço cortada a laser da foto do casal",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Só 1 anúncio de 'arte en acero' e nenhum vendedor da foto em aço com 60+ dias."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Nenhum vendedor da foto do casal em aço; só baldosas e cortes recentes."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "Zero anúncios de arte em aço ou quadro em metal em Portugal."
+    }
+  ],
+  "concorrente": {
+    "nome": "Story in Steel",
+    "site": "https://storyinsteel.com",
+    "sede": "EUA",
+    "o_que_vende": "Arte 3D em aço feita da foto do cliente, sobretudo de casal, vendida como presente que dura para sempre.",
+    "por_que_principal": "Prova o modelo: 146 anúncios, um de 621 dias, só nos EUA; nenhum nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Story in Steel",
+      "page_id": "136381309556617",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=136381309556617",
+      "ativos_total": 146,
+      "por_pais": {
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "BR": 0,
+        "US": 139
+      },
+      "mais_antigo_dias": 621
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1223847599157137",
+      "inicio": "2025-04-15",
+      "dias": 621,
+      "formato": "imagem",
+      "titulo": "3D Steel Portrait.",
+      "texto": "Treasure your priceless moments for a lifetime. Your STORY in STEEL! Limited time offer ⏰",
+      "cta": "Shop now",
+      "destino": "https://storyinsteel.com/products/custom-metal-portrait",
+      "pais": "US",
+      "pagina": "Story in Steel",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Corte Fino",
+      "site": "https://cortefinooficial.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Corte Fino",
+        "page_id": "181145128416418",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=181145128416418",
+        "ativos_total": 87,
+        "por_pais": {
+          "BR": 82,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 102
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1397195572570157",
+        "dias": 102
+      }
+    }
+  ],
+  "leitura": "No Brasil, a Corte Fino já vende há 102 dias, com 82 anúncios ativos: o formato cruza para outro idioma. Fora do Brasil, vazio. Produção, corte e frete não verificados; vetorizar a foto é o ponto técnico. Preço não coletado.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Story in Steel",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=136381309556617"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Corte Fino",
+      "url": "https://www.facebook.com/ads/library/?id=1071589982127749"
+    }
+  ]
+}

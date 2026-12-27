@@ -1,0 +1,114 @@
+{
+  "id": "P16",
+  "ideia": "Shows ao vivo de colecionáveis com pagamento retido por PSP, sem pregão no início",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Whatnot não aceita vendedor do BR e só testa anúncios aqui (7, sem PT); o leilão de cartas roda em grupo de WhatsApp"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum app mexicano de leilão ao vivo achado; o Whatnot só tem 3 anúncios de teste, sem idioma local"
+    }
+  ],
+  "concorrente": {
+    "nome": "Whatnot",
+    "site": "https://www.whatnot.com",
+    "sede": "EUA",
+    "o_que_vende": "Marketplace de shows ao vivo para comprar e vender cartas e colecionáveis, com leilão durante a transmissão",
+    "preco": "8% + 2,9% + US$ 0,30 por pedido nos EUA",
+    "por_que_principal": "Prova o modelo: US$ 8 bi em vendas em 2025 e top 10 no ar há 90+ dias no GB, na FR e na DE; o BR não está na lista de países de vendedores",
+    "meta": {
+      "status": "ok",
+      "pagina": "Whatnot",
+      "page_id": "112727500143177",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112727500143177",
+      "ativos_total": 5240,
+      "por_pais": {
+        "BR": 6,
+        "MX": 3,
+        "ES": 2,
+        "PT": 2,
+        "US": 1548
+      },
+      "mais_antigo_dias": 648
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=556215566850332",
+      "inicio": "2025-03-19",
+      "dias": 648,
+      "formato": "dinâmico",
+      "titulo": "Raiders L",
+      "texto": "Up to 80% off single-stitch vintage tees. Live on Whatnot ⚡",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id1488269261",
+      "pagina": "Whatnot",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Matzz",
+      "site": "https://matzztcg.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Matzz",
+        "page_id": "1353758991159913",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1353758991159913",
+        "ativos_total": 10,
+        "por_pais": {
+          "BR": 10,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 10
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4618884985047425",
+        "dias": 10
+      }
+    },
+    {
+      "nome": "Voggt",
+      "meta": {
+        "status": "ok",
+        "pagina": "Voggt",
+        "page_id": "102955441962838",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102955441962838",
+        "ativos_total": 39,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 2,
+          "PT": 0
+        },
+        "mais_antigo_dias": 664
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1141533687755326",
+        "dias": 664
+      }
+    }
+  ],
+  "leitura": "Brecha real de oferta no BR e no MX, mas o risco decide: o leilão é privativo de leiloeiro no BR, e reter o dinheiro do comprador encosta na regra de instituição de pagamento. Começar a preço fixo ou com quebra de caixa, por PSP com retenção.",
+  "fontes": [
+    {
+      "titulo": "Whatnot na Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Whatnot"
+    },
+    {
+      "titulo": "Anúncio da Matzz na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=3842932485844996"
+    },
+    {
+      "titulo": "Decreto 21.981 (leiloeiros)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d21981.htm"
+    }
+  ]
+}

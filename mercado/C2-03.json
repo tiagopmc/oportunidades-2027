@@ -1,0 +1,119 @@
+{
+  "id": "C2-03",
+  "ideia": "Agente de WhatsApp do receptivo turístico com sinal no Pix",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Cadastur: 50.494 agências e 47.819 guias (out/2026); o único sistema local (Paytour) tem queixa de falta de Pix"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "57% dos adultos da região já falaram com marcas no WhatsApp; mensagem de serviço a ~US$ 0,0085"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Mensagem de serviço a ~US$ 0,0008, a mais barata da lista, e WhatsApp usado por 75%"
+    },
+    {
+      "cc": "CR",
+      "pais": "Costa Rica",
+      "prioridade": 4,
+      "motivo": "Candidato das notas: turismo de natureza com WhatsApp dominante e mensagem barata (hipótese)"
+    },
+    {
+      "cc": "PE",
+      "pais": "Peru",
+      "prioridade": 5,
+      "motivo": "Candidato das notas pelo WhatsApp dominante; carteira digital é 44% do e-commerce, o que pede rota local de cobrança"
+    }
+  ],
+  "concorrente": {
+    "nome": "respond.io",
+    "site": "https://respond.io",
+    "o_que_vende": "Plataforma de mensagens com agentes de IA no WhatsApp; vende agentes para agências de viagem da América Latina",
+    "preco": "Cobra por contato ativo por mês",
+    "por_que_principal": "É quem já vende agente de IA no WhatsApp para agências de viagem na região, com caso na Nicarágua ('60% faster sales cycle', declarado)",
+    "meta": {
+      "status": "ok",
+      "pagina": "respond.io",
+      "page_id": "633874670104937",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=633874670104937",
+      "ativos_total": 167,
+      "por_pais": {
+        "BR": 0,
+        "MX": 34,
+        "CO": 34,
+        "CR": 30,
+        "PE": 34,
+        "ES": 34,
+        "PT": 30,
+        "US": 45
+      },
+      "mais_antigo_dias": 6
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1201187278915488",
+      "inicio": "2026-12-21",
+      "dias": 6,
+      "formato": "dinâmico",
+      "titulo": "See the full picture",
+      "texto": "Every chat, every lead, finally in one view.",
+      "cta": "Learn more",
+      "destino": "https://respond.io/",
+      "pagina": "respond.io",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Paytour",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Zenvia",
+      "site": "https://www.zenvia.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Zenvia",
+        "page_id": "111465748993235",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111465748993235",
+        "ativos_total": 56,
+        "por_pais": {
+          "BR": 15,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 122
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1755518812145153",
+        "dias": 122
+      }
+    }
+  ],
+  "leitura": "Genéricos de WhatsApp já têm página de turismo, e o agente da própria Meta (US$ 2 por milhão de tokens) pode passar a cotar e cobrar. A cunha é integrar reserva, sinal no Pix e voucher num nicho; no BR, o único sistema local é fraco.",
+  "fontes": [
+    {
+      "titulo": "TuriTop: WhatsApp não é canal integrado",
+      "url": "https://www.turitop.com/es/precios/"
+    },
+    {
+      "titulo": "respond.io sobre agentes de IA para agências na América Latina",
+      "url": "https://respond.io/blog/latin-america-travel-agencies-whatsapp-ai-agents.md"
+    },
+    {
+      "titulo": "Paytour no B2B Stack",
+      "url": "https://www.b2bstack.com.br/product/paytour"
+    }
+  ]
+}

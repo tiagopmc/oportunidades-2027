@@ -1,0 +1,107 @@
+{
+  "id": "Q19",
+  "ideia": "Plano de saúde na Lupa: recurso contra negativa e leitura do reajuste",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~35 mil queixas contra planos em 2025 na Senacon, recorde em 12 anos; só advogados anunciam (um com 13 anúncios de 60+ dias)"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "Só 3 apps de tutela na App Store CO, com até 1 avaliação; na Meta, um escritório de tutela anuncia há 163 dias"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Galeno, Swiss Medical e OSDE entre as mais denunciadas; escritórios de amparo de saúde anunciam há até 230 dias"
+    }
+  ],
+  "concorrente": {
+    "nome": "Claimable",
+    "site": "https://www.getclaimable.com/",
+    "sede": "EUA",
+    "o_que_vende": "Recurso contra negativa de seguro-saúde montado por IA e enviado pelo próprio paciente",
+    "preco": "US$ 39,95 por recurso (mais o frete)",
+    "por_que_principal": "Prova o avulso por caso: declara ~85% de reversão e ~US$ 20 mi recuperados. Sem página com anúncio ativo achada e sem versão em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1405132027929598",
+      "inicio": "2026-01-06",
+      "dias": 355,
+      "formato": "vídeo",
+      "titulo": "Converse conosco",
+      "texto": "O plano de saúde negou sua cirurgia? Disseram que não tem cobertura, que não está no rol da ANS ou deram qualquer outra desculpa? A verdade é que se o seu médico indicou a cirurgia, o plano tem obrigação de cobrir.…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Salem Advogados Saúde",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Salem Advogados Saúde",
+      "meta": {
+        "status": "ok",
+        "pagina": "Salem Advogados Saúde",
+        "page_id": "375651298971034",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=375651298971034",
+        "ativos_total": 13,
+        "por_pais": {
+          "BR": 13,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 355
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1405132027929598",
+        "dias": 355
+      }
+    },
+    {
+      "nome": "Estudio MDS",
+      "meta": {
+        "status": "ok",
+        "pagina": "Estudio MDS",
+        "page_id": "109913247419433",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=109913247419433",
+        "ativos_total": 42,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 283
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4508555972754731",
+        "dias": 283
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR e na AR quem anuncia são advogados (até 352 dias) e as lojas estão vazias; ninguém vende o recurso de autoatendimento. Risco: sem parecer nem estimativa de êxito, sem comissão de advogado e sem insinuar doença na copy.",
+  "fontes": [
+    {
+      "titulo": "Claimable",
+      "url": "https://www.getclaimable.com/"
+    },
+    {
+      "titulo": "Reclamações contra planos de saúde no maior nível em 12 anos (SBT News)",
+      "url": "https://sbtnews.sbt.com.br/noticia/saude/reclamacoes-planos-de-saude-atingem-maior-nivel-12-anos"
+    },
+    {
+      "titulo": "ANS: perguntas sobre a RN 623",
+      "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/espaco-da-operadora-de-plano-de-saude/atendimento-ao-beneficiario/FAQ_RN_623__17.09.25.pdf"
+    }
+  ]
+}

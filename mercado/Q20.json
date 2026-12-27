@@ -1,0 +1,91 @@
+{
+  "id": "Q20",
+  "ideia": "Raio-X do solar: promessa de venda contra geração real e conta",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~20 reclamações de 2026 numa só busca por geração abaixo do prometido; ninguém audita a promessa, só há monitoramento grátis"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 2,
+      "motivo": "O CFPB aponta economia superestimada, 58% das compras financiadas e taxas de 10% a 30% embutidas"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Depois: o Mr. Watt anuncia há 248 dias para quem quer saber se os painéis rendem o máximo"
+    }
+  ],
+  "concorrente": {
+    "nome": "Solar Insure",
+    "site": "https://www.solarinsure.com/",
+    "sede": "EUA",
+    "o_que_vende": "Proteção para sistemas solares residenciais nos EUA",
+    "preco": "Não exibido",
+    "por_que_principal": "Vizinho: prova que o dono de solar paga para proteger o sistema (100 mil+ protegidos), mas não audita a promessa de venda nem atua no BR",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Photongrid",
+      "meta": {
+        "status": "ok",
+        "pagina": "Photongrid Soluções em Energia - Energia Solar Itabira",
+        "page_id": "104704538909079",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104704538909079",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 2,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 14
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1148215128197529",
+        "dias": 14
+      }
+    },
+    {
+      "nome": "Mr. Watt",
+      "meta": {
+        "status": "ok",
+        "pagina": "Mr. Watt",
+        "page_id": "103964662209394",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103964662209394",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 0,
+          "MX": 1,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 251
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=963582916370351",
+        "dias": 251
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR ninguém confronta a promessa do vendedor com a geração real; monitorar já é grátis (SOLARMAN, 27.628 avaliações). Risco: laudo com ART exige engenheiro, depende das APIs dos inversores e erro de estimativa vira acusação injusta.",
+  "fontes": [
+    {
+      "titulo": "CFPB: financiamento de energia solar",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-solar-financing/"
+    },
+    {
+      "titulo": "Geração abaixo do prometido no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/sou-energy/sistema-de-energia-solar-nao-entrega-a-geracao-prometida-e-empresa-nao-resolve-o-problema_c9UkQ_FS23Zh0ljV/"
+    }
+  ]
+}

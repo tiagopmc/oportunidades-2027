@@ -1,0 +1,72 @@
+{
+  "id": "Q18",
+  "ideia": "Régua de cobrança automática no WhatsApp para autônomos (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Apps de fiado com 0 a 63 avaliações; mas a dor não aparece no Reclame Aqui (contra-evidência)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só apps pequenos de cobrança no Play do México (Cobro Express, 189 avaliações)"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 3,
+      "motivo": "Depois: a lei «Freelance Isn't Free» de Nova York e o acordo com o BuzzFeed (05/06/2025) mostram a dor do autônomo"
+    }
+  ],
+  "concorrente": {
+    "nome": "Chaser",
+    "site": "https://www.chaserhq.com/",
+    "sede": "Reino Unido",
+    "o_que_vende": "Software que automatiza a cobrança de faturas de pequenas e médias empresas, com lembretes e régua",
+    "preco": "£ 199 a 899 por mês",
+    "por_que_principal": "Prova que se paga pela régua de cobrança: declara 10 mil+ usuários, mas atende pequenas e médias empresas, não o autônomo, e cobra caro",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1700298784747214",
+      "inicio": "2026-05-15",
+      "dias": 226,
+      "formato": "vídeo",
+      "texto": "A gente sabe: entre gerir o caixa, cobrar cliente e planejar o próximo passo, estudar parece um luxo distante. Mas e se aprender inglês fosse mais sobre estratégia do que sobre horas sentado em uma cadeira? 🎙️ A Carol…",
+      "cta": "See details",
+      "destino": "https://blog.cora.com.br/blog/fala-pj/ep-41-carol-mauro/",
+      "pais": "BR",
+      "pagina": "Cora",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Garfield.Law",
+      "site": "https://www.garfield.law/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Vetado como descrito: a política do WhatsApp Business proíbe cobrança de dívida mesmo com licença local. Além disso, a dor não aparece no Reclame Aqui (contra-evidência). Teste só a versão Q18-S, por e-mail, SMS e carta.",
+  "fontes": [
+    {
+      "titulo": "Política do WhatsApp Business",
+      "url": "https://whatsappbusiness.com/policy/"
+    },
+    {
+      "titulo": "Chaser: preços",
+      "url": "https://www.chaserhq.com/pricing"
+    },
+    {
+      "titulo": "Lei «Freelance Isn't Free» de Nova York",
+      "url": "https://www.nyc.gov/site/dca/about/freelance-isnt-free-act.page"
+    }
+  ]
+}

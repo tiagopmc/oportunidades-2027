@@ -1,0 +1,108 @@
+{
+  "id": "K17",
+  "ideia": "Mecânico no bolso: sensor OBD + app com IA e preço justo do reparo",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta, só oficinas e lojas, nenhuma marca de app com sensor; «scanner automotivo» ×1,43 em 5 anos; FIXD e Carly ausentes"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, só lojas de scanner (Vextix, 114 dias); FIXD e Carly sem anúncios no MX"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita a versão do MX; parque de carros e concorrência não checados"
+    }
+  ],
+  "concorrente": {
+    "nome": "FIXD",
+    "site": "https://www.fixd.com/",
+    "sede": "EUA",
+    "o_que_vende": "Sensor OBD que se liga ao carro e, pelo app, explica a luz do painel, avisa manutenção e estima o custo do reparo",
+    "preco": "Sensor US$ 59,99; Premium US$ 5,85/mês no plano anual",
+    "por_que_principal": "Diz ter vendido mais de 3 milhões de sensores (2 milhões na mesma página); 504 anúncios, 164 na ES em espanhol, e advertoriais com cartões de até 176 dias",
+    "meta": {
+      "status": "ok",
+      "pagina": "FIXD",
+      "page_id": "604555426077575",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=604555426077575",
+      "ativos_total": 508,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "ES": 164,
+        "PT": 69,
+        "US": 17
+      },
+      "mais_antigo_dias": 108
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1430625435628371",
+      "inicio": "2026-09-10",
+      "dias": 108,
+      "formato": "dinâmico",
+      "titulo": "Haz clic aquí para conseguir FIXD con un 67 % DE DESCUENTO",
+      "texto": "¿Sabías que tu móvil puede ahorrarte 1000 € en reparaciones de tu coche? 📱🤯 Por fin, tres graduados han creado un dispositivo sencillo que: 🟡 Confirma tu presupuesto de reparación ANTES de ir al taller. 🔴 Explica…",
+      "cta": "Learn more",
+      "destino": "https://shop.fixdapp.com/Bs39gD3VhjK62sUH",
+      "pais": "ES",
+      "pagina": "FIXD",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Carly",
+      "site": "https://www.mycarly.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Carly - Connected Car",
+        "page_id": "627722020633560",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=627722020633560",
+        "ativos_total": 136,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 7,
+          "PT": 9
+        },
+        "mais_antigo_dias": 132
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1362737128785225",
+        "dias": 132
+      }
+    },
+    {
+      "nome": "Car Scanner ELM OBD2",
+      "site": "https://play.google.com/store/apps/details?id=com.ovz.carscanner",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha no BR e no MX: nenhuma marca de app com sensor anuncia, e FIXD e Carly não entregam lá. Risco: Car Scanner com 10 mi+ no Play, âncora de R$ 29,90/ano do Infocar e sensor importado com homologação não verificada; na ES a FIXD já domina.",
+  "fontes": [
+    {
+      "titulo": "FIXD: sensores vendidos e preços",
+      "url": "https://www.fixd.com/"
+    },
+    {
+      "titulo": "Anúncio da FIXD em espanhol na Biblioteca da Meta",
+      "url": "https://www.facebook.com/ads/library/?id=1430625435628371"
+    },
+    {
+      "titulo": "Car Scanner ELM OBD2 no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.ovz.carscanner"
+    }
+  ]
+}

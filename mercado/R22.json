@@ -1,0 +1,52 @@
+{
+  "id": "R22",
+  "ideia": "Acompanhamento de SOP (síndrome dos ovários policísticos)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "7 apps de SOP lançados de 2024 a 2026, todos com 0 a 4 avaliações; o PCOS Pal não está na loja BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "4 apps com 0 avaliações; o PCOS Pal também não está na loja MX"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O PCOS Pal não está na loja espanhola; concorrência local não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "PCOS Pal",
+    "site": "https://pcospal.com/",
+    "sede": "EUA",
+    "o_que_vende": "Plano alimentar e receitas para SOP, lista de compras, contador de calorias e peso, scanner de alimentos e comunidade",
+    "preco": "US$ 19,99/mês; US$ 69,99/ano",
+    "por_que_principal": "10º no top grossing de Medical dos EUA e ~US$ 87,8 mil em 30 dias (TrendApps, estimativa); só em inglês e fora das lojas de BR, MX e ES",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [],
+  "leitura": "Poucos e sem tração: no BR e no MX só há apps de 0 a 4 avaliações e o PCOS Pal não está na loja. Mas não há prova de demanda paga local. Risco: política de saúde da Meta (18+, sem promessa de prazo), regra de nutricionista e dado sensível na LGPD.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: PCOS Pal, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/6474100020/"
+    },
+    {
+      "titulo": "App Store BR: busca «sop ovário policístico»",
+      "url": "https://itunes.apple.com/search?term=sop+ovario+policistico&country=br&entity=software&limit=10"
+    },
+    {
+      "titulo": "Meta: política de anúncios de saúde e bem-estar",
+      "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "R23",
+  "ideia": "Previsão e coach de pesca com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Fishing Points já tem 10.258 avaliações no BR, em PT; o Fish AI tem só 43"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Fish AI tem 92 avaliações no MX só em inglês; concorrência local não checada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O Fish AI tem 181 avaliações na ES, mais que no BR e no MX; concorrência não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Fish AI",
+    "site": "https://fishai.app",
+    "sede": "EUA",
+    "o_que_vende": "Previsão de pesca por IA com os melhores pontos para até 10 dias, coach de pesca e registro e ranking das capturas",
+    "preco": "US$ 9,99–12,99/mês; US$ 19,99–79,99/ano",
+    "por_que_principal": "~US$ 100 mil em 30 dias (TrendApps, estimativa) e 27.725 avaliações nos EUA desde jan/2025; é do mesmo estúdio do Liftoff",
+    "meta": {
+      "status": "ok",
+      "pagina": "Fish AI App",
+      "page_id": "932612216591973",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=932612216591973",
+      "ativos_total": 5,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 5
+      },
+      "mais_antigo_dias": 4
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4545911385668423",
+      "inicio": "2026-12-23",
+      "dias": 4,
+      "formato": "vídeo",
+      "titulo": "No More Dead Spots",
+      "texto": "🚫 Stop guessing. Start catching. Real data, real fish.",
+      "cta": "Download",
+      "destino": "https://fishai.go.link/",
+      "pais": "US",
+      "pagina": "Fish AI App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Fishing Points",
+      "site": "https://fishingpoints.app",
+      "meta": {
+        "status": "ok",
+        "pagina": "Fishing Points App",
+        "page_id": "867765829957209",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=867765829957209",
+        "ativos_total": 43,
+        "por_pais": {
+          "BR": 4,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 76
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1071442389028495",
+        "dias": 76
+      }
+    },
+    {
+      "nome": "Fishbrain",
+      "site": "https://fishbrain.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Fishbrain",
+        "page_id": "553794554664240",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=553794554664240",
+        "ativos_total": 45,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 125
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2109184833039233",
+        "dias": 125
+      }
+    }
+  ],
+  "leitura": "Brecha fraca: o Fishing Points já está em PT e ES, com 10.258 avaliações no BR. Risco: concorrente localizado e forte, público possivelmente Android e offline e tíquete baixo. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Fish AI, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/6740141927/"
+    },
+    {
+      "titulo": "App Store BR: busca «pesca»",
+      "url": "https://itunes.apple.com/search?term=pesca&country=br&entity=software&limit=10"
+    }
+  ]
+}

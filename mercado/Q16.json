@@ -1,0 +1,115 @@
+{
+  "id": "Q16",
+  "ideia": "Recurso de multa por foto, com vigia do free flow",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O CTB permite recorrer sem advogado; Help Multas anuncia há 435 dias e Easy Multas há 346, sinal de que o recurso vende"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "A Dvuelta vende assinatura de recurso desde € 20,99/mês há 31 anos, com 68 anúncios ativos; a Eurosistema anuncia há 328 dias"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Depois: El Recupera Multas anuncia há 142 dias e as lojas só têm apps de consulta, sem recurso por foto"
+    }
+  ],
+  "concorrente": {
+    "nome": "Dvuelta",
+    "site": "https://www.dvuelta.es/",
+    "sede": "Espanha",
+    "o_que_vende": "Assinatura que recorre as multas de trânsito do motorista, inclusive as anteriores, com garantia em dinheiro",
+    "preco": "Desde € 20,99 por mês (contrato anual, sem IVA)",
+    "por_que_principal": "Prova a assinatura de proteção da carteira: 31 anos de mercado, garantia de até € 6.000 e 68 anúncios ativos na ES (até 84 dias)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Dvuelta, Recursos de Multas",
+      "page_id": "103200845766182",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103200845766182",
+      "ativos_total": 76,
+      "por_pais": {
+        "BR": 0,
+        "ES": 68,
+        "MX": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 87
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1841660090298832",
+      "inicio": "2026-10-01",
+      "dias": 87,
+      "formato": "vídeo",
+      "titulo": "En Dvuelta ganamos 4 de cada 5 multas",
+      "texto": "¿Has recibido alguna multa en los últimos 20 días? Te alegrará saber que todas se pueden recurrir. Olvídate de pagar multas y deja tus recursos en manos de nuestros abogados expertos. Somos líderes con más de 30 años…",
+      "cta": "Call now",
+      "pais": "ES",
+      "pagina": "Dvuelta, Recursos de Multas",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Help Multas",
+      "meta": {
+        "status": "ok",
+        "pagina": "Help Multas Rio Branco",
+        "page_id": "186451451212988",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=186451451212988",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 4,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 438
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1529559304843129",
+        "dias": 438
+      }
+    },
+    {
+      "nome": "Easy Multas",
+      "meta": {
+        "status": "ok",
+        "pagina": "Easy Multas",
+        "page_id": "133364439851971",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=133364439851971",
+        "ativos_total": 17,
+        "por_pais": {
+          "BR": 17,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 349
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=874549728657782",
+        "dias": 349
+      }
+    }
+  ],
+  "leitura": "A dor já se paga em anúncio no BR e na ES (Help Multas 435 dias, Eurosistema 328): entrar é disputar com funil otimizado. Brecha: assinatura com IA e vigia do free flow. Risco: não prometer anulação; em PT, recurso por terceiros pode ser procuradoria ilícita.",
+  "fontes": [
+    {
+      "titulo": "Dvuelta: planos de recurso de multas",
+      "url": "https://www.dvuelta.es/"
+    },
+    {
+      "titulo": "Código de Trânsito Brasileiro",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    }
+  ]
+}

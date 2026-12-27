@@ -1,0 +1,78 @@
+{
+  "id": "R09",
+  "ideia": "App de jiu-jitsu feito no Brasil e vendido no mundo",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Poucos e pequenos: o Jiu Jitsu App tem 111 avaliações; os demais apps de jiu-jitsu na loja BR têm até 99"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 2,
+      "motivo": "Mercado do app análogo; jiu-jitsu é produto cultural brasileiro, o que dá autenticidade para vender em inglês"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Mesmo app em espanhol; concorrência não checada nesta rodada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Mesmo app em espanhol; concorrência não checada nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Jiu Jitsu App",
+    "site": "https://jiujitsuapp.com.br/Site",
+    "sede": "Brasil",
+    "o_que_vende": "App brasileiro de jiu-jitsu com assinatura premium, lançado em 2026",
+    "por_que_principal": "Maior app de jiu-jitsu achado na loja BR (111 avaliações); a prova de receita é um app de lutas anônimo com US$ 7.527 em 30 dias (+65%, RevenueCat)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Jiu Jitsu App",
+      "page_id": "1301425306398237",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1301425306398237",
+      "ativos_total": 9,
+      "por_pais": {
+        "BR": 7,
+        "US": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0
+      },
+      "mais_antigo_dias": 54
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=987351463867398",
+      "inicio": "2026-11-03",
+      "dias": 54,
+      "formato": "dinâmico",
+      "titulo": "Baixe o Jiu-Jitsu App — Nota 4.9 na App Store e 5.0 no Google Play",
+      "texto": "SEU APP, sua rede social de Jiu Jitsu, clique e baixe gratuitamente",
+      "cta": "Download",
+      "destino": "https://jiujitsuapp.com.br/download-app",
+      "pais": "BR",
+      "pagina": "Jiu Jitsu App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [],
+  "leitura": "Vantagem de origem: jiu-jitsu brasileiro vende autenticidade em EN, PT e ES, e no BR só há apps pequenos. Risco: mercado pequeno (o «#1 da categoria» do análogo fatura US$ 3,46 mil de MRR), custo de gravar técnicas e preço do Jiu Jitsu App não visto.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: app de lutas com receita verificada",
+      "url": "https://trustmrr.com/startup/hidden-business-90"
+    },
+    {
+      "titulo": "App Store BR: busca «jiu jitsu»",
+      "url": "https://itunes.apple.com/search?term=jiu+jitsu&country=br&entity=software&limit=25"
+    }
+  ]
+}

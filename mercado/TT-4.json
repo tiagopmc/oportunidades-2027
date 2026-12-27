@@ -1,0 +1,36 @@
+{
+  "id": "TT-4",
+  "ideia": "Templates, conector e curso de automação de conteúdo com agentes de IA em PT-BR",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O formato IA-agente é 22% dos virais em espanhol e só 6% em português: a oferta em PT ainda é rara no TikTok"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Mesma língua: o vazio de conteúdo de automação em português vale para Portugal (busca por idioma)"
+    }
+  ],
+  "concorrente": {
+    "nome": "Ootto",
+    "o_que_vende": "Conector MCP pago que liga o Claude ao Instagram para postar em 'piloto automático', divulgado por criadores em espanhol",
+    "preco": "Conector pago; preço não observado",
+    "por_que_principal": "É o produto pago do vídeo-modelo do formato (1,2 mi de plays e 'y cuanto cuesta pues' nos comentários); vende em espanhol, sem rival em PT nas notas",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [],
+  "leitura": "Brecha de idioma no conteúdo, mas a evidência é só de atenção (salvamentos no TikTok), sem venda medida. O produto vira commodity rápido e depende de APIs que mudam; curso e templates em PT são o teste mais barato.",
+  "fontes": [
+    {
+      "titulo": "Vídeo de automação com IA em espanhol no TikTok",
+      "url": "https://www.tiktok.com/@antonspain.ia/video/7692437414090001697"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "W30",
+  "ideia": "Software simples de locação de equipamentos (som, luz, festa e ferramenta)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Vendedores com até 40 dias (Locsis, AlugaOne, Lointer): o mercado abre agora e o Rentdeck não anuncia aqui."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Ocupado: o Rental Portal anuncia há 69 dias para locadoras de eventos; o Rentdeck não chegou."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Lojas com poucos apps de locação e o Rentdeck só na Europa; entra com a versão em espanhol."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Lojas com poucos apps de locação e o Rentdeck só na Europa; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "Rentdeck",
+    "site": "https://rentdeck.eu",
+    "sede": "Europa (anúncios sobretudo em holandês)",
+    "o_que_vende": "Software de locação de equipamentos que mostra o que está fora e quando volta, sem planilha; 14 dias grátis.",
+    "preco": "€ 9,95 (citado nos anúncios)",
+    "por_que_principal": "Prova o modelo simples e barato na Meta: 23 anúncios, um de 156 dias, na UE, com 9 na Espanha e 9 em Portugal; nada no Brasil e no México.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Rentdeck",
+      "page_id": "1028478350353360",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1028478350353360",
+      "ativos_total": 23,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "ES": 9,
+        "PT": 9,
+        "US": 0
+      },
+      "mais_antigo_dias": 156
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2412687812594455",
+      "inicio": "2026-07-24",
+      "dias": 156,
+      "formato": "dinâmico",
+      "titulo": "Probeer gewoon 14 dagen gratis",
+      "texto": "Vrijdag eruit, zondagnacht terug, donderdag alweer naar de volgende klus. In die krappe marge gaat het mis: je verhuurt een set die nog niet binnen is, of je durft 'm juist niet te verhuren omdat je het niet zeker…",
+      "cta": "Watch more",
+      "destino": "https://rentdeck.eu/",
+      "pagina": "Rentdeck",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Rental Portal",
+      "site": "https://rentalportal.io",
+      "meta": {
+        "status": "ok",
+        "pagina": "Rental Portal",
+        "page_id": "568522866341084",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=568522866341084",
+        "ativos_total": 10,
+        "por_pais": {
+          "BR": 0,
+          "MX": 10,
+          "ES": 8,
+          "PT": 0
+        },
+        "mais_antigo_dias": 79
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2241938596371740",
+        "dias": 79
+      }
+    },
+    {
+      "nome": "Locsis",
+      "meta": {
+        "status": "ok",
+        "pagina": "Locsis",
+        "page_id": "334998543026205",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=334998543026205",
+        "ativos_total": 59,
+        "por_pais": {
+          "BR": 59,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 18
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=30533595059576670",
+        "dias": 18
+      }
+    }
+  ],
+  "leitura": "Nicho pequeno e de baixa confiança: incumbentes locais não foram medidos, e os vendedores novos no Brasil são tanto sinal de demanda quanto de briga. Contrato e caução sob o CDC. Sede exata do Rentdeck não verificada.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Rentdeck",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1028478350353360"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Rental Portal",
+      "url": "https://www.facebook.com/ads/library/?id=934829642794721"
+    }
+  ]
+}

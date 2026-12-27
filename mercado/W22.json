@@ -1,0 +1,102 @@
+{
+  "id": "W22",
+  "ideia": "Pele por selfie: mapa estético, rotina e progresso semanal",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Sete apps de análise de pele com 0 a 124 avaliações e o Skan com 176; na Meta, clínicas usam a análise como isca."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "O Skan tem 210 avaliações e nenhum app local forte; marcas oferecem análise de pele com IA grátis."
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "O NIKS tem 1.950 avaliações em 9 meses a R$ 29,90–59,90/mês: há demanda paga, mas um local já sobe."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Mídia de clínicas estéticas; nenhum app de análise de pele anuncia na Colômbia."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Só 8 anúncios na frase exata, de clínicas; nenhum app."
+    }
+  ],
+  "concorrente": {
+    "nome": "Skan",
+    "site": "https://apps.apple.com/app/id6449196562",
+    "sede": "Canadá",
+    "o_que_vende": "App de análise de pele por selfie com nota, rotina e acompanhamento; só em inglês.",
+    "preco": "US$ 1,99–5,99/semana; US$ 9,99/mês; US$ 19,99–39,99/ano",
+    "por_que_principal": "É o líder que prova o modelo: ~US$ 40 mil em 30 dias (estimativa de terceiro), vendendo nos EUA, no Reino Unido e na Alemanha; sem página de anúncios achada.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1523445102801031",
+      "inicio": "2026-08-24",
+      "dias": 125,
+      "formato": "vídeo",
+      "texto": "✨ 𝐂𝐚𝐝𝐚 𝐜𝐚𝐬𝐨 𝐝𝐞 𝐚𝐜𝐧𝐞́ 𝐞𝐬 𝐝𝐢𝐟𝐞𝐫𝐞𝐧𝐭𝐞. Conoce la experiencia de esta paciente de 11 años y su evolución durante el primer mes de un tratamiento personalizado. En DermaLaze realizamos una valoración…",
+      "cta": "Visit Instagram profile",
+      "destino": "https://instagram.com/dermalaze_clinic",
+      "pais": "MX",
+      "pagina": "DermaLaze",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "NIKS",
+      "site": "https://apps.apple.com/br/app/id6760590018",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "TEOXANE España",
+      "site": "https://shop.teoxane.es",
+      "meta": {
+        "status": "ok",
+        "pagina": "TEOXANE España",
+        "page_id": "339833416402972",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=339833416402972",
+        "ativos_total": 64,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 46,
+          "PT": 1
+        },
+        "mais_antigo_dias": 241
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1615812536343992",
+        "dias": 241
+      }
+    }
+  ],
+  "leitura": "A receita do líder é modesta e a análise virou isca grátis de marcas e clínicas. Sem diagnóstico (acne, rosácea) para não virar dispositivo médico; a Meta proíbe lado a lado de rugas. Selfie é dado sensível.",
+  "fontes": [
+    {
+      "titulo": "trendapps: Skan",
+      "url": "https://trendapps.dev/app/ios/6449196562/"
+    },
+    {
+      "titulo": "App Store Brasil: NIKS",
+      "url": "https://apps.apple.com/br/app/id6760590018"
+    }
+  ]
+}

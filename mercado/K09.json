@@ -1,0 +1,114 @@
+{
+  "id": "K09",
+  "ideia": "Valor da coleção de cartas colecionáveis em moeda local",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "«cartas pokemon» ×1,73 em 5 anos; a referência de preço é a LigaPokemon, mas o app dela é fraco (46 avaliações, nota 3,87)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Collectr é 5º em Reference no MX só em inglês; 35 de 42 avaliações em espanhol pedem o idioma; busca ×3,6"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na Meta, só a Cardholo, com 2 anúncios de 3 dias; o Collectr tem 762 avaliações na ES só em inglês"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita a versão do MX; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Collectr",
+    "site": "https://www.getcollectr.com",
+    "sede": "EUA",
+    "o_que_vende": "Scanner e portfólio de cartas colecionáveis (Pokémon, One Piece e outras) com preço de mercado, valor da coleção e lista de desejos",
+    "preco": "Pro US$ 7,99/mês ou US$ 59,99/ano",
+    "por_que_principal": "~US$ 691 mil em 30 dias (TrendApps, estimativa) e 5º em Reference no MX mesmo só em inglês; tem 7 anúncios recentes, nenhum no BR, MX ou ES",
+    "meta": {
+      "status": "ok",
+      "pagina": "Collectr",
+      "page_id": "112223601320182",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112223601320182",
+      "ativos_total": 8,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "PT": 0,
+        "US": 4
+      },
+      "mais_antigo_dias": 20
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1101031392970047",
+      "inicio": "2026-12-07",
+      "dias": 20,
+      "formato": "vídeo",
+      "titulo": "Join 10,000,000 Collectors Today",
+      "texto": "Scan a card. Know what it's worth. Instantly. Collectr turns your binder into a live portfolio — real-time market values, price alerts on your grails, and every card you own tracked in one place. Free to start.",
+      "cta": "See details",
+      "destino": "https://app.getcollectr.com/",
+      "pais": "US",
+      "pagina": "Collectr",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "MonPrice TCG",
+      "site": "https://play.google.com/store/apps/details?id=com.sarafan.pokemon",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Acorn TCG",
+      "site": "https://acorntcg.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Acorntcg",
+        "page_id": "621690357701492",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=621690357701492",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 50
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1468927245133317",
+        "dias": 50
+      }
+    }
+  ],
+  "leitura": "Demanda clara (pedidos de espanhol, busca em alta), mas lojas lotadas: MonPrice com 1 mi+ em PT e Acorn em espanhol. Risco decisivo: a API do TCGplayer fechou para novos desenvolvedores e a Liga bloqueia leitura; sem parceria de dados não há preço local.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Collectr, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/1603892248/"
+    },
+    {
+      "titulo": "Avaliações do Collectr na App Store do México",
+      "url": "https://itunes.apple.com/mx/rss/customerreviews/id=1603892248/sortBy=mostRecent/json"
+    },
+    {
+      "titulo": "TCGplayer: acesso à API",
+      "url": "https://docs.tcgplayer.com/docs/getting-started"
+    }
+  ]
+}

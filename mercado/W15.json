@@ -1,0 +1,119 @@
+{
+  "id": "W15",
+  "ideia": "Álbum privado da família com vídeo do mês automático para os avós",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O FamilyAlbum não tem português e não anuncia no Brasil; o maior app em português, TinyNest, tem 655 avaliações."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Nenhum anúncio do tema em Portugal e líder sem português."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "O FamilyAlbum tem espanhol e 1.200 avaliações, mas 0 anúncios no México; só anuncia na Espanha."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Só 1 anúncio na frase exata; o líder não anuncia na Argentina."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Só 1 anúncio na frase exata; o líder não anuncia na Colômbia."
+    }
+  ],
+  "concorrente": {
+    "nome": "FamilyAlbum (Mitene)",
+    "site": "https://apps.apple.com/jp/app/id935672069",
+    "sede": "Japão (MIXI)",
+    "o_que_vende": "Álbum privado de fotos do bebê para a família, com vídeo de 1 segundo por dia de cada mês e compilação do ano no plano Premium.",
+    "preco": "¥ 590/mês ou ¥ 5.900/ano (Premium no Japão)",
+    "por_que_principal": "É o líder global: 3º em faturamento de Estilo de vida no Japão, 1,57 mi de avaliações, 372,8 mil no Google Play e 85 anúncios em espanhol na Espanha (até 83 dias).",
+    "meta": {
+      "status": "ok",
+      "pagina": "FamilyAlbum",
+      "page_id": "1430917440311057",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1430917440311057",
+      "ativos_total": 860,
+      "por_pais": {
+        "BR": 0,
+        "PT": 0,
+        "MX": 0,
+        "AR": 0,
+        "CO": 0,
+        "ES": 85,
+        "US": 448
+      },
+      "mais_antigo_dias": 111
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2162927030938288",
+      "inicio": "2026-09-07",
+      "dias": 111,
+      "formato": "imagem",
+      "titulo": "FREE Unlimited Storage!",
+      "texto": "Share, save, and remember the special moments in your child's life. Loved by over 30 million users!",
+      "cta": "Download",
+      "destino": "https://app.appsflyer.com/935672069",
+      "pais": "US",
+      "pagina": "FamilyAlbum",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "TinyNest",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Blumy",
+      "meta": {
+        "status": "ok",
+        "pagina": "Blumy App Global",
+        "page_id": "1209745275544564",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1209745275544564",
+        "ativos_total": 67,
+        "por_pais": {
+          "BR": 1,
+          "MX": 20,
+          "ES": 10,
+          "PT": 1
+        },
+        "mais_antigo_dias": 80
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1128805146371238",
+        "dias": 80
+      }
+    }
+  ],
+  "leitura": "Demanda provada no Japão e na Coreia, mas o líder já tem ficha em PT e ES no Play e pode lançar português. Na Ásia cresce por indicação, não por anúncio frio. Risco: confiança para guardar foto de bebê e LGPD.",
+  "fontes": [
+    {
+      "titulo": "App Store Japão: Mitene (FamilyAlbum)",
+      "url": "https://apps.apple.com/jp/app/id935672069"
+    },
+    {
+      "titulo": "gamebiz: resultado do segmento Lifestyle da MIXI",
+      "url": "https://gamebiz.jp/news/430329"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: FamilyAlbum",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1430917440311057"
+    }
+  ]
+}

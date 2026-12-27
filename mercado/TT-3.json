@@ -1,0 +1,75 @@
+{
+  "id": "TT-3",
+  "ideia": "Estúdio de apps-nicho lançados com criadores (participação na receita)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Mercado mais monetizado por anúncio no TikTok (22% dos virais com selo de anúncio); app de criador ainda não apareceu em PT"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Comentários no MX pedem versões para Android e PC: demanda reprimida por apps lançados só no iOS"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Formato visto só na França (PLOT, Sauté); em espanhol não houve caso observado"
+    }
+  ],
+  "concorrente": {
+    "nome": "PLOT",
+    "sede": "França",
+    "o_que_vende": "App de leitura lançado por uma criadora de conteúdo literário para a própria comunidade",
+    "preco": "Não observado (os comentários perguntam se é pago)",
+    "por_que_principal": "Vizinho que prova o formato: app de criadora com 28% de intenção nos comentários e pedidos de Android. Não há estúdio de apps com criadores nas notas",
+    "meta": {
+      "status": "ok",
+      "pagina": "Plot App",
+      "page_id": "828972920293487",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=828972920293487",
+      "ativos_total": 1,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 1,
+        "PT": 1,
+        "US": 1
+      },
+      "mais_antigo_dias": 270
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1479399357175249",
+      "inicio": "2026-04-01",
+      "dias": 270,
+      "formato": "dinâmico",
+      "titulo": "Built by an operator, for operators",
+      "texto": "What if you never had to ask 'where are we on this' again?",
+      "cta": "Learn more",
+      "destino": "https://plot.app/",
+      "pais": "ES",
+      "pagina": "Plot App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Sauté",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Sinal de intenção alto em poucos vídeos da França; o modelo depende da audiência do criador e da retenção do app. Sem preço, receita nem concorrência pesquisados: é a semente com evidência mais fraca.",
+  "fontes": [
+    {
+      "titulo": "Vídeo de lançamento do PLOT no TikTok",
+      "url": "https://www.tiktok.com/@elisabookstok/video/7705833713267002656"
+    }
+  ]
+}

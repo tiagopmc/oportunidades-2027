@@ -1,0 +1,88 @@
+{
+  "id": "R15",
+  "ideia": "Assistente de e-mail para profissionais",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Hipótese da rodada: o e-mail pesa mais na Espanha que no BR; concorrentes em espanhol não foram pesquisados"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Mesma lógica de e-mail corporativo; Gemini no Gmail e Copilot já funcionam em português"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Mesmo produto em espanhol; não checado nesta rodada"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 4,
+      "motivo": "Gemini no Gmail, Copilot e GenMail já em PT; a PME brasileira vive mais no WhatsApp que no e-mail"
+    }
+  ],
+  "concorrente": {
+    "nome": "Fyxer AI",
+    "site": "https://www.fyxer.com/",
+    "sede": "Reino Unido",
+    "o_que_vende": "Assistente para Gmail e Outlook que organiza a caixa, escreve respostas no tom de quem escreve e faz atas de reunião",
+    "preco": "US$ 37/mês no plano anual ou US$ 49 no mensal",
+    "por_que_principal": "US$ 25 mi de ARR em 10 meses (declarado) e US$ 35 mi em fev/2026 (Sacra, estimativa); diz ter 25.000+ empresas clientes",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "GenMail (Genspark)",
+      "site": "https://www.genspark.ai/pt/tools/ai-email-assistant",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Gemini no Gmail",
+      "site": "https://workspace.google.com/intl/pt-PT/products/gmail/ai",
+      "meta": {
+        "status": "ok",
+        "pagina": "Google Workspace",
+        "page_id": "1093268594083362",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1093268594083362",
+        "ativos_total": 753,
+        "por_pais": {
+          "BR": 0,
+          "MX": 1,
+          "ES": 39,
+          "PT": 1
+        },
+        "mais_antigo_dias": 270
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1586445509248491",
+        "dias": 270
+      }
+    }
+  ],
+  "leitura": "Maior prova de receita B2B do grupo, mas brecha fraca: Gemini no Gmail e Copilot já embutem a função em PT/ES. Risco: plataforma, verificação de segurança do Google e, no BR, WhatsApp mais forte que e-mail. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "Entrepreneur UK: ARR da Fyxer AI",
+      "url": "https://uk.entrepreneur.com/entrepreneurs/uk100-start-ups-fyxer-ai"
+    },
+    {
+      "titulo": "Sacra: estimativa de receita da Fyxer AI",
+      "url": "https://sacra.com/c/fyxer-ai"
+    },
+    {
+      "titulo": "Fyxer AI",
+      "url": "https://www.fyxer.com/"
+    }
+  ]
+}

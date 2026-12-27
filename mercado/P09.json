@@ -1,0 +1,120 @@
+{
+  "id": "P09",
+  "ideia": "Alfabetização com IA que escuta a criança ler (vendida aos pais)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app pago para famílias que escute a criança em PT (b); o plano de leitura para pais da Leitores Implacáveis anuncia há 90+ dias"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Ninguém anuncia escuta por IA em espanhol; um VSL de leitura infantil testa o público com 64 anúncios (≤27 dias)"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "O mesmo VSL tem 77 anúncios na CO, e 'a leer a tu hijo' traz 18 anúncios, nenhum de app que escuta"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "A Caja Lectora, para imprimir, tem 111 anúncios e um top de 65 dias: os pais pagam por material de leitura"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "A Mumablue anuncia há 568 dias, e ninguém vende escuta por IA em espanhol (b, a confirmar)"
+    }
+  ],
+  "concorrente": {
+    "nome": "Ello",
+    "site": "https://www.ello.com/",
+    "sede": "EUA",
+    "o_que_vende": "App de leitura para crianças de 5 a 9 anos com IA que escuta a criança ler em voz alta e corrige, em inglês",
+    "preco": "US$ 19,99/mês ou US$ 199,99/ano",
+    "por_que_principal": "Prova o modelo exato (IA que escuta a leitura, paga pelos pais) e anuncia nos EUA; só em inglês e só na loja americana",
+    "meta": {
+      "status": "ok",
+      "pagina": "Learn With Ello",
+      "page_id": "414582372449725",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=414582372449725",
+      "ativos_total": 101,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 95
+      },
+      "mais_antigo_dias": 55
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1514299173929497",
+      "inicio": "2026-11-02",
+      "dias": 55,
+      "formato": "dinâmico",
+      "titulo": "Free daily reading and math activities",
+      "texto": "Don't accidentally make your kid hate reading. Give them a book that listens and talks back. Ello hears every word, coaches gently, and cheers every win, so reading feels like play instead of a chore. Reading and math…",
+      "cta": "Download",
+      "destino": "https://ello.onelink.me/JNRu",
+      "pagina": "Learn With Ello",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Google Read Along",
+      "site": "https://readalong.google.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Leitores Implacáveis",
+      "site": "https://app.leitoresimplacaveis.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Leitores Implacáveis",
+        "page_id": "267816819757320",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=267816819757320",
+        "ativos_total": 14,
+        "por_pais": {
+          "BR": 14,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 194
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1348508497218367",
+        "dias": 194
+      }
+    }
+  ],
+  "leitura": "A escuta por IA em PT e ES já existe de graça (Google Read Along) e no B2B escolar (Fluencímetro, 20 mil escolas declaradas). O espaço é o app pago para famílias, mas o grátis e o MEC podem ocupá-lo; voz infantil é dado sensível.",
+  "fontes": [
+    {
+      "titulo": "Ello",
+      "url": "https://www.ello.com/"
+    },
+    {
+      "titulo": "Anúncio do Ello na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1605567390738634"
+    },
+    {
+      "titulo": "Read Along na Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Read_Along"
+    }
+  ]
+}

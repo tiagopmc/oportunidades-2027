@@ -1,0 +1,95 @@
+{
+  "id": "R25",
+  "ideia": "Cashback de supermercado pago por marcas",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Shopmium fora da loja brasileira e nada parecido na busca «cashback produto grátis»"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Formato não checado no México nesta rodada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O Shopmium não tem espanhol na loja; formato não checado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Shopmium",
+    "site": "https://www.shopmium.com",
+    "sede": "França",
+    "o_que_vende": "App de cashback: a pessoa compra no mercado, fotografa o cupom e recebe reembolso pago pela marca, de até 100% em lançamentos",
+    "preco": "Reembolso de até 100% em lançamentos, pago pela marca",
+    "por_que_principal": "Sem receita achada; 53.964 avaliações na App Store da França (nota 4,73); a versão americana fechou em nov/2024",
+    "meta": {
+      "status": "ok",
+      "pagina": "Shopmium",
+      "page_id": "209619509062356",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=209619509062356",
+      "ativos_total": 5,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 103
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1692773791788420",
+      "inicio": "2026-09-15",
+      "dias": 103,
+      "formato": "imagem",
+      "titulo": "Réduisez votre budget courses.",
+      "texto": "L'appli qui rembourse vos courses. 💸 🤩 Découvrez de nouvelles offres chaque semaine pour un max d'économies !",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=com.shopmium",
+      "pagina": "Shopmium",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Méliuz",
+      "site": "https://www.meliuz.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Méliuz",
+        "page_id": "148030368597202",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=148030368597202",
+        "ativos_total": 214,
+        "por_pais": {
+          "BR": 162,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 474
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1533630134744408",
+        "dias": 474
+      }
+    }
+  ],
+  "leitura": "Espaço vazio nas lojas do BR, e a marca paga o reembolso. Mas não há receita achada, o original fechou nos EUA e a venda para a indústria tem ciclo longo. Risco: fraude de cupom. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "App Store FR: Shopmium",
+      "url": "https://itunes.apple.com/lookup?id=453007855&country=fr"
+    },
+    {
+      "titulo": "Détective Banque: avaliação do Shopmium",
+      "url": "https://www.detective-banque.fr/cashback/shopmium-avis/"
+    }
+  ]
+}

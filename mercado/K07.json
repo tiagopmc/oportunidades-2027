@@ -1,0 +1,103 @@
+{
+  "id": "K07",
+  "ideia": "Copiloto de propostas para freelancers no 99Freelas e na Workana",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta, só um curso de propostas com IA (Prisca Digital, 1 dia); o 99Freelas tem 4,18 mi de cadastrados e não mostra IA de propostas"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum anunciante na Meta; a busca «workana» subiu ×1,52 em 5 anos"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita a versão para Workana; não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita a versão para Workana; não checado nesta rodada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Na Meta, só LanceRank (188 dias) e cursos genéricos de IA; «workana» ×1,42 em 5 anos"
+    }
+  ],
+  "concorrente": {
+    "nome": "GigRadar",
+    "site": "https://gigradar.io/",
+    "sede": "EUA",
+    "o_que_vende": "Agente de IA para a Upwork que automatiza a busca de projetos e o envio de propostas",
+    "preco": "US$ 129 a 999 por mês",
+    "por_que_principal": "MRR de US$ 64.390 e US$ 6,08 mi acumulados, verificados por Stripe (TrustMRR, 23/12/2026); não tem página de anúncios na Meta",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Prisca Digital",
+      "site": "https://priscadigital.com.br/curso/",
+      "meta": {
+        "status": "sem_anuncios",
+        "page_id": "1465268756676459",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1465268756676459",
+        "ativos_total": 0,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        }
+      }
+    },
+    {
+      "nome": "LanceRank",
+      "site": "https://lancerank.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "LanceRank",
+        "page_id": "1163975683456881",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1163975683456881",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 4,
+          "MX": 4,
+          "ES": 4,
+          "PT": 5
+        },
+        "mais_antigo_dias": 192
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=3163818260476071",
+        "dias": 192
+      }
+    }
+  ],
+  "leitura": "Brecha nas plataformas locais (99Freelas e Workana), que o GigRadar não atende, e o MX não tem anunciante. Risco: depende dos termos e da IA nativa das plataformas, e 148 mil projetos concluídos para 4,18 mi de cadastrados sugerem baixa disposição a pagar.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: GigRadar, receita verificada",
+      "url": "https://trustmrr.com/startup/gigradar"
+    },
+    {
+      "titulo": "99Freelas: números da plataforma",
+      "url": "https://www.99freelas.com.br/"
+    },
+    {
+      "titulo": "Prisca Digital: curso de propostas com IA",
+      "url": "https://priscadigital.com.br/curso/"
+    }
+  ]
+}

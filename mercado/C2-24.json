@@ -1,0 +1,120 @@
+{
+  "id": "C2-24",
+  "ideia": "Fábrica de anúncios a partir de lives e aulas (clip-to-ad)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Submagic já cobra em reais (R$ 79–279/mês), sinal de que o infoprodutor paga por corte; ~920 mil afiliados na Hotmart (estimativa)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Infoproduto em espanhol pela Hotmart (OXXO e SPEI) e CPM médio de US$ 2,19 na Meta, o menor da série medida"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "CPM de ~US$ 3,20 e custo por compra de ~US$ 39,7; a Hotmart aceita PSE, meio de 29% do e-commerce local"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "CPM de ~US$ 3,62 e Instagram em 67,7% da população; Mercado Pago (34% do e-commerce) via EBANX ou dLocal Go"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Mesmo idioma da América hispânica, CPM médio de US$ 6,48 e cobrança com cartão e SEPA pela conta Stripe dos EUA"
+    }
+  ],
+  "concorrente": {
+    "nome": "Submagic",
+    "site": "https://www.submagic.co",
+    "o_que_vende": "Ferramenta de IA que corta vídeos longos em clipes curtos legendados para redes sociais, com preço em reais no BR",
+    "preco": "R$ 79/159/279 por mês; US$ 19/39/69",
+    "por_que_principal": "Clipper que já cobra em reais no BR e declara US$ 8 mi/ano e '+4 million users'; escolhe o momento viral, não o conceito de anúncio",
+    "meta": {
+      "status": "ok",
+      "pagina": "Submagic",
+      "page_id": "103601292818588",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103601292818588",
+      "ativos_total": 7,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 3
+      },
+      "mais_antigo_dias": 100
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1062620193221317",
+      "inicio": "2026-09-18",
+      "dias": 100,
+      "formato": "dinâmico",
+      "titulo": "Try it for free",
+      "texto": "Stop spending hours editing your videos. Submagic does the heavy lifting in minutes — captions, b-rolls, zooms, all in. ❤️ Loved by +3 million users ⌛ 10× faster editing speed 💰 80% reduction in editing cost",
+      "cta": "Learn more",
+      "destino": "https://www.submagic.co/ai-video-editor",
+      "pais": "US",
+      "pagina": "Submagic",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "OpusClip",
+      "site": "https://www.opus.pro",
+      "meta": {
+        "status": "ok",
+        "pagina": "OpusClip",
+        "page_id": "118131587941629",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=118131587941629",
+        "ativos_total": 69,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 13,
+          "PT": 0
+        },
+        "mais_antigo_dias": 43
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1141019035323830",
+        "dias": 43
+      }
+    },
+    {
+      "nome": "Klap",
+      "site": "https://klap.app",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "O clipping é concorrido e já cobra em reais; a brecha é cortar pelo critério de resposta direta (conceito, persona, gancho de oferta), ainda sem prova e sem checagem na Biblioteca. Risco: Opus ou Submagic lançarem um 'modo anúncio'.",
+  "fontes": [
+    {
+      "titulo": "Preços da Submagic",
+      "url": "https://www.submagic.co/pricing"
+    },
+    {
+      "titulo": "Receita da Submagic na Latka",
+      "url": "https://getlatka.com/companies/submagic.co"
+    },
+    {
+      "titulo": "Marketing Brew sobre conceitos distintos na Meta",
+      "url": "https://www.marketingbrew.com/stories/2026/04/07/meta-ai-ad-creation"
+    }
+  ]
+}

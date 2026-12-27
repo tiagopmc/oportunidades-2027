@@ -1,0 +1,121 @@
+{
+  "id": "K01",
+  "ideia": "Treinador de boxe e muay thai pela câmera com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Brawler tem 9 avaliações e nenhum anúncio no BR; o único anunciante é a Corner Boxe (R$ 17, sem IA); «treino de boxe» ×1,31 em 5 anos"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Brawler tem 491 avaliações no MX e nenhum anúncio; na Meta só aparecem academias que atendem por WhatsApp"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anúncio do Brawler na ES; na Meta, só painéis de boxe físico e aulas"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita app e criativos de MX e ES; não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita app e criativos de MX e ES; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Brawler",
+    "site": "https://apps.apple.com/app/id6760366949",
+    "sede": "EUA",
+    "o_que_vende": "App de boxe com IA que conta golpes pela câmera, analisa técnica por vídeo, monta programas e tem chat com coach",
+    "preco": "US$ 5,99/mês ou US$ 29,99/ano",
+    "por_que_principal": "MRR de US$ 33.429 e US$ 62.526 em novembro, crescendo desde maio, verificados por RevenueCat (TrustMRR, 23/12/2026); vende por Meta e influenciadores",
+    "meta": {
+      "status": "ok",
+      "pagina": "Brawler App",
+      "page_id": "1093208977213322",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1093208977213322",
+      "ativos_total": 41,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "CO": 0,
+        "PT": 0,
+        "US": 37
+      },
+      "mais_antigo_dias": 115
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1353186083649087",
+      "inicio": "2026-09-03",
+      "dias": 115,
+      "formato": "vídeo",
+      "titulo": "Analyze Your Boxing",
+      "texto": "Fight footage. Shadowboxing. Opponent analysis. Brawler helps break down what you’re doing, what you’re missing, and what you should be working on next.",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id6760366949",
+      "pais": "US",
+      "pagina": "Brawler App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "BoxMaxxing",
+      "site": "https://play.google.com/store/apps/details?id=net.metatensor.boxmaxxing",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Corner Boxe",
+      "site": "https://cornerboxe.vercel.app/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Corner Boxe",
+        "page_id": "1459308997267351",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1459308997267351",
+        "ativos_total": 21,
+        "por_pais": {
+          "BR": 21,
+          "MX": 0,
+          "ES": 0,
+          "PT": 6
+        },
+        "mais_antigo_dias": 25
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2982337295486718",
+        "dias": 25
+      }
+    }
+  ],
+  "leitura": "Brecha só no anúncio: Brawler e clones (BoxMaxxing, JAB AI) já estão em PT/ES nas lojas, mas nenhum app de luta com IA compra mídia no BR, MX ou ES. Risco: clones em semanas, tíquete baixo e o líder pode ligar campanhas aqui a qualquer momento.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Brawler, receita verificada",
+      "url": "https://trustmrr.com/startup/brawler.md"
+    },
+    {
+      "titulo": "Anúncio do Brawler na Biblioteca da Meta (111 dias)",
+      "url": "https://www.facebook.com/ads/library/?id=1353186083649087"
+    },
+    {
+      "titulo": "BoxMaxxing no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=net.metatensor.boxmaxxing"
+    }
+  ]
+}

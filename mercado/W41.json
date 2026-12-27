@@ -1,0 +1,98 @@
+{
+  "id": "W41",
+  "ideia": "Voo vigiado: previsão de atraso e direitos do passageiro em PT/ES",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Flighty tem 2.709 avaliações no Brasil sem português; quem prevê atraso tem até 5 avaliações; a mídia é de advogados."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Flighty com 2.805 avaliações sem espanhol; anúncios de atraso são de assistência de viagem."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Flighty com 3.609 avaliações sem espanhol; na Meta, só empresas de indenização (Skycop, AirHelp)."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O líder não fala português; reaproveita a versão do Brasil."
+    }
+  ],
+  "concorrente": {
+    "nome": "Flighty",
+    "site": "https://apps.apple.com/app/id1358823008",
+    "o_que_vende": "App de rastreio de voos para quem viaja muito; só em inglês.",
+    "por_que_principal": "É o líder que prova o interesse: 170.413 avaliações nos EUA e 2,7 a 3,6 mil no BR, MX e ES; a receita estimada vai de US$ 10 mil+ a US$ 1,9 mi em 30 dias.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1320102603339122",
+      "inicio": "2026-04-02",
+      "dias": 269,
+      "formato": "dinâmico",
+      "titulo": "Direito dos Viajantes",
+      "texto": "✈️ Se isso aconteceu com você: - Mala extraviada - Atraso no voo - Cancelamento de voo - Overbooking (Impedido de embarcar) Você pode ter direito a indenização de até R$ 10.000 💰Sem custo ⚖️Sem burocracia Seu tempo é…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Direitos dos Viajantes",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Flightradar24",
+      "site": "https://www.flightradar24.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "AirHelp",
+      "site": "https://airhelp.es",
+      "meta": {
+        "status": "ok",
+        "pagina": "AirHelp",
+        "page_id": "1395529944029782",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1395529944029782",
+        "ativos_total": 8,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 8,
+          "PT": 0
+        },
+        "mais_antigo_dias": 485
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4180588052175250",
+        "dias": 485
+      }
+    }
+  ],
+  "leitura": "As estimativas de receita do líder divergem até 100 vezes. Lojas lotadas por rastreadores (Flightradar24) e mídia de advogados de indenização. Riscos: custo e termos da API de voos. Sede e preço do Flighty não verificados.",
+  "fontes": [
+    {
+      "titulo": "trendapps: Flighty",
+      "url": "https://trendapps.dev/app/ios/1358823008/"
+    },
+    {
+      "titulo": "AppGoblin: Flighty",
+      "url": "https://appgoblin.info/apps/1358823008"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da AirHelp na Espanha",
+      "url": "https://www.facebook.com/ads/library/?id=722783860897316"
+    }
+  ]
+}

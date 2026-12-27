@@ -1,0 +1,87 @@
+{
+  "id": "C1-23",
+  "ideia": "Português sem erros e coach de oratória com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "No Play BR só há corretores e apps de oratória traduzidos; nenhum treinador forte de gramática para nativos no top 100 (b)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Mesma língua e o mesmo vazio: sem treinador forte de gramática no top 100, só corretores"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Etapa seguinte: replicar o modelo francês em espanhol; concorrência local não verificada"
+    },
+    {
+      "cc": "IT",
+      "pais": "Itália",
+      "prioridade": 4,
+      "motivo": "Etapa seguinte em italiano; concorrência local não verificada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Français sans Fautes (Lorelingo)",
+    "site": "http://francaissansfautes.fr/",
+    "o_que_vende": "App de exercícios diários de gramática e ortografia com IA para nativos de francês; o mesmo estúdio tem o Clarté, coach de oratória",
+    "preco": "€ 49,90–69,99/ano; vitalício € 79,99; mensal € 14,49",
+    "por_que_principal": "O estúdio Lorelingo tem os dois lados da ideia no top 40 de Educação da França: Français sans Fautes (#14, 6,1 mil avaliações) e Clarté (#36)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Français sans Fautes",
+      "page_id": "243134248873194",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=243134248873194",
+      "ativos_total": 119,
+      "por_pais": {
+        "BR": 0,
+        "PT": 7,
+        "ES": 7,
+        "IT": 7,
+        "MX": 7,
+        "US": 4
+      },
+      "mais_antigo_dias": 24
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1145352621238295",
+      "inicio": "2026-12-03",
+      "dias": 24,
+      "formato": "vídeo",
+      "titulo": "Tu parles français ? Prouve-le.",
+      "texto": "Short daily sessions, a path built around your gaps, leagues and streaks to keep you going. Momo spots what you keep getting wrong, so you never waste time on what you already know.",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id6504460904",
+      "pais": "US",
+      "pagina": "Français sans Fautes",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Clarté",
+      "site": "https://apps.apple.com/fr/app/id6762813416",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha na gramática para nativos no BR (b), mas a oratória já tem apps traduzidos e o ChatGPT grátis corrige texto. A prova de pagamento vem só do ranking francês; o produto precisa de marca e de rotina diária para não virar corretor.",
+  "fontes": [
+    {
+      "titulo": "Français sans Fautes na App Store da França",
+      "url": "https://apps.apple.com/fr/app/id6504460904"
+    },
+    {
+      "titulo": "Clarté na App Store da França",
+      "url": "https://apps.apple.com/fr/app/id6762813416"
+    }
+  ]
+}

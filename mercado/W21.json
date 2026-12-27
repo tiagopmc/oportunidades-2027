@@ -1,0 +1,124 @@
+{
+  "id": "W21",
+  "ideia": "Treino para provas HYROX e híbridas em PT/ES, com tempo previsto",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "1,7 mil anúncios de 'hyrox', mas o RoxHype fala inglês e o ROXFIT não tem português nem anuncia aqui."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O ROXFIT tem 830 avaliações no México sem espanhol; o RoxHype anuncia em inglês e um local (Fitmanyacts) há 89 dias."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "RoxHype em inglês há 107 dias; locais vendem planos e escolas, sem app forte em espanhol."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "O ROXFIT não tem espanhol; entra com a versão feita para o México."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "O ROXFIT não tem espanhol; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "RoxHype",
+    "site": "https://roxhype.com",
+    "o_que_vende": "Treinos diários para provas HYROX ajustados ao nível de cada um, com anúncios em inglês.",
+    "por_que_principal": "É quem ocupa a mídia nos países de entrada: anúncios em inglês no Brasil, no México e na Espanha, o mais antigo com 107 dias.",
+    "meta": {
+      "status": "ok",
+      "pagina": "RoxHype",
+      "page_id": "759401093929361",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=759401093929361",
+      "ativos_total": 42,
+      "por_pais": {
+        "BR": 17,
+        "MX": 23,
+        "ES": 23,
+        "AR": 17,
+        "CO": 17,
+        "PT": 17,
+        "US": 22
+      },
+      "mais_antigo_dias": 107
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1390198002685334",
+      "inicio": "2026-09-11",
+      "dias": 107,
+      "formato": "vídeo",
+      "titulo": "Want to crush your next HYROX race? Get daily workouts tailored to your fitness level",
+      "texto": "Ready to crush your next HYROX race? RoxHype isn’t just another workout app. It builds a personalized training plan around your race date, fitness level, and available gear. You’ll get daily workouts, recovery tips…",
+      "cta": "Learn more",
+      "destino": "https://www.roxhype.com/get-the-app",
+      "pais": "BR",
+      "pagina": "RoxHype",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "ROXFIT",
+      "site": "https://apps.apple.com/app/id6476465403",
+      "meta": {
+        "status": "sem_anuncios",
+        "page_id": "221461711045726",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=221461711045726",
+        "ativos_total": 0,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        }
+      }
+    },
+    {
+      "nome": "Fitmanyacts Hybrid Training",
+      "site": "https://fitmanyacts.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Fitmanyacts Hybrid Training",
+        "page_id": "1392566017630828",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1392566017630828",
+        "ativos_total": 5,
+        "por_pais": {
+          "BR": 0,
+          "MX": 2,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 89
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2187430928509384",
+        "dias": 89
+      }
+    }
+  ],
+  "leitura": "O ROXFIT prova o modelo nas lojas (top 100 de Saúde e Fitness em 5 países ricos), mas ninguém fala PT/ES. HYROX é marca: usar 'provas híbridas' ou licenciar. Sede e preço do RoxHype não verificados.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do RoxHype",
+      "url": "https://www.facebook.com/ads/library/?id=1390198002685334"
+    },
+    {
+      "titulo": "App Store: ROXFIT",
+      "url": "https://apps.apple.com/app/id6476465403"
+    }
+  ]
+}

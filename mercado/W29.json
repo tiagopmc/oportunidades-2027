@@ -1,0 +1,112 @@
+{
+  "id": "W29",
+  "ideia": "Beber menos com programa, contador e socorro por IA em PT/ES",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Reframe não tem português nem anuncia aqui; o app forte no Brasil (I Am Sober) é para parar de vez, não moderar."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Mo Meditation entrou há 37 dias em espanhol; o Reframe tem espanhol, mas 0 anúncios no México."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Um livro de beber menos anuncia há 415 dias; o Reframe tem 116 avaliações e não anuncia."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "29 anúncios de 'beber menos', de vizinhos e do Mo Meditation em espanhol; nenhum app em português."
+    }
+  ],
+  "concorrente": {
+    "nome": "Reframe",
+    "site": "https://apps.apple.com/app/id1485756576",
+    "sede": "EUA",
+    "o_que_vende": "App para beber menos, com lições, contador e comunidade; em inglês, coreano e espanhol, sem português.",
+    "preco": "US$ 13,99–24,99/mês ou US$ 59,99–119,99/ano",
+    "por_que_principal": "Prova o modelo: declara US$ 10 mi de ARR e 100 mil+ usuários (out/2026) e roda 2.425 anúncios, nenhum no BR, MX, ES ou PT.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Reframe",
+      "page_id": "107066551080622",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107066551080622",
+      "ativos_total": 2425,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 1438
+      },
+      "mais_antigo_dias": 369
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=737507475582593",
+      "inicio": "2025-12-23",
+      "dias": 369,
+      "formato": "dinâmico",
+      "titulo": "Quit Drinking for Good",
+      "texto": "This app changed my life!",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id1485756576",
+      "pais": "US",
+      "pagina": "Reframe",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Mo Meditation",
+      "site": "https://web.momeditation.app",
+      "meta": {
+        "status": "ok",
+        "pagina": "Mo Meditation",
+        "page_id": "1117845428082189",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1117845428082189",
+        "ativos_total": 177,
+        "por_pais": {
+          "BR": 121,
+          "MX": 143,
+          "ES": 143,
+          "PT": 116
+        },
+        "mais_antigo_dias": 47
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1478930687492907",
+        "dias": 47
+      }
+    },
+    {
+      "nome": "I Am Sober",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Falta português e a moderação (não a abstinência) não tem dono no Brasil, mas o uau é baixo e um entrante já anuncia em espanhol. Dependência é tema de saúde: triagem e encaminhamento. O Reframe declara que baixar o preço piorou.",
+  "fontes": [
+    {
+      "titulo": "ARR Club: Reframe",
+      "url": "https://www.arr.club/reframe/reframe-hit-10m-arr-with-100k-users"
+    },
+    {
+      "titulo": "Adapty: Reframe",
+      "url": "https://adapty.io/paywall-library/reframe/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: livro de beber menos na Espanha",
+      "url": "https://www.facebook.com/ads/library/?id=721108973696079"
+    }
+  ]
+}

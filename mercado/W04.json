@@ -1,0 +1,125 @@
+{
+  "id": "W04",
+  "ideia": "Render de arquitetura e interiores por IA para nichos (marcenaria, paisagismo, fachada)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Archsynth tem 0 anúncios no Brasil; a mídia é de cursos e o MyArchitectAI cobra a partir de R$ 99, o que deixa espaço para nicho mais barato."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Archsynth ausente; só o Render a House (104 dias) e cursos de Revit e render anunciam no México."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "O Render a House anuncia há 104 dias; o resto da mídia são cursos de SketchUp e V-Ray."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Render a House com 104 dias e cursos; nenhum líder europeu de render anuncia na Colômbia."
+    },
+    {
+      "cc": "JP",
+      "pais": "Japão",
+      "prioridade": 5,
+      "motivo": "Nenhum dos líderes web tem japonês; nas lojas, apps de render com 0 a 2.323 avaliações."
+    }
+  ],
+  "concorrente": {
+    "nome": "Archsynth",
+    "site": "https://archsynth.com",
+    "o_que_vende": "Render por IA para arquitetura e interiores: esboço vira foto realista, planta vira 3D, home staging virtual e vídeo, sem plugin.",
+    "preco": "A partir de US$ 0,016 por geração; planos de US$ 10 (estudante) e US$ 24/mês (Pro)",
+    "por_que_principal": "É quem prova o modelo na Meta: 521 anúncios, um de 585 dias, e 13,89 mi de alcance na UE, com 407 na Espanha e 408 em Portugal, mas nenhum no Brasil e no México.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Archsynth",
+      "page_id": "115815731135100",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=115815731135100",
+      "ativos_total": 521,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "AR": 0,
+        "CO": 0,
+        "JP": 0,
+        "ES": 407,
+        "PT": 408,
+        "US": 409
+      },
+      "mais_antigo_dias": 585
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1422263575432569",
+      "inicio": "2025-05-21",
+      "dias": 585,
+      "formato": "vídeo",
+      "titulo": "Stop Designing Like It’s 2015 — This AI Renders for You in Seconds",
+      "texto": "Tired of wasting hours modeling one room? Your competitors are using AI to generate entire walkthroughs before you even finish a draft. ArchSynth lets you go from sketch to photoreal render in seconds. 3D models…",
+      "cta": "Sign up",
+      "destino": "http://archsynth.com/",
+      "pais": "ES",
+      "pagina": "Archsynth",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Render a House",
+      "site": "https://renderahouse.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Render a House",
+        "page_id": "656650840874808",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=656650840874808",
+        "ativos_total": 51,
+        "por_pais": {
+          "BR": 2,
+          "MX": 10,
+          "ES": 3,
+          "PT": 0
+        },
+        "mais_antigo_dias": 107
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1384002130029672",
+        "dias": 107
+      }
+    },
+    {
+      "nome": "MyArchitectAI",
+      "site": "https://www.myarchitectai.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Demanda paga provada (Visualizee com US$ 104 mil em 12 meses), mas espaço ocupado: o SketchUp tem render por IA nativo e o MyArchitectAI cobra em reais. Entrar por nicho e por BR/MX, onde o Archsynth não anuncia. Sede dele não informada no site.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Visualizee",
+      "url": "https://trustmrr.com/startup/visualizee-ai"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: Archsynth",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=115815731135100"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Render a House",
+      "url": "https://www.facebook.com/ads/library/?id=1050147147856404"
+    },
+    {
+      "titulo": "MyArchitectAI: preços",
+      "url": "https://www.myarchitectai.com/pricing"
+    }
+  ]
+}

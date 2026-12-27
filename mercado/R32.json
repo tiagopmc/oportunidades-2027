@@ -1,0 +1,78 @@
+{
+  "id": "R32",
+  "ideia": "Cerâmica em casa com aulas em vídeo",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Sculpd não envia para o BR; concorrência local não procurada"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O seletor de região da Sculpd não inclui o MX; concorrência local não procurada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Não checado; a Sculpd só atende EUA, Canadá, Reino Unido, UE e Austrália"
+    }
+  ],
+  "concorrente": {
+    "nome": "Sculpd",
+    "site": "https://sculpd.com/",
+    "sede": "EUA",
+    "o_que_vende": "Kit de argila que seca ao ar, sem forno, com ferramentas e aulas em vídeo; também kits de vela e bundles de casal",
+    "preco": "Kits de US$ 65 a 75; argila extra US$ 18",
+    "por_que_principal": "Diz ter «over a million makers» contra ~US$ 40 mil/mês estimados (Particl); a agência relata gasto em anúncio 33× maior no pico, em Meta, Google e TikTok",
+    "meta": {
+      "status": "ok",
+      "pagina": "Sculpd",
+      "page_id": "100638434943864",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100638434943864",
+      "ativos_total": 340,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "ES": 45,
+        "PT": 15,
+        "US": 112
+      },
+      "mais_antigo_dias": 83
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=28846770698252257",
+      "inicio": "2026-10-05",
+      "dias": 83,
+      "formato": "imagem",
+      "titulo": "Cheaper than dinner out",
+      "texto": "Dinner out for four costs more than this whole pottery kit Only one of them is still around next year 🍽️ Inside the box: air-dry clay, the full tool set, a paint set, varnish and a step by step guide. No kiln, no…",
+      "cta": "Shop now",
+      "destino": "https://sculpd.com/products/sculpd",
+      "pais": "US",
+      "pagina": "Sculpd",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [],
+  "leitura": "A Sculpd não atende a América Latina e vende o kit como noite de casal, mas a prova é contraditória (1 milhão de makers contra ~US$ 40 mil/mês). Risco: produto físico, frete e peso, recompra baixa e concorrência local não procurada.",
+  "fontes": [
+    {
+      "titulo": "Sculpd",
+      "url": "https://sculpd.com/"
+    },
+    {
+      "titulo": "Particl: receita estimada da Sculpd",
+      "url": "https://www.particl.com/company/sculpd"
+    },
+    {
+      "titulo": "Darkroom: estudo de caso da Sculpd",
+      "url": "https://www.darkroomagency.com/case-studies/sculpd"
+    }
+  ]
+}

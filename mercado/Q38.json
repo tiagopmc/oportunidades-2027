@@ -1,0 +1,103 @@
+{
+  "id": "Q38",
+  "ideia": "Juros na Lupa com 15% a 20% do recuperado dividido com escritório parceiro (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Cálculo de juros e saldo devedor é 18,35% dos problemas com bancos; advogados de revisional anunciam há até 1.249 dias"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "3.068 queixas de crédito em 2025 (+5,36%) no Portal da Queixa; uma só emissora tem 80,31% das queixas de cartões"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 3,
+      "motivo": "Depois: o setor financeiro foi 18% das 655.666 reclamações ao SERNAC em 2025"
+    }
+  ],
+  "concorrente": {
+    "nome": "reclamador",
+    "site": "https://www.reclamador.es/",
+    "sede": "Espanha",
+    "o_que_vende": "Reclamação de cartão revolving e de outros abusos bancários, cobrando uma parte do valor recuperado",
+    "preco": "20% + IVA do valor recuperado no revolving",
+    "por_que_principal": "Prova o modelo de êxito na ES (20% + IVA; média de € 3.315 por caso), onde a empresa pode cobrar assim; no BR dividir honorário com advogado é infração",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=855372730165275",
+      "inicio": "2025-11-17",
+      "dias": 405,
+      "formato": "imagem",
+      "titulo": "Converse conosco",
+      "texto": "Sim! É possível reduzir o valor da parcela do seu financiamento. Agora não são todos os casos que isso é possível. Cuidado! Há várias empresas que enganam os consumidores prometendo reduzir parcela de financiamento…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Schmitz Advocacia e Assessoria",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Peixoto Advogados Associados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Peixoto Advogados Associados",
+        "page_id": "285729604961928",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=285729604961928",
+        "ativos_total": 22,
+        "por_pais": {
+          "BR": 15,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1252
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=829242192092594",
+        "dias": 1252
+      }
+    },
+    {
+      "nome": "VICO Consultoria",
+      "meta": {
+        "status": "ok",
+        "pagina": "VICO Consultoria",
+        "page_id": "195803766955974",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=195803766955974",
+        "ativos_total": 9,
+        "por_pais": {
+          "BR": 9,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 16
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2231986457666356",
+        "dias": 16
+      }
+    }
+  ],
+  "leitura": "Vetado como descrito: agenciador com participação nos honorários e captação de causas são infrações do Estatuto da OAB (art. 34, III e IV). A dor paga advogado há até 1.249 dias; teste só a versão Q38-S, por preço fixo e sem parceiro pago.",
+  "fontes": [
+    {
+      "titulo": "Estatuto da OAB (Lei 8.906/1994)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm"
+    },
+    {
+      "titulo": "reclamador: tarjetas revolving",
+      "url": "https://www.reclamador.es/banco/revolving/"
+    }
+  ]
+}

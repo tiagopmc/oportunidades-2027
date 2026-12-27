@@ -1,0 +1,106 @@
+{
+  "id": "Q15",
+  "ideia": "Prazo Certo: cofre de notas que vigia arrependimento, devolução e garantia e abre a reclamação certa",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Não entrega é 23,09% e reembolso 19,33% das queixas de e-commerce no consumidor.gov.br; nas lojas só apps de garantia sem tração"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "SIC: 150.099 pedidos de devolução do dinheiro e 103.600 casos de garantia (2015 a set/2026)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "36.940 queixas de comércio online no Portal da Queixa de janeiro a 19/10/2025, alta de 64%"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Lojas de departamento têm 16% e e-commerce 8% das queixas dos 25 fornecedores mais reclamados na Profeco"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 5,
+      "motivo": "Varejo foi 22% das 655.666 reclamações ao SERNAC em 2025, com garantia entre os temas mais recorrentes"
+    }
+  ],
+  "concorrente": {
+    "nome": "Resolver",
+    "site": "https://www.resolver.co.uk/",
+    "sede": "Reino Unido",
+    "o_que_vende": "Serviço grátis e independente que ajuda o consumidor a montar e acompanhar reclamações contra empresas",
+    "preco": "Grátis para o consumidor",
+    "por_que_principal": "Prova o uso em escala: grátis, com 5 mi de usuários e indicação paga. Sem versão em PT/ES e sem página com anúncio ativo achada",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1196607278863413",
+      "inicio": "2026-02-02",
+      "dias": 328,
+      "formato": "carrossel",
+      "titulo": "Silva & Freitas- Sociedade de advogados",
+      "texto": "Informação que te protege. 🤝 Ficar por dentro das leis é a melhor forma de proteção. O Direito do Consumidor em 2025 foca em: transparência, sustentabilidade e dignidade financeira. #LeiDoSuperendividamento…",
+      "cta": "Visit Instagram profile",
+      "destino": "http://instagram.com/advocaciasilvaefreitas",
+      "pais": "BR",
+      "pagina": "Silva & Freitas- Sociedade de advogados",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Klaimit",
+      "site": "https://apps.apple.com/es/app/id6776886075",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "JLG Advogados e Associados",
+      "meta": {
+        "status": "ok",
+        "pagina": "JLG Advogados e Associados",
+        "page_id": "608310335706754",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=608310335706754",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 6,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 171
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2132585247389384",
+        "dias": 171
+      }
+    }
+  ],
+  "leitura": "Brecha: verde; na Meta só vizinhos, como um escritório que fala de arrependimento há 68 dias, e apps de garantia sem tração. Risco: portais públicos grátis e fortes (o consumidor.gov.br resolve 81,43%), recorrência baixa e nada de «advogado robô» (FTC × DoNotPay).",
+  "fontes": [
+    {
+      "titulo": "Principais reclamações na SIC da Colômbia (Forbes, 10/11/2026)",
+      "url": "https://forbes.co/2026/11/10/economia-y-finanzas/celulares-paquetes-de-telecomunicaciones-y-suplantacion-de-identidad-las-principales-reclamaciones-ante-la-sic/"
+    },
+    {
+      "titulo": "Boletim consumidor.gov.br 2025",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/Biblioteca/boletins-1/boletim-consumidor-gov-br-2025-vfinal.pdf"
+    },
+    {
+      "titulo": "FTC × DoNotPay",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay"
+    }
+  ]
+}

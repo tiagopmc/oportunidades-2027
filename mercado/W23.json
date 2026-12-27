@@ -1,0 +1,93 @@
+{
+  "id": "W23",
+  "ideia": "QR com arte por IA e QR dinâmico que não desativa ao cancelar",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O líder já cobra em reais (R$ 34,90/mês) sem traduzir o site; na Meta, só vizinhos e 1 anúncio do QR TIGER."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só 9 anúncios de 'código qr personalizado', de serviços locais; nenhum gerador com arte anuncia."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anúncio de QR dinâmico na frase exata, mas o Canva já tem QR por IA em espanhol."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Só vizinhos (presente romântico com QR); nenhum gerador com arte anuncia em Portugal."
+    }
+  ],
+  "concorrente": {
+    "nome": "QR Code AI",
+    "site": "https://qrcode-ai.com",
+    "sede": "França",
+    "o_que_vende": "Gerador de QR com arte por IA e QR dinâmico com estatísticas; o QR dinâmico para de funcionar quando a assinatura acaba.",
+    "preco": "R$ 34,90/mês ou R$ 229,90/ano (Premium)",
+    "por_que_principal": "Prova o modelo com receita verificada: MRR de US$ 13.791 e US$ 358.466 acumulados, e já vende no Brasil com preço em reais.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1534878267700947",
+      "inicio": "2025-10-07",
+      "dias": 446,
+      "formato": "vídeo",
+      "titulo": "✨ Transforme o seu evento em uma experiência impecável.",
+      "texto": "Você é pai ou mãe de debutante? Então sabe o quanto a organização de um evento de 15 anos exige atenção a cada detalhe. Com a QR List, você simplifica tudo! Nosso sistema exclusivo com QR Code personalizado envia a…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "qrlist",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "QR TIGER",
+      "site": "https://www.qrcode-tiger.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "QR TIGER",
+        "page_id": "105701940898033",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105701940898033",
+        "ativos_total": 9,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 861
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1258668248847659",
+        "dias": 861
+      }
+    }
+  ],
+  "leitura": "Não há brecha de idioma: o líder já cobra em reais, o Canva tem QR por IA e a briga é por SEO. O ângulo é o QR que não desativa ao cancelar, que evita chargeback. Risco: arte que não lê vira reembolso.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: QR Code AI",
+      "url": "https://trustmrr.com/startup/qr-code-ai"
+    },
+    {
+      "titulo": "QR Code AI: preços",
+      "url": "https://qrcode-ai.com/pricing"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: QR TIGER",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105701940898033"
+    }
+  ]
+}

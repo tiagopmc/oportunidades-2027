@@ -1,0 +1,53 @@
+{
+  "id": "R08",
+  "ideia": "Estúdio de apps de nicho PT/ES-first (2 a 3 por trimestre)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "App brasileiro anônimo com MRR de US$ 57.462 verificado (dado de 10/11/2026) mostra que o BR paga assinatura de app"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Apps só em inglês já somam milhares de avaliações no MX (Liftoff 6.546, Collectr 2.852): demanda sem versão local"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Indies dos EUA raramente localizam; avaliações na ES (Liftoff 3.055) mostram público pagante em espanhol"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita cada app testado no MX e na ES; não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita cada app testado no MX e na ES; não checado nesta rodada"
+    }
+  ],
+  "outros": [],
+  "leitura": "É estratégia, não negócio: lançar 2 a 3 apps PT/ES por trimestre em nichos com prova em inglês. Não há concorrente único, porque ele muda a cada nicho. Risco: clones em semanas, dependência de Apple e TikTok e CAC que só fecha com paywall rígido.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: app brasileiro com receita verificada",
+      "url": "https://trustmrr.com/startup/stealth-02"
+    },
+    {
+      "titulo": "TrustMRR: app de câmera com paywall rígido",
+      "url": "https://trustmrr.com/startup/private-venture-130"
+    },
+    {
+      "titulo": "Empire Flippers: app de assinatura 97290",
+      "url": "https://empireflippers.com/listing/97290/"
+    }
+  ]
+}

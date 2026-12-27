@@ -1,0 +1,47 @@
+{
+  "id": "W36",
+  "ideia": "Onde está a família? Pôster de procurar e achar com a família escondida",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Mídia e lojas vazias para o pôster; a busca trouxe só 2 anúncios sem relação."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Zero anúncios de 'póster personalizado de familia' na frase exata."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Só anúncios ligados à marca 'Wally' (livros e moda) e pôster de futebol; nenhum de família."
+    }
+  ],
+  "concorrente": {
+    "nome": "Vendedores avulsos do Etsy (sem marca)",
+    "site": "https://www.etsy.com/listing/1803104866/custom-search-and-find-digital-poster",
+    "o_que_vende": "Pôster digital ou impresso de procurar e achar, com a família desenhada no meio da multidão.",
+    "preco": "US$ 40–48; US$ 550 na versão de casamento",
+    "por_que_principal": "É a única oferta paga achada do formato, além de concursos no 99designs a partir de US$ 349; nenhuma marca anuncia na Meta nem tem app.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [],
+  "leitura": "Sem concorrente claro: só listagens do Etsy, sem volume, e nenhuma página para buscar na Meta. A IA barateia um serviço que custava US$ 349 ou mais. Riscos: 'Where's Waldo/Wally' é marca registrada e o rosto em miniatura pode decepcionar.",
+  "fontes": [
+    {
+      "titulo": "Etsy: pôster de procurar e achar com a família",
+      "url": "https://www.etsy.com/listing/1803104866/custom-search-and-find-digital-poster"
+    },
+    {
+      "titulo": "99designs: concurso de ilustração no estilo Wally",
+      "url": "https://99designs.com/other-art-illustration/contests/draw-family-where-waldo-style-875477"
+    }
+  ]
+}

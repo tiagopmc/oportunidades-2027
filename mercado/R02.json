@@ -1,0 +1,109 @@
+{
+  "id": "R02",
+  "ideia": "GEO/AEO: aparecer nas respostas das IAs (PME e e-commerce)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Plano é serviço de GEO para PME local hispânica; nenhum concorrente local achado, mas o México não foi pesquisado a fundo"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "Espanhol reaproveita o serviço do MX; não checado nesta rodada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "A GEO Metrics declara a Argentina como prioridade: sinal de demanda e de concorrência"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Lotado: GEO Metrics (3.000 marcas declaradas), HubSpot AEO em espanhol a ~US$ 50/mês e Adsmurai"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 5,
+      "motivo": "A RD Station dá a análise GEO de graça e a Conversion vende o serviço a marcas médias"
+    }
+  ],
+  "concorrente": {
+    "nome": "AEO Engine",
+    "site": "https://aeoengine.ai/",
+    "sede": "EUA",
+    "o_que_vende": "Agência de «AI SEO» que trabalha para a marca aparecer nas respostas do ChatGPT, do Google e dos AI Overviews",
+    "preco": "Planos de US$ 1.597 a 10.000 por mês",
+    "por_que_principal": "MRR de US$ 172.203 com 65 clientes e US$ 3 mi acumulados, verificados por Stripe (TrustMRR, 23/12/2026): a maior receita verificada da categoria",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Rank Prompt",
+      "site": "https://rankprompt.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Rank Prompt",
+        "page_id": "725412950646977",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=725412950646977",
+        "ativos_total": 21,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 13
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1066844793112231",
+        "dias": 13
+      }
+    },
+    {
+      "nome": "RD Station (Análise GEO)",
+      "site": "https://www.rdstation.com/ferramentas/analise-geo/",
+      "meta": {
+        "status": "ok",
+        "pagina": "RD Station",
+        "page_id": "106133501842048",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106133501842048",
+        "ativos_total": 269,
+        "por_pais": {
+          "BR": 196,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 277
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1492944389082537",
+        "dias": 277
+      }
+    }
+  ],
+  "leitura": "Prova B2B forte (quatro empresas verificadas), mas brecha fraca: a RD Station dá a análise grátis no BR e a ES já tem GEO Metrics e HubSpot. Sobra serviço para PME local hispânica. Risco: medição ruidosa e dependência de Google e ChatGPT. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Rank Prompt, receita verificada",
+      "url": "https://trustmrr.com/startup/rank-prompt.md"
+    },
+    {
+      "titulo": "TrustMRR: AEO Engine, receita verificada",
+      "url": "https://trustmrr.com/startup/aeo-engine"
+    },
+    {
+      "titulo": "RD Station: análise GEO gratuita",
+      "url": "https://www.rdstation.com/ferramentas/analise-geo/"
+    }
+  ]
+}

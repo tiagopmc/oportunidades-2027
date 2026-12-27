@@ -1,0 +1,107 @@
+{
+  "id": "R18",
+  "ideia": "Sono do bebê com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Huckleberry tem 799 avaliações no MX e o Napper é 20º no top grossing; só entra com diferencial"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "O Napper é 13º no top grossing de Saúde e Fitness da ES, e o Huckleberry já fala espanhol"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Huckleberry",
+    "site": "https://www.huckleberrycare.com",
+    "sede": "EUA",
+    "o_que_vende": "Prevê a hora ideal da soneca do bebê (SweetSpot), tem chat de IA, registra por texto, voz ou foto e vende planos de sono",
+    "preco": "Premium US$ 14,99; plano de sono US$ 49,99",
+    "por_que_principal": "Estimativas de US$ 10 mil a 2 mi por mês (variação de 200×) e «5+ million families» (declarado); 2º no top grossing de Medical dos EUA, já em PT e ES",
+    "meta": {
+      "status": "ok",
+      "pagina": "Huckleberry",
+      "page_id": "120943168474518",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=120943168474518",
+      "ativos_total": 132,
+      "por_pais": {
+        "MX": 20,
+        "ES": 0,
+        "CO": 0,
+        "BR": 18,
+        "PT": 0,
+        "US": 31
+      },
+      "mais_antigo_dias": 61
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4599323153723011",
+      "inicio": "2026-10-27",
+      "dias": 61,
+      "formato": "imagem",
+      "titulo": "Parent Hacking with Baby Tracking!",
+      "texto": "We remember so you don't have to. See why new parents call Huckleberry their \"2nd brain.\"🧠",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=com.huckleberry_labs.app",
+      "pagina": "Huckleberry",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Napper",
+      "site": "https://getnapper.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Napper",
+        "page_id": "100208041597677",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100208041597677",
+        "ativos_total": 191,
+        "por_pais": {
+          "BR": 14,
+          "MX": 16,
+          "ES": 12,
+          "PT": 0
+        },
+        "mais_antigo_dias": 207
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1718496382915711",
+        "dias": 207
+      }
+    },
+    {
+      "nome": "Meu Bebê",
+      "site": "https://apps.apple.com/br/app/id1439575933",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Categoria fechada: o Huckleberry já fala PT e ES e o Napper está no top grossing de BR, MX e ES. Sem brecha clara; só entra com diferencial forte. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "ScreensDesign: estimativas de receita do Huckleberry",
+      "url": "https://screensdesign.com/discover/apps/huckleberry-baby-child/"
+    },
+    {
+      "titulo": "App Store BR: busca «sono do bebê»",
+      "url": "https://itunes.apple.com/search?term=sono%20do%20bebe&country=br&entity=software&limit=12"
+    },
+    {
+      "titulo": "Top grossing de Medical da App Store dos EUA",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6020/json"
+    }
+  ]
+}

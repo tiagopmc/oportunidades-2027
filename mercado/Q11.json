@@ -1,0 +1,82 @@
+{
+  "id": "Q11",
+  "ideia": "Guardião dos pais com acesso do filho ao celular, às senhas e às contas (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "6,23 mi de aposentados não reconheceram descontos do INSS e R$ 2,82 bi foram devolvidos; na Meta só advogados de INSS"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Meta sem anunciante do tema e lojas com apps de 0 a 1 avaliação; vale só a versão do lado do idoso (Q11-S)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Na Meta, «fraude a adultos mayores» não traz quem venda proteção; nas lojas só 1 app sem avaliação"
+    }
+  ],
+  "concorrente": {
+    "nome": "Carefull",
+    "site": "https://www.getcarefull.com/",
+    "sede": "EUA",
+    "o_que_vende": "Monitora as contas de idosos contra golpe e erro e avisa a família",
+    "preco": "US$ 29,99/mês para 2 pessoas",
+    "por_que_principal": "Prova o modelo nos EUA (US$ 29,99/mês para 2 pessoas; US$ 19,7 mi captados), mas a versão em que o filho opera as contas dos pais não pode ser lançada",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "EverSafe",
+      "site": "https://www.eversafe.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Augustos - Sociedade de Advogados",
+      "site": "https://augustosadvogados.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Augustos - Sociedade de Advogados",
+        "page_id": "443146662441071",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=443146662441071",
+        "ativos_total": 31,
+        "por_pais": {
+          "BR": 25,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 67
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4093222167649988",
+        "dias": 67
+      }
+    }
+  ],
+  "leitura": "Vetado como descrito: o Google Play proíbe app que monitora outro adulto mesmo com permissão, e usar a senha do gov.br ou do banco dos pais sem procuração está fora. A dor é real (6,23 mi contestaram o INSS, e na Meta só há advogados); teste só a versão Q11-S.",
+  "fontes": [
+    {
+      "titulo": "Google Play: política sobre apps que monitoram pessoas",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9888380"
+    },
+    {
+      "titulo": "Balanço dos descontos associativos do INSS (Agência Gov)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202512/descontos-associativos-balanco-26-12-2025"
+    },
+    {
+      "titulo": "Carefull",
+      "url": "https://www.getcarefull.com/"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "R01",
+  "ideia": "Despertador com discursos motivacionais em PT/ES",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum dos 9 despertadores da App Store BR acorda com discurso; o Mindset é só em inglês, com 10 avaliações no BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "0 resultados para «discursos motivacionales» na App Store MX; formato sem dono na loja"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita discursos e criativos do MX; a loja espanhola não foi checada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita o conteúdo do MX; não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita o conteúdo do MX; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Mindset",
+    "site": "https://apps.apple.com/us/app/mindset-daily-motivation-app/id1487761500",
+    "sede": "Canadá",
+    "o_que_vende": "App que acorda o usuário com discurso motivacional, com 5 mil+ discursos e vídeos, playlists, widgets e sequências diárias",
+    "preco": "US$ 4,99/semana, US$ 9,99/mês ou US$ 59,99/ano",
+    "por_que_principal": "MRR de US$ 23.975 verificado por RevenueCat e estável (TrustMRR, 23/12/2026); apoia-se numa rede própria no YouTube com mais de 1 bilhão de views",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [],
+  "leitura": "Brecha de formato: nenhum despertador com discurso em PT/ES nas lojas. Risco: o fosso do Mindset é a audiência própria no YouTube; com instalação paga a conta não fecha (LTV de ~R$ 75), e motivação grátis sobra. Anúncios do Mindset não checados.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Mindset, receita verificada",
+      "url": "https://trustmrr.com/startup/mindset-app.md"
+    },
+    {
+      "titulo": "App Store BR: busca «despertador motivacional»",
+      "url": "https://itunes.apple.com/search?term=despertador+motivacional&country=br&entity=software&limit=15"
+    },
+    {
+      "titulo": "App Store MX: busca «discursos motivacionales»",
+      "url": "https://itunes.apple.com/search?term=discursos+motivacionales&country=mx&entity=software&limit=15"
+    }
+  ]
+}

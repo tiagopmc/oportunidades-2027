@@ -1,0 +1,100 @@
+{
+  "id": "R28",
+  "ideia": "Viagens em grupo por faixa de idade com líder",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhuma operadora brasileira do formato achada; o mais próximo é a Viagens em Grupo da Worldpackers"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "A App Store MX só tem apps de planejar viagem em grupo, nenhum que venda viagem com líder"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Não checado; o WeRoad não cita a América Latina como mercado"
+    }
+  ],
+  "concorrente": {
+    "nome": "WeRoad",
+    "site": "https://www.weroad.com/",
+    "sede": "Itália",
+    "o_que_vende": "Viagens em grupo para pessoas de idades parecidas, com um líder que cuida da logística e do grupo de WhatsApp",
+    "preco": "US$ 576 a 1.901 por viagem",
+    "por_que_principal": "Receita de € 130 mi em 2025 e ~110 mil viajantes (declarado); captou US$ 58 mi com a Airbnb para ir aos EUA e não cita a América Latina",
+    "meta": {
+      "status": "ok",
+      "pagina": "WeRoad Italia",
+      "page_id": "2034012710159208",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2034012710159208",
+      "ativos_total": 162,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 51
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1171253682001611",
+      "inicio": "2026-11-06",
+      "dias": 51,
+      "formato": "dinâmico",
+      "titulo": "WeRoad Italia",
+      "texto": "È arrivato il momento di prenotare quel viaggio che stai rimandando da troppo tempo! ✈️",
+      "cta": "Book now",
+      "destino": "http://weroad.it/",
+      "pagina": "WeRoad Italia",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Worldpackers (Viagens em Grupo)",
+      "site": "https://www.worldpackers.com/pt-BR/epic/experiences",
+      "meta": {
+        "status": "ok",
+        "pagina": "Worldpackers",
+        "page_id": "669589189735909",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=669589189735909",
+        "ativos_total": 32,
+        "por_pais": {
+          "BR": 3,
+          "MX": 4,
+          "ES": 10,
+          "PT": 6
+        },
+        "mais_antigo_dias": 129
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1048568397562415",
+        "dias": 129
+      }
+    }
+  ],
+  "leitura": "Poucos concorrentes no BR e no MX, e o tíquete alto paga o CAC. Mas é viagem operada: fornecedores, imprevistos, reembolsos e regras de agência como o Cadastur. Risco: competência nova, sazonalidade e prejuízo do próprio WeRoad em 2024.",
+  "fontes": [
+    {
+      "titulo": "Travelmole: receita recorde do WeRoad",
+      "url": "https://travelmole.com/news/weroad-hails-record-revenue"
+    },
+    {
+      "titulo": "WeRoad",
+      "url": "https://www.weroad.com/"
+    },
+    {
+      "titulo": "Forbes Italia: rodada com a Airbnb",
+      "url": "https://forbes.it/2026/05/27/weroad-round-58-milioni-dollari-airbnb"
+    }
+  ]
+}

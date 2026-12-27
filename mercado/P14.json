@@ -1,0 +1,100 @@
+{
+  "id": "P14",
+  "ideia": "Agenda de escola de surf no WhatsApp com sinal no Pix e remarcação pela previsão",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum sistema local de reservas para escola de surf; as escolas vendem por Instagram e WhatsApp (Riviera, 109 dias), com Pix"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Só estrangeiros com página em PT (Anolla, Bloowatch); ~600 escolas estimadas, alunos quase todos estrangeiros e MB WAY para o sinal"
+    },
+    {
+      "cc": "CR",
+      "pais": "Costa Rica",
+      "prioridade": 3,
+      "motivo": "Candidato das notas pelo WhatsApp e pelo espanhol; destino de surf sem contagem de escolas nem sistema local pesquisado"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "FareHarbor com 0 anúncios no MX; mensagem de WhatsApp a ~US$ 0,0085 e 57% dos adultos da região já falaram com marcas pelo app"
+    },
+    {
+      "cc": "PE",
+      "pais": "Peru",
+      "prioridade": 5,
+      "motivo": "Candidato das notas pelo WhatsApp e pelo espanhol; carteira digital é 44% do e-commerce e pede rota local de cobrança"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 6,
+      "motivo": "Candidato das notas pelo espanhol e pelo WhatsApp; cartão com 44% de bandeiras locais pede rota como EBANX ou dLocal Go"
+    }
+  ],
+  "concorrente": {
+    "nome": "Buky",
+    "site": "https://www.bukyapp.com/",
+    "sede": "Espanha",
+    "o_que_vende": "Software de reservas para escolas de surf e centros de atividades, com mensagens por WhatsApp do número do centro e IA",
+    "preco": "Plano com IA desde € 49/mês (declarado)",
+    "por_que_principal": "É quem já junta reservas, WhatsApp e IA para escolas de surf, com '+100 centros activos' na Espanha (declarado); não cita Portugal nem América Latina",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "FareHarbor",
+      "site": "https://fareharbor.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "FareHarbor",
+        "page_id": "288418591228270",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=288418591228270",
+        "ativos_total": 95,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 25,
+          "PT": 24
+        },
+        "mais_antigo_dias": 163
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1023659710627077",
+        "dias": 163
+      }
+    },
+    {
+      "nome": "Bloowatch",
+      "site": "https://www.bloowatch.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "BR e PT seguem sem sistema local (b), mas o mercado é pequeno, sazonal e informal, e a venda é presencial. Usar o agente de IA da Meta (US$ 0,04–0,05 por mensagem) deixa a margem negativa; LLM próprio custa ~1/100 disso.",
+  "fontes": [
+    {
+      "titulo": "Buky, software para escolas de surf",
+      "url": "https://www.bukyapp.com/"
+    },
+    {
+      "titulo": "Anúncio da FareHarbor na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=2117568249126945"
+    },
+    {
+      "titulo": "Escola espanhola que vende pelo Bloowatch (anúncio)",
+      "url": "https://www.facebook.com/ads/library/?id=2223001321810031"
+    }
+  ]
+}

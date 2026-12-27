@@ -1,0 +1,108 @@
+{
+  "id": "P13",
+  "ideia": "Nota ou fatura por áudio no WhatsApp para autônomos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 1,
+      "motivo": "Nenhum bot de fatura por WhatsApp numa busca ampliada (a); mas a DIAN fatura de graça e sem limite, o que põe teto no preço"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 2,
+      "motivo": "O gesto já está em teste por 5 anunciantes (Zappy Notas, UmaNota, FalaNota, ArquivoZap, FX Sistemas) e há emissor público grátis (c)"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 3,
+      "motivo": "Nenhum bot achado numa busca (a); a boleta pela maquininha (Mercado Pago, Klap) é o substituto"
+    }
+  ],
+  "concorrente": {
+    "nome": "Zappy Notas",
+    "site": "https://zappynotas.com.br/",
+    "sede": "Brasil",
+    "o_que_vende": "Emissão de NFS-e por áudio no WhatsApp para MEI e autônomos, com planos para contadores",
+    "preco": "R$ 67/mês (50 notas) até R$ 297; contadores R$ 197–1.597",
+    "por_que_principal": "Faz o gesto exato num país da lista e tem o anúncio mais longevo do nicho no BR (102 dias); na CO, 1ª da lista, nenhum bot apareceu",
+    "meta": {
+      "status": "ok",
+      "pagina": "Zappy Notas",
+      "page_id": "1217912071414719",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1217912071414719",
+      "ativos_total": 5,
+      "por_pais": {
+        "CO": 0,
+        "BR": 4,
+        "CL": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 107
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1062089280043479",
+      "inicio": "2026-09-11",
+      "dias": 107,
+      "formato": "vídeo",
+      "texto": "💬 Digite NOTAS nos comentários para receber o link no seu Direct! 🚀 Como emitir nota fiscal por áudio no WhatsApp em segundos? 👇 . O jeito antigo e burocrático de acessar portais lentos de prefeituras acabou. Com o…",
+      "cta": "Learn more",
+      "destino": "https://zappynotas.com.br/",
+      "pais": "BR",
+      "pagina": "Zappy Notas",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Facturitas",
+      "site": "https://facturitas.com.ar",
+      "meta": {
+        "status": "ok",
+        "pagina": "Facturitas.app",
+        "page_id": "508912482305095",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=508912482305095",
+        "ativos_total": 24,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 32
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1119366767644731",
+        "dias": 32
+      }
+    },
+    {
+      "nome": "Timbre y Corre",
+      "site": "https://timbreycorre.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "A única tração declarada é argentina (Facturitas, 5 mil+ monotributistas em menos de 1 ano). Espanha e México já são (d), e CO, BR e ES têm emissor estatal grátis: só se vende a rapidez, a US$ 5–10, com uma integração fiscal por país.",
+  "fontes": [
+    {
+      "titulo": "Anúncio da Zappy Notas na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1062089280043479"
+    },
+    {
+      "titulo": "InfoNegocios sobre a Facturitas",
+      "url": "https://infonegocios.info/plus/un-audio-por-whatsapp-y-listo-facturitas-la-app-que-simplifica-la-facturacion-en-arca-para-monotributistas-pronto-tambien-ri-y-autonomos"
+    },
+    {
+      "titulo": "Faturação gratuita da DIAN",
+      "url": "https://micrositios.dian.gov.co/sistema-de-facturacion-electronica/facturacion-gratuita-dian/"
+    }
+  ]
+}

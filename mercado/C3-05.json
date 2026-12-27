@@ -1,0 +1,60 @@
+{
+  "id": "C3-05",
+  "ideia": "Teste de validação pré-pago de 7 a 14 dias com regra de parada",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "CPM médio de US$ 4,15 e CPC de US$ 0,39: o mesmo criativo custa ~5,7 vezes mais nos EUA, e o teste cabe em R$ 700–3.500"
+    }
+  ],
+  "concorrente": {
+    "nome": "Turbo Partners",
+    "site": "https://www.turbopartners.com.br",
+    "sede": "Brasil",
+    "o_que_vende": "Agência de marketing digital de Vitória (ES) com mídia paga, criativos UGC em ciclos de teste e funis próprios",
+    "preco": "Sem preço público",
+    "por_que_principal": "Vizinho mais próximo nas notas: agência com página de UGC para SaaS e criativos em ciclos de teste. Ninguém vende o teste fechado com regra de parada",
+    "meta": {
+      "status": "ok",
+      "pagina": "Turbo Partners",
+      "page_id": "111691498031338",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111691498031338",
+      "ativos_total": 229,
+      "por_pais": {
+        "BR": 202,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 146
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1432963378669478",
+      "inicio": "2026-08-03",
+      "dias": 146,
+      "formato": "vídeo",
+      "titulo": "Conheça os criativos UGCs da Turbo",
+      "texto": "A Turbo entrega os anúncios UGCs que a sua marca precisa para gerar mais resultados no social media e no tráfego pago. São os mesmos criativos que produzimos para marcas como Óticas Paris, Minimal Club e mais de 652…",
+      "cta": "Learn more",
+      "destino": "https://pages.turbopartners.com.br/creators/",
+      "pagina": "Turbo Partners",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [],
+  "leitura": "Sem concorrente direto mapeado, mas o risco é virar agência: o resultado depende do produto do cliente e é difícil provar valor em 14 dias. Abaixo de 50 conversões por semana, o conjunto fica ~28% mais caro, o que limita testes com pouca verba.",
+  "fontes": [
+    {
+      "titulo": "PPC Land sobre a regra das 50 conversões",
+      "url": "https://ppc.land/meta-says-ad-sets-under-50-weekly-conversions-cost-28-more-per-purchase/"
+    },
+    {
+      "titulo": "CPM da Meta no Brasil (Superads)",
+      "url": "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/brazil"
+    }
+  ]
+}

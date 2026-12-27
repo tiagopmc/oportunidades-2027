@@ -1,0 +1,96 @@
+{
+  "id": "Q37",
+  "ideia": "Dossiê para desbloquear conta de banco digital",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "«Conta bloqueada» tem 719 anúncios, de advogados e assessorias (até 183 dias); nas lojas nenhum app ajuda a desbloquear"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Acesso é 24,3% das queixas de 1 estrela de bancos no Play MX (Nu 29,5%); na Meta só assessorias"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: bloqueio é 25,4% das queixas de bancos digitais no Trustpilot (Revolut 27,1%); lojas vazias"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Nenhuma empresa vende o dossiê de desbloqueio; quem anuncia são advogados e assessorias",
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1458283805322868",
+      "inicio": "2025-08-26",
+      "dias": 488,
+      "formato": "vídeo",
+      "titulo": "Converse conosco",
+      "texto": "🚨 Conta bloqueada? Se você é motoboy de aplicativo e teve a conta suspensa ou bloqueada, isso é muito comum. Muitos motoristas têm a conta bloqueada injustamente e não sabem que podem recorrer. Se esse é o seu caso…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Magalhães, Sampaio e Silva - Advocacia e Consultoria Jurídica",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "M31 Assessoria Empresarial",
+      "site": "https://m31assessoria.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "M31 Assessoria Empresarial",
+        "page_id": "1002324569641511",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1002324569641511",
+        "ativos_total": 9,
+        "por_pais": {
+          "BR": 9,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 79
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2639609056487581",
+        "dias": 79
+      }
+    },
+    {
+      "nome": "Colavolpe Advogados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Colavolpe Advogados",
+        "page_id": "585106148022615",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=585106148022615",
+        "ativos_total": 39,
+        "por_pais": {
+          "BR": 36,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 134
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1055934163850805",
+        "dias": 134
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: a dor é grande nas lojas e no Trustpilot, mas só advogados e assessorias anunciam. Risco: não ajudar a contornar regras de lavagem e identificação, o MED 2.0 bloqueia contas que recebem fraude e a copy não pode perguntar «sua conta foi bloqueada?».",
+  "fontes": [
+    {
+      "titulo": "Avaliação de banco digital no Play do México",
+      "url": "https://play.google.com/store/apps/details?id=com.pagopopmobile&hl=es&gl=MX&reviewId=59090c01-1427-4101-bba6-bbbbc40b04f4"
+    },
+    {
+      "titulo": "Resolução BCB 493 (MED 2.0)",
+      "url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=493"
+    }
+  ]
+}

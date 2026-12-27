@@ -1,0 +1,124 @@
+{
+  "id": "Q23",
+  "ideia": "Reclamação de voo pela lei mexicana (depois CO e CL)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "O AirHelp diz que não faz pedidos pela lei mexicana e tem 0 anúncios no MX; quem anuncia lá vende a regra europeia"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "A Retornia anuncia «recupera tu dinero por cancelaciones» há 51 dias; Compensair e Vuelo-Retrasado vendem a regra europeia"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 3,
+      "motivo": "Transporte foi 9% das 655.666 reclamações ao SERNAC em 2025"
+    }
+  ],
+  "concorrente": {
+    "nome": "AirHelp",
+    "site": "https://www.airhelp.com/",
+    "sede": "Alemanha (Berlim)",
+    "o_que_vende": "Cobra indenização de voo atrasado ou cancelado e fica com uma porcentagem do valor recebido",
+    "preco": "35% da compensação (50% se for à Justiça)",
+    "por_que_principal": "Líder global: declara 4 mi de passageiros pagos e anuncia no BR (212 dias) e na ES (482), mas tem 0 anúncios no MX e não faz pedidos pela lei mexicana",
+    "meta": {
+      "status": "ok",
+      "pagina": "AirHelp",
+      "page_id": "136088969880141",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=136088969880141",
+      "ativos_total": 107,
+      "por_pais": {
+        "MX": 0,
+        "CO": 7,
+        "CL": 7,
+        "BR": 9,
+        "ES": 90,
+        "PT": 88,
+        "US": 1
+      },
+      "mais_antigo_dias": 300
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1194305095884414",
+      "inicio": "2026-03-02",
+      "dias": 300,
+      "formato": "vídeo",
+      "titulo": "✈️ Track flights with AirHelp 🌍",
+      "texto": "❌✈️ Don't miss a flight or connection. 📲 Get free live alerts with AirHelp!",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id6736442533",
+      "pais": "ES",
+      "pagina": "AirHelp",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Compensair",
+      "site": "https://www.compensair.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Compensair",
+        "page_id": "1665525507034508",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1665525507034508",
+        "ativos_total": 453,
+        "por_pais": {
+          "BR": 20,
+          "MX": 20,
+          "ES": 215,
+          "PT": 197
+        },
+        "mais_antigo_dias": 962
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1464994030805599",
+        "dias": 962
+      }
+    },
+    {
+      "nome": "Vuelo-Retrasado.es",
+      "site": "https://www.vuelo-retrasado.es/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Vuelo-Retrasado.es",
+        "page_id": "287652731291788",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=287652731291788",
+        "ativos_total": 57,
+        "por_pais": {
+          "BR": 0,
+          "MX": 6,
+          "ES": 12,
+          "PT": 0
+        },
+        "mais_antigo_dias": 114
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1394610255955582",
+        "dias": 114
+      }
+    }
+  ],
+  "leitura": "Brecha: no MX e na CO quem anuncia vende a regra europeia, não a lei local, e o AirHelp não atua pela lei mexicana. Risco: recorrência baixa, valor da regra mexicana não verificado (não anunciar número) e no BR % da indenização é só para advogado.",
+  "fontes": [
+    {
+      "titulo": "AirHelp: direitos do passageiro no México",
+      "url": "https://www.airhelp.com/en/mexico-air-passenger-rights/"
+    },
+    {
+      "titulo": "AirHelp: números da empresa",
+      "url": "https://www.airhelp.com/en/ai-info/"
+    },
+    {
+      "titulo": "Profeco recupera só MXN 260 mil no verão (El Imparcial, 17/07/2025)",
+      "url": "https://www.elimparcial.com/dinero/2025/07/17/profeco-logra-recuperar-mas-de-260-mil-pesos-en-vacaciones-de-verano-detecta-abusos-de-aerolineas-y-asesora-a-mas-de-1800-consumidores/"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "W24",
+  "ideia": "Vídeo explicativo animado e narrado a partir de roteiro ou aula",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Mídia e lojas vazias para o produto: os anúncios de 'vídeos explicativos' são de agências e cursos."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "139 anúncios de 'videos explicativos', de serviços e cursos; nenhuma ferramenta anuncia."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhuma ferramenta de vídeo explicativo anuncia na Espanha; só cursos e lojas."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Lojas sem o produto em português; reaproveita a versão do Brasil."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Lojas sem o produto em espanhol; entra com a versão feita para o México."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Lojas sem o produto em espanhol; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "ToMotion",
+    "site": "https://www.tomotionai.com",
+    "sede": "Índia",
+    "o_que_vende": "Ferramenta que transforma roteiro ou aula em vídeo animado narrado, para cursinhos, educadores, edtechs e treinamento.",
+    "preco": "Créditos pré-pagos de US$ 8 a 510",
+    "por_que_principal": "É o único com receita verificada no formato: US$ 2.317 em 30 dias e US$ 12.053 acumulados pela Razorpay; pequeno e à venda.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=29459532803712232",
+      "inicio": "2026-12-12",
+      "dias": 15,
+      "formato": "vídeo",
+      "texto": "Já imaginou ver a Ilha do Mel inteira, de barco? Garanta a sua data: o link de compra está na bio. O Passeio de Barco Ilha do Mel e Baía dos Golfinhos dá a volta 360° na ilha e passa pela Baía dos Golfinhos, onde o…",
+      "cta": "Learn more",
+      "destino": "https://guiailhadomel.com/compra/13/",
+      "pais": "BR",
+      "pagina": "Guia Ilha do Mel",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [],
+  "leitura": "Prova fraca: receita pequena (−24,2% em 30 dias) e concorrência não pesquisada. O custo de vídeo come a margem no plano barato, e as vozes têm de ser sintéticas, sem clonagem.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: ToMotion",
+      "url": "https://trustmrr.com/startup/tomotion"
+    }
+  ]
+}

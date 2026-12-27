@@ -1,0 +1,91 @@
+{
+  "id": "Q48",
+  "ideia": "Revenda de ingresso com custódia e teto no valor de face",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "viagogo com 1.192 reclamações e 8,9% respondidas no Reclame Aqui; revender ingresso esportivo acima do valor de face é crime"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta só revendedores recentes de shows (2 dias); TicketSwap e viagogo dominam as lojas"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Depois: a viagogo está entre as empresas mais denunciadas na Defensa del Consumidor, por sobretaxas ocultas"
+    }
+  ],
+  "concorrente": {
+    "nome": "TicketSwap",
+    "site": "https://www.ticketswap.com/",
+    "sede": "Países Baixos",
+    "o_que_vende": "Marketplace de revenda de ingressos entre fãs",
+    "por_que_principal": "Domina as lojas nos 4 países medidos: 59,8 mil avaliações no Play ES; o espaço do fã já tem dono fora do BR",
+    "meta": {
+      "status": "ok",
+      "pagina": "TicketSwap",
+      "page_id": "386764511398203",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=386764511398203",
+      "ativos_total": 53,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "AR": 0,
+        "ES": 6,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 153
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1344938923931253",
+      "inicio": "2026-07-27",
+      "dias": 153,
+      "formato": "dinâmico",
+      "titulo": "Off The Mill 2026",
+      "texto": "Buying or selling tickets? We’ve got your back. Fair prices, safe payments, and verified tickets always. Join 20 Million fans today.",
+      "cta": "Shop now",
+      "destino": "http://www.ticketswap.com/",
+      "pagina": "TicketSwap",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Twickets",
+      "site": "https://www.twickets.live/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "viagogo",
+      "site": "https://www.viagogo.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Espaço ocupado: TicketSwap e viagogo dominam as lojas e o Twickets prova a custódia com teto no RU. Risco: custódia pode exigir instituição de pagamento, preço total obrigatório nos shows e crime acima do valor de face em evento esportivo.",
+  "fontes": [
+    {
+      "titulo": "Twickets",
+      "url": "https://www.twickets.live/"
+    },
+    {
+      "titulo": "viagogo no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/empresa/viagogo/"
+    },
+    {
+      "titulo": "Lei Geral do Esporte (Lei 14.597/2023)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14597.htm"
+    }
+  ]
+}

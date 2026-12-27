@@ -1,0 +1,109 @@
+{
+  "id": "Q35",
+  "ideia": "Mudança com preço travado: inventário por vídeo e transportadora checada",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Cobrança extra sem visita técnica e avaria (Reclame Aqui); na Meta só as próprias mudanças, nenhuma com preço travado por vídeo"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "O comparador Mudanzas24 anuncia há 268 dias, sinal de que o pedido de orçamento se paga; ninguém faz inventário por vídeo"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Na Meta só mudanças locais (Central de Mudanzas, 91 dias); nenhum inventário por vídeo nem preço fechado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Yembo",
+    "site": "https://www.yembo.ai/",
+    "sede": "EUA",
+    "o_que_vende": "Inventário de mudança por vídeo com IA, vendido a empresas de mudança e seguradoras",
+    "preco": "Não exibido (venda para empresas)",
+    "por_que_principal": "Vizinho: prova o inventário por vídeo com IA em 40+ países, mas vende para a empresa de mudança, não para o cliente",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1580379723791989",
+      "inicio": "2026-07-31",
+      "dias": 149,
+      "formato": "vídeo",
+      "titulo": "A experiência de quem viveu sua melhor mudança! 💙",
+      "texto": "A nossa cliente **Estéfi** já havia passado por **7 mudanças** desde o nascimento do Teo. E, desta vez, ela decidiu confiar esse momento à **Garantia Mudanças**. Neste vídeo, ela compartilha a satisfação de viver uma…",
+      "cta": "Get quote",
+      "pais": "BR",
+      "pagina": "Garantia Mudanças",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Mudanzas24",
+      "site": "https://mudanzas24.es/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Mudanzas24",
+        "page_id": "108930532200540",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108930532200540",
+        "ativos_total": 26,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 14,
+          "PT": 0
+        },
+        "mais_antigo_dias": 271
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1619831939343616",
+        "dias": 271
+      }
+    },
+    {
+      "nome": "Lalamove",
+      "site": "https://www.lalamove.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Lalamove",
+        "page_id": "166760287062016",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=166760287062016",
+        "ativos_total": 926,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 486
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=766726079432264",
+        "dias": 486
+      }
+    }
+  ],
+  "leitura": "Brecha: ninguém vende preço travado por vídeo do lado do cliente; no BR as mudanças anunciam sozinhas e na ES há só um comparador. Risco: marketplace começa sem oferta, responsabilidade por avaria e compra rara.",
+  "fontes": [
+    {
+      "titulo": "FMCSA: relatório de queixas de mudança de 2024",
+      "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-07/OPYM_report_2024.pdf"
+    },
+    {
+      "titulo": "Yembo",
+      "url": "https://www.yembo.ai/"
+    },
+    {
+      "titulo": "Cobrança adicional em mudança no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/nezti-servico-de-mudancas/servico-de-mudanca-residencial-incompleto-desorganizado-e-com-cobranca-adicional-indevida_tkmKFngtb-xgWbdi/"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "Q13",
+  "ideia": "Copiloto do imigrante em PT/ES: carta oficial explicada, prazo e resposta no idioma do país",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 1,
+      "motivo": "319 anúncios de «AIMA» e advogados com até 280 dias (851 mil de alcance); nas lojas só apps sem tração"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Regularização de até 500 mil imigrantes, cita de 8 a 14 semanas e intermediários cobrando € 50–200; advogados anunciam há até 1.134 dias"
+    },
+    {
+      "cc": "DE",
+      "pais": "Alemanha",
+      "prioridade": 3,
+      "motivo": "7+ explicadores de carta alemã por foto, mas o Postera (€ 6,99/mês, 16 idiomas) não tem português"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos (hispânicos)",
+      "prioridade": 4,
+      "motivo": "Apps de imigração dos EUA têm 51 a 63 mil avaliações no Play do México (Case Tracker, MigraConnect): há demanda hispânica"
+    }
+  ],
+  "concorrente": {
+    "nome": "Postera",
+    "site": "https://apps.apple.com/app/id6768274889",
+    "o_que_vende": "App que resume cartas oficiais alemãs, destaca prazos e sugere próximos passos em 16 idiomas, sem português",
+    "preco": "€ 6,99/mês ou € 59,99/ano",
+    "por_que_principal": "Produto mais próximo, mas pequeno: 0 avaliações e sem PT. Em PT e na ES a mídia é de advogados de imigração, e ChatGPT e Gemini explicam carta de graça",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=653865203607168",
+      "inicio": "2023-11-16",
+      "dias": 1137,
+      "formato": "imagem",
+      "titulo": "Unik Abogados",
+      "texto": "Asesoramiento y tramitación de Extranjería, nacionalidad española, así como D° Civil, Familia y Penal",
+      "cta": "Like Page",
+      "destino": "https://www.facebook.com/110475121969714",
+      "pais": "ES",
+      "pagina": "Unik Abogados",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Unik Abogados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Unik Abogados",
+        "page_id": "110475121969714",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110475121969714",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 4,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1137
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=653865203607168",
+        "dias": 1137
+      }
+    },
+    {
+      "nome": "Araújo Lima & Advogados Associados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Araújo Lima & Advogados Associados",
+        "page_id": "747434941950647",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=747434941950647",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 2
+        },
+        "mais_antigo_dias": 283
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=928498523475705",
+        "dias": 283
+      }
+    }
+  ],
+  "leitura": "Brecha: em PT e na ES quem fatura a dor são advogados (anúncios de até 1.134 dias) e não há explicador em português. Risco: não dar parecer (advocacia em PT e ES), erro de prazo e ChatGPT grátis; a ES abriu em 2026 a regularização de até 500 mil.",
+  "fontes": [
+    {
+      "titulo": "Caos nas citas de residência na Espanha (Euro Weekly News, 03/04/2026)",
+      "url": "https://euroweeklynews.com/2026/04/03/spanish-residency-appointments-chaos-con-artists-call-into-question-government-preparedness-ahead-of-500000"
+    },
+    {
+      "titulo": "Postera na App Store",
+      "url": "https://apps.apple.com/app/id6768274889"
+    }
+  ]
+}

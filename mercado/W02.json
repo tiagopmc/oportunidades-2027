@@ -1,0 +1,111 @@
+{
+  "id": "W02",
+  "ideia": "Recado do pet que fala, em vídeo de presente, com ligação do pet como extra",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum presente pronto em português e só 1 anúncio ambíguo na Meta; o app líder tem 4.787 avaliações no Brasil, sinal de interesse."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum vendedor do presente na Meta e o app líder tem 2.654 avaliações no México; o 14/02 mexicano dá a primeira data de venda."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Mídia vazia e app líder com 2.284 avaliações; o PawsTalk anuncia o mesmo vídeo só fora dos países-alvo."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Frase exata sem anúncio em Portugal; reaproveita o produto em português do Brasil."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Nenhum vendedor do presente na Biblioteca de Anúncios; só ruído na busca em espanhol."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Nenhum vendedor do presente na Biblioteca de Anúncios; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "My Talking Pet",
+    "site": "https://apps.apple.com/us/app/my-talking-pet/id1427290424",
+    "o_que_vende": "App que faz a foto do pet falar em vídeo; já em português e espanhol. É ferramenta, não presente pronto.",
+    "por_que_principal": "É o líder que prova o interesse: 174.131 avaliações nos EUA e 4.787 no Brasil. Sem página de anúncios achada com o nome dele na Meta.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=29789445227352229",
+      "inicio": "2026-12-24",
+      "dias": 3,
+      "formato": "imagem",
+      "titulo": "instagram.com",
+      "texto": "Recado de extrema importância para o mundo!!! Não solte fogos nesse final do ano! Mas se for soltar, solte no seu rabo…",
+      "cta": "Visit Instagram profile",
+      "destino": "https://instagram.com/petfalante",
+      "pais": "BR",
+      "pagina": "Pet Falante",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "From Paws",
+      "site": "https://www.frompaws.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "PawsTalk",
+      "site": "https://getpawstalk.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "PawsTalk",
+        "page_id": "1519565637904633",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1519565637904633",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4362728594022040",
+        "dias": 1
+      }
+    }
+  ],
+  "leitura": "Mídia vazia em PT/ES e nenhum presente pronto, mas sem prova local de que paguem: o vazio é brecha e risco. A boca em focinho ainda falha nos modelos. Sede e preço do app não verificados.",
+  "fontes": [
+    {
+      "titulo": "App Store EUA: My Talking Pet",
+      "url": "https://apps.apple.com/us/app/my-talking-pet/id1427290424"
+    },
+    {
+      "titulo": "App Store Brasil: Meu animal fala",
+      "url": "https://apps.apple.com/br/app/meu-animal-fala/id1427290424"
+    },
+    {
+      "titulo": "From Paws",
+      "url": "https://www.frompaws.com/"
+    }
+  ]
+}

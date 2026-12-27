@@ -1,0 +1,92 @@
+{
+  "id": "R10",
+  "ideia": "Radar de produtos e anúncios para a América Latina (= P11 com prova nova)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Demanda provada na região pelo Dropkiller, mas o BigSpy já atende em PT"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Dropkiller já vende para empreendedores da América Latina; a entrada depende de diferencial"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Mercado atendido pelo Dropkiller; concorrência local não checada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Mercado atendido pelo Dropkiller; concorrência local não checada"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 5,
+      "motivo": "Mercado atendido pelo Dropkiller; concorrência local não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Dropkiller",
+    "site": "https://www.dropkiller.com/",
+    "sede": "América Latina (cadastro nos EUA)",
+    "o_que_vende": "Assinatura com análise de produtos e anúncios vencedores para e-commerce e dropshipping, voltada a empreendedores da América Latina",
+    "preco": "~US$ 18 por assinatura a cada 30 dias (cálculo sobre o MRR)",
+    "por_que_principal": "MRR de US$ 60.179 e 2.702 assinaturas verificados por Stripe (dado de 15/08/2026, chave expirada); já atende a região",
+    "meta": {
+      "status": "ok",
+      "pagina": "Dropkiller",
+      "page_id": "578307292043728",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=578307292043728",
+      "ativos_total": 15,
+      "por_pais": {
+        "BR": 0,
+        "MX": 11,
+        "CO": 11,
+        "AR": 11,
+        "CL": 11,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 12
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1886011855919636",
+      "inicio": "2026-12-15",
+      "dias": 12,
+      "formato": "vídeo",
+      "titulo": "Tu competencia ya eligió su plan 👉",
+      "texto": "Mientras tú lo sigues pensando, otro dropshipper ya encontró el producto que tú ibas a vender 🚨 Con DropKiller ves cuánto vende un producto día a día, si va subiendo o ya se está cayendo, cuántas tiendas lo pautan y…",
+      "cta": "Sign up",
+      "destino": "https://www.dropkiller.com/",
+      "pais": "MX",
+      "pagina": "Dropkiller",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "BigSpy",
+      "site": "https://bigspy.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Prova forte de que a América Latina paga por radar de anúncios, mas o Dropkiller já atende a região e o BigSpy está em PT. Risco decisivo: a coleta automatizada da Biblioteca de Anúncios exige permissão escrita da Meta.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Dropkiller, receita verificada",
+      "url": "https://trustmrr.com/startup/dropkiller"
+    }
+  ]
+}

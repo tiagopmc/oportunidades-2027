@@ -1,0 +1,111 @@
+{
+  "id": "P11",
+  "ideia": "Radar de vencedores PT/ES por posição de impressão e longevidade",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Biblioteca do BR não mostra impressões nem alcance, e nenhum SaaS de inteligência de anúncios durável anuncia em PT (c)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "'Productos ganadores' tem 74 anúncios, de cursos e atacadistas; o único SaaS local visto é a Drop Data ($ 19,99–39,99/mês)"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "110 anúncios com 'productos ganadores', só de cursos de dropshipping e lojas; nenhum SaaS de inteligência durável (c)"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "105 anúncios com 'productos ganadores', de cursos e importadores; nenhum SaaS de inteligência durável (c)"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 5,
+      "motivo": "Etapa seguinte das notas, pelo mesmo público hispânico de afiliados; não foi pesquisado na Biblioteca"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 6,
+      "motivo": "Na UE a Biblioteca mostra alcance real, o que deixa o ranking mais preciso; 105 anúncios com 'productos ganadores'"
+    }
+  ],
+  "concorrente": {
+    "nome": "BigSpy",
+    "site": "https://bigspy.com/br",
+    "o_que_vende": "Espião de anúncios com página em português e mais de 1 bilhão de criativos; os cartões mostram 'Impressões' e 'Duração'",
+    "preco": "US$ 49–399/mês no plano anual, só em dólar",
+    "por_que_principal": "Já atende o BR em português e mostra impressões e duração, o que tira novidade do método; declara 1,2 milhão de usuários",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=612819293704485",
+      "inicio": "2023-04-05",
+      "dias": 1362,
+      "formato": "dinâmico",
+      "texto": "Comesse a escalar suas vendas com o MyDrop, a Myecom desenvolveu uma plataforma aonde você vai ter acesso a cursos de drop do básico ao avançado, receber 12 produtos mensais com copy, criativos e fornecedores de…",
+      "cta": "Learn more",
+      "destino": "https://www.myecom.com.br/",
+      "pais": "BR",
+      "pagina": "Renda EXTRA",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Minera Ads",
+      "site": "https://chromewebstore.google.com/detail/bhkmpbjlggghmgknebaonpnbdbljfpcn",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Drop Data",
+      "site": "https://www.dropdata.app/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Drop Data",
+        "page_id": "408581122345257",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=408581122345257",
+        "ativos_total": 36,
+        "por_pais": {
+          "BR": 3,
+          "MX": 4,
+          "ES": 5,
+          "PT": 0
+        },
+        "mais_antigo_dias": 18
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1913420443345375",
+        "dias": 18
+      }
+    }
+  ],
+  "leitura": "O risco decisivo é de plataforma: a Meta exige permissão escrita para coleta automatizada, e a API só devolve anúncio comercial que tocou a UE. O BigSpy em PT já mostra impressões; o diferencial é ranquear por posição e longevidade.",
+  "fontes": [
+    {
+      "titulo": "BigSpy em português",
+      "url": "https://bigspy.com/br"
+    },
+    {
+      "titulo": "Termos da Meta para coleta automatizada",
+      "url": "https://www.facebook.com/apps/site_scraping_tos_terms.php"
+    },
+    {
+      "titulo": "Anúncio da Drop Data na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1913490426477616"
+    }
+  ]
+}

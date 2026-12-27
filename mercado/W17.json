@@ -1,0 +1,138 @@
+{
+  "id": "W17",
+  "ideia": "Coach de birra no bolso: a frase certa em 5 segundos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lojas com dois apps de 0 avaliações e o Good Inside com 12; na Meta, só conteúdo de especialistas e escolas, sem app."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "2,1 mil anúncios de 'berrinches', de cursos e kits; nenhum app de birra anuncia no México."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Guias e cursos anunciam (um guia de birras há 83 dias), sem app; o Good Inside tem 35 avaliações."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O líder é só em inglês; reaproveita a versão em português do Brasil."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "O líder não tem espanhol; entra com a versão feita para o México."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "O líder não tem espanhol; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "Good Inside",
+    "site": "https://www.goodinside.com",
+    "sede": "EUA",
+    "o_que_vende": "App e comunidade de parentalidade com roteiros para lidar com crises e birras; só em inglês.",
+    "preco": "US$ 84/trimestre ou US$ 279/ano",
+    "por_que_principal": "Prova que os pais pagam caro: ~US$ 90 mil em 30 dias a US$ 279/ano (estimativa de terceiro); tem 66 anúncios ativos, nenhum no BR, MX, ES ou PT.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Dr. Becky at Good Inside",
+      "page_id": "102283138058577",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102283138058577",
+      "ativos_total": 67,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "AR": 0,
+        "CO": 0,
+        "US": 37
+      },
+      "mais_antigo_dias": 80
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=29181041118175104",
+      "inicio": "2026-10-08",
+      "dias": 80,
+      "formato": "vídeo",
+      "titulo": "\"Defiant\" Kids",
+      "texto": "You and your child deserve an approach that works.",
+      "cta": "Learn more",
+      "destino": "https://www.goodinside.com/lp/social/",
+      "pais": "US",
+      "pagina": "Dr. Becky at Good Inside",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Pausa Familiar (guia contra rabietas)",
+      "site": "https://pausafamiliar.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Ares González",
+        "page_id": "1506543696156774",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1506543696156774",
+        "ativos_total": 6,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 6,
+          "PT": 0
+        },
+        "mais_antigo_dias": 83
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1570743547679792",
+        "dias": 83
+      }
+    },
+    {
+      "nome": "Lucía, mi pediatra",
+      "site": "https://luciamipediatra.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Lucía, mi pediatra",
+        "page_id": "692236944194884",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=692236944194884",
+        "ativos_total": 38,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 27,
+          "PT": 0
+        },
+        "mais_antigo_dias": 59
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2333000354167942",
+        "dias": 59
+      }
+    }
+  ],
+  "leitura": "Lojas quase vazias em PT/ES e a mídia vende conteúdo (guias e cursos), não app. Uau médio e conteúdo grátis no Instagram. A copy não pode afirmar que o filho do leitor faz birra, regra da Meta para atributos pessoais.",
+  "fontes": [
+    {
+      "titulo": "trendapps: Good Inside",
+      "url": "https://trendapps.dev/app/ios/6463803046/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: Good Inside",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102283138058577"
+    }
+  ]
+}

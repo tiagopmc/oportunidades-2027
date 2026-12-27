@@ -1,0 +1,104 @@
+{
+  "id": "W06",
+  "ideia": "Fotos de catálogo com modelo virtual e kit de imagens para marketplace",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Photoroom tem 411 anúncios, todos com até 33 dias; a vitrine da loja de apps da Nuvemshop não mostra app de foto com IA."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Photoroom com 407 anúncios recentes; a brecha é de canal (Tiendanube) e de preço em moeda local."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Só 5 anúncios na frase exata, de vizinhos e do Photoroom; o canal seria a Tiendanube."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Nenhum vendedor da solução na Biblioteca, só cursos e vizinhos; entra com a versão em espanhol."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Photoroom com 296 anúncios recentes e lojas lotadas; por isso fica por último."
+    }
+  ],
+  "concorrente": {
+    "nome": "Photoroom",
+    "site": "https://www.photoroom.com",
+    "sede": "França",
+    "o_que_vende": "App e web de foto de produto com IA, com modelo virtual, tamanhos para marketplace e vídeo; 29 idiomas, teste grátis e API.",
+    "por_que_principal": "Domina mídia e lojas nos países de entrada: 1.667 anúncios no mundo, 411 no Brasil, 407 no México e 296 na Espanha, e 4,05 mi de instalações no Google Play.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Photoroom",
+      "page_id": "105863290980747",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105863290980747",
+      "ativos_total": 1700,
+      "por_pais": {
+        "BR": 419,
+        "MX": 418,
+        "AR": 397,
+        "CO": 171,
+        "ES": 300,
+        "PT": 188,
+        "US": 242
+      },
+      "mais_antigo_dias": 68
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=3098814590325002",
+      "inicio": "2026-10-20",
+      "dias": 68,
+      "formato": "vídeo",
+      "titulo": "Obtenha fotos incríveis com este app de IA",
+      "texto": "Diga adeus às fotos ruins",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id1455009060",
+      "pagina": "Photoroom",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "WearView",
+      "site": "https://www.wearview.co",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "WeShop AI",
+      "site": "https://www.weshop.ai",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Receita provada (estúdio de um fundador só com MRR de US$ 11.705 em 78 países, sem marca pública), mas a oferta já fala PT e ES. A brecha é de canal (Nuvemshop, Tiendanube) e de preço; risco de cor e caimento infiéis. Preço do Photoroom não coletado.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: estúdio de fotos de produto com modelo",
+      "url": "https://trustmrr.com/startup/ai-product-photo-studio"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: Photoroom",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105863290980747"
+    },
+    {
+      "titulo": "Loja de aplicativos da Nuvemshop",
+      "url": "https://www.nuvemshop.com.br/loja-aplicativos-nuvem"
+    }
+  ]
+}

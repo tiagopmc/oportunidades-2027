@@ -1,0 +1,76 @@
+{
+  "id": "Q22",
+  "ideia": "Reserva vigiada: voo, assento e pacote conferidos até o embarque",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Hurb com 524 reclamações em 6 meses e 0% respondidas; voo e bagagem são 39,7% das queixas de 1 estrela das aéreas no Play BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Voo e bagagem são 32,8% das queixas de 1 estrela das aéreas no Play MX; na Meta só alertas de preço (RatePunk, 21 dias)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: transporte foi 40,3% das 4.614 reclamações do Centro Europeu do Consumidor na Espanha em 2025; pacote já tem garantia por lei"
+    }
+  ],
+  "concorrente": {
+    "nome": "AirHelp",
+    "site": "https://www.airhelp.com/",
+    "sede": "Alemanha (Berlim)",
+    "o_que_vende": "Cobra indenização de voo atrasado ou cancelado por uma porcentagem e vende o AirHelp+, que cobre viagens",
+    "preco": "AirHelp+ a US$ 43 por 3 viagens",
+    "por_que_principal": "Vizinho: ninguém vigia a reserva do lado do consumidor; o AirHelp é quem já fala com o viajante no BR, com anúncios de até 212 dias",
+    "meta": {
+      "status": "ok",
+      "pagina": "AirHelp",
+      "page_id": "1075044752570892",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1075044752570892",
+      "ativos_total": 11,
+      "por_pais": {
+        "BR": 8,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 215
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=984320114177196",
+      "inicio": "2026-05-26",
+      "dias": 215,
+      "formato": "vídeo",
+      "texto": "O que levar na mala de mão? Assista antes de viajar e saiba aquilo que pode ✅ e o que não pode ❌ levar na bagagem de mão da sua próxima viagem. #AirHelp",
+      "cta": "Visit Instagram profile",
+      "destino": "http://instagram.com/airhelp.br",
+      "pais": "BR",
+      "pagina": "AirHelp",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [],
+  "leitura": "Brecha: ninguém vende a vigilância da reserva até o embarque; na Meta só vizinhos (alertas de preço e indenização). Risco: a United proíbe agentes de IA desde 11/11/2026, então só monitorar e avisar, e os termos de uso limitam consulta automática.",
+  "fontes": [
+    {
+      "titulo": "Hurb no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/empresa/hotel-urbano/"
+    },
+    {
+      "titulo": "App do AirHelp e AirHelp+ (Fortune, 28/05/2025)",
+      "url": "https://fortune.com/2025/05/28/flight-delays-app-promises-to-get-you-paid/"
+    },
+    {
+      "titulo": "United bloqueia agentes de IA (Skift, 11/11/2026)",
+      "url": "https://skift.com/2026/11/11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights/"
+    }
+  ]
+}

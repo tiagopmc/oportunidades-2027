@@ -1,0 +1,122 @@
+{
+  "id": "P08",
+  "ideia": "Curso e app de língua de sinais LSE, LSM ou PJM com reconhecimento por câmera",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "LSE sem app dedicado (a/b): o portfólio da SignLab não tem LSE, e o Lingvano tem 0 anúncios na Espanha"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "LSM só com apps pequenos (c), mas um curso de LSM anuncia há 436 dias: há demanda paga por curso"
+    },
+    {
+      "cc": "PL",
+      "pais": "Polônia",
+      "prioridade": 3,
+      "motivo": "PJM sem app pago (b): a Migam dá aulas grátis com avatar, sem reconhecimento; o Lingvano tem 0 anúncios na Polônia"
+    }
+  ],
+  "concorrente": {
+    "nome": "Lingvano",
+    "site": "https://www.lingvano.com/",
+    "sede": "Áustria",
+    "o_que_vende": "App de curso de língua de sinais (ASL e BSL) com aulas de 10 minutos e reconhecimento da datilologia pela câmera",
+    "preco": "US$ 17,99/mês a US$ 119,99/ano",
+    "por_que_principal": "Prova o modelo: 124 mil avaliações nos EUA, '5M+ learners' (declarado) e anúncios na Alemanha desde 20/11/2026; ainda sem LSE, LSM e PJM",
+    "meta": {
+      "status": "ok",
+      "pagina": "Lingvano",
+      "page_id": "188633291846020",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=188633291846020",
+      "ativos_total": 49,
+      "por_pais": {
+        "ES": 0,
+        "MX": 0,
+        "PL": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 16
+      },
+      "mais_antigo_dias": 277
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4259634041018566",
+      "inicio": "2026-03-25",
+      "dias": 277,
+      "formato": "vídeo",
+      "titulo": "Learn sign language in just 10 mins/day",
+      "texto": "Learn the basics and all you need for your regular weekly routines! 25% off special offer 🔥",
+      "cta": "Sign up",
+      "destino": "https://app.lingvano.com/asl/discount/meta25",
+      "pais": "US",
+      "pagina": "Lingvano",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "ASL Bloom (SignLab)",
+      "site": "https://web.aslbloom.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "ASL Bloom",
+        "page_id": "111211681761374",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111211681761374",
+        "ativos_total": 123,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 328
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1423065886197226",
+        "dias": 328
+      }
+    },
+    {
+      "nome": "Volvamos locos con la LSM",
+      "meta": {
+        "status": "ok",
+        "pagina": "Volvamos locos con la LSM",
+        "page_id": "770242736179825",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=770242736179825",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 0,
+          "MX": 3,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 441
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1723964544930909",
+        "dias": 441
+      }
+    }
+  ],
+  "leitura": "A câmera já não diferencia (Hand Talk, Lingvano e ASL Bloom reconhecem sinais); a brecha é de língua: LSE, LSM e PJM. Riscos: mercado pequeno por língua, conteúdo caro, necessidade de instrutores surdos e a SignLab lançar LSE.",
+  "fontes": [
+    {
+      "titulo": "Lingvano na App Store dos EUA",
+      "url": "https://apps.apple.com/us/app/lingvano-sign-language-asl/id1547252782"
+    },
+    {
+      "titulo": "Anúncio do Lingvano na Alemanha",
+      "url": "https://www.facebook.com/ads/library/?id=1670209524812144"
+    },
+    {
+      "titulo": "Anúncio de curso de LSM no México",
+      "url": "https://www.facebook.com/ads/library/?id=1723964544930909"
+    }
+  ]
+}

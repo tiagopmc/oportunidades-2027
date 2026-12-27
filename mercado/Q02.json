@@ -1,0 +1,122 @@
+{
+  "id": "Q02",
+  "ideia": "Coparentalidade com IA: escudo de mensagens, agenda da guarda e despesas",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Guarda compartilhada em 44,6% (~82,2 mil) dos divórcios judiciais com filhos menores em 2024; nenhum app em PT passa de 68 avaliações"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Apps de custódia com 0 a 10 avaliações nas lojas; na Meta, «custodia compartida» só traz dramas, sem anunciante do tema"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O maior app local de coparentalidade (NIDDO) tem 39 avaliações; na Meta só software para advogados (Lexiaipro, 86 dias)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "No Play só aparece o 2houses; na Meta, advogados de família (até 284 dias) e nenhum app"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "13 anúncios de «padres separados» na Meta, de profissionais e escritórios; nenhum app de coparentalidade anunciando"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Meta sem anunciante do tema («custodia compartida» só traz dramas); serve a mesma versão em espanhol"
+    }
+  ],
+  "concorrente": {
+    "nome": "OurFamilyWizard",
+    "site": "https://www.ourfamilywizard.com/",
+    "sede": "EUA",
+    "o_que_vende": "App de coparentalidade para pais separados: mensagens registradas, agenda da guarda e controle de despesas",
+    "preco": "US$ 109,99 a 299,99 por ano",
+    "por_que_principal": "Líder que prova o modelo: 59.936 avaliações na App Store dos EUA (AppClose 39.851, TalkingParents 28.759). Sem página com anúncio ativo achada; só advogados americanos o citam",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1057845902501632",
+      "inicio": "2024-10-18",
+      "dias": 800,
+      "formato": "vídeo",
+      "texto": "Diga não à obrigação de fazer a mochila do seu filho para o final de semana na casa do pai! 📦 Na guarda compartilhada, ambos os pais devem dividir as responsabilidades igualmente. Garanta que seus direitos sejam…",
+      "cta": "Visit Instagram profile",
+      "destino": "http://instagram.com/advocaciaferreiraesa",
+      "pais": "BR",
+      "pagina": "Ferreira & Sá Advocacia Especializada",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Criando, app para pais divorciados",
+      "site": "https://baixe.pelosfilhos.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Criando, app para pais divorciados.",
+        "page_id": "460223550512277",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=460223550512277",
+        "ativos_total": 18,
+        "por_pais": {
+          "BR": 18,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 286
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2351505762002298",
+        "dias": 286
+      }
+    },
+    {
+      "nome": "Ferreira & Sá Advocacia",
+      "meta": {
+        "status": "ok",
+        "pagina": "Ferreira & Sá Advocacia Especializada",
+        "page_id": "104794049270527",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104794049270527",
+        "ativos_total": 5,
+        "por_pais": {
+          "BR": 4,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 800
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1057845902501632",
+        "dias": 800
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR e em PT/ES quem anuncia com longevidade são advogados de família (um com 797 dias) e só um app brasileiro recente aparece. Risco: não orientar sobre guarda ou pensão, consentimento para dado de criança e o app grátis do TJPR.",
+  "fontes": [
+    {
+      "titulo": "OurFamilyWizard na App Store dos EUA",
+      "url": "https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393"
+    },
+    {
+      "titulo": "IBDFAM: guarda compartilhada nos divórcios de 2024",
+      "url": "https://ibdfam.org.br/noticias/13477"
+    }
+  ]
+}

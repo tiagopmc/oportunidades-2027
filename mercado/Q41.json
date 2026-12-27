@@ -1,0 +1,101 @@
+{
+  "id": "Q41",
+  "ideia": "Mapa de destinos de ônibus e trem por preço",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Viações anunciam há até 377 dias e o ClickBus tem 310,2 mil avaliações, mas ninguém mostra o mapa de destinos por preço"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "A ADO anuncia há 149 dias e domina as lojas; nenhum mapa de destinos por preço"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Omio (148 dias) e Alsa anunciam bilhetes; o pedido de um «Google Flights» de ônibus e trem teve 196 comentários no Reddit"
+    }
+  ],
+  "concorrente": {
+    "nome": "Omio",
+    "site": "https://www.omio.com/",
+    "sede": "Alemanha (Berlim)",
+    "o_que_vende": "Busca e venda de passagens de trem, ônibus, avião e balsa em 37 países",
+    "por_que_principal": "Agregador que mais pesa: anuncia na ES há 148 dias, mas vende a busca por trecho, sem o mapa de destinos por preço pedido no Reddit",
+    "meta": {
+      "status": "ok",
+      "pagina": "Omio",
+      "page_id": "352359571448680",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=352359571448680",
+      "ativos_total": 2255,
+      "por_pais": {
+        "BR": 10,
+        "MX": 417,
+        "ES": 292,
+        "PT": 271,
+        "US": 120
+      },
+      "mais_antigo_dias": 146
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2048795925709199",
+      "inicio": "2026-08-03",
+      "dias": 146,
+      "formato": "vídeo",
+      "titulo": "Reserva trenes, buses y vuelos",
+      "texto": "Compra billetes de tren, autobús, avión y ferry en 37 países y más con Omio.",
+      "cta": "Book now",
+      "destino": "https://www.omio.es/",
+      "pagina": "Omio",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "ClickBus",
+      "site": "https://www.clickbus.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "ClickBus",
+        "page_id": "528940990494865",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=528940990494865",
+        "ativos_total": 396,
+        "por_pais": {
+          "BR": 233,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 153
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=3300296876808682",
+        "dias": 153
+      }
+    },
+    {
+      "nome": "Busbud",
+      "site": "https://www.busbud.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: o mapa por preço não existe para ônibus e trem, mas o espaço é de agregadores fortes que podem copiar a função. Risco: receita só de afiliado, dados de tarifa de cada viação e margem baixa.",
+  "fontes": [
+    {
+      "titulo": "Pedido de mapa de ônibus e trem no Reddit (r/travel)",
+      "url": "https://www.reddit.com/r/travel/comments/1qgncwg/is_there_a_tool_like_google_flights_map_tool_for/"
+    },
+    {
+      "titulo": "Omio",
+      "url": "https://www.omio.com/"
+    }
+  ]
+}

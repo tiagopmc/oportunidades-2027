@@ -1,0 +1,73 @@
+{
+  "id": "Q34",
+  "ideia": "Assistente do segurado para sinistro negado, com os prazos da Lei 15.040",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Negativa, demora ou divergência são 9,35% das queixas de seguros; a Lei 15.040 dá 30 dias à seguradora para decidir; só advogados anunciam"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Depois: escritórios e corretores de seguro anunciam há 141 a 180 dias e as lojas não têm app do segurado; a lei é outra"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: na App Store ES só há um app sem avaliações, que organiza apólices e não contesta negativa"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Nenhuma empresa vende o assistente do segurado em PT/ES; nos EUA o papel é de public adjusters, com teto de 20% na Flórida",
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1145635948234898",
+      "inicio": "2026-12-13",
+      "dias": 14,
+      "formato": "imagem",
+      "texto": "Um familiar faleceu, tinha seguro de vida, e o banco ou a seguradora não quer pagar? A negativa precisa ser justificada. Guarde a apólice, a certidão de óbito, os documentos do beneficiário e a resposta da negativa…",
+      "cta": "Contact us",
+      "pais": "BR",
+      "pagina": "Alexssandro & Társis Advogados",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Abogados Al Rescate",
+      "meta": {
+        "status": "ok",
+        "pagina": "Abogados Al Rescate",
+        "page_id": "198709519986420",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=198709519986420",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 0,
+          "MX": 3,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 207
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1313597720952598",
+        "dias": 207
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: ninguém vende o assistente do segurado; na Meta só advogados (no BR, um com 211 dias) e as lojas estão vazias. Brecha: a Lei 15.040 dá prazos claros. Risco: parecer é consultoria jurídica, o gancho é só brasileiro e no RU a atividade é regulada.",
+  "fontes": [
+    {
+      "titulo": "Lei 15.040/2024 (contrato de seguro)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm"
+    },
+    {
+      "titulo": "Boletim consumidor.gov.br 2025",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/Biblioteca/boletins-1/boletim-consumidor-gov-br-2025-vfinal.pdf"
+    }
+  ]
+}

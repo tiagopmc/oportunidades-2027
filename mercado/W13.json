@@ -1,0 +1,84 @@
+{
+  "id": "W13",
+  "ideia": "De bebê a hoje: vídeo de morph do rosto, com a versão do casal Duas vidas, um encontro",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum vendedor na Meta e só um app de R$ 29,90 com 0 avaliações nas lojas: brecha total, demanda não provada."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Mídia e lojas vazias; a quinceañera é ocasião natural, e o GrowingUpVideo já tem página para ela em inglês."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum vendedor do morph na Meta nem nas lojas da Espanha."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O líder vende só em inglês; reaproveita o produto em português sem tradução nova."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "O líder vende só em inglês; entra com a versão em espanhol, com os 15 anos como ocasião."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "O líder vende só em inglês; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "GrowingUpVideo",
+    "site": "https://growingupvideo.com",
+    "o_que_vende": "Vídeo de morph do rosto de bebê até hoje, pronto em 5 a 10 minutos, para casamento, formatura, aposentadoria e quinceañera; só em inglês.",
+    "preco": "US$ 5,90 (até 5 fotos) a US$ 12,90",
+    "por_que_principal": "É o único vendedor achado do presente pronto, com preço público, mas sem avaliações nem volume; sem página de anúncios achada na Meta.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "FaceFilm Baby Timelapse",
+      "site": "https://apps.apple.com/us/app/facefilm-baby-timelapse-video/id600610075",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "The WPop Shop",
+      "site": "https://thewpopshop.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: o único vendedor não mostra volume e os apps de morph provam uso, não pagamento. Mídia e lojas vazias em PT/ES são brecha e risco ao mesmo tempo. Sede do GrowingUpVideo não verificada.",
+  "fontes": [
+    {
+      "titulo": "GrowingUpVideo",
+      "url": "https://growingupvideo.com/use-cases/self/"
+    },
+    {
+      "titulo": "App Store EUA: FaceFilm",
+      "url": "https://apps.apple.com/us/app/facefilm-baby-timelapse-video/id600610075"
+    },
+    {
+      "titulo": "App Store Brasil: Vídeo Morph Rosto, Bebê Cresce",
+      "url": "https://apps.apple.com/br/app/v%C3%ADdeo-morph-rosto-beb%C3%AA-cresce/id6761054764"
+    }
+  ]
+}

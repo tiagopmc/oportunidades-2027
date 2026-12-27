@@ -1,0 +1,70 @@
+{
+  "id": "R12",
+  "ideia": "Idioma com prazo e exame (ex.: alemão B1 para profissionais de saúde) com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Profissionais de saúde que emigram precisam de certificado; nichos como alemão para enfermagem não foram checados nas lojas"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Mesmo nicho em espanhol; o Duolingo cobre os idiomas populares, mas exames de profissão não foram checados"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita o curso do MX; não checado nesta rodada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita o curso do MX; não checado nesta rodada"
+    }
+  ],
+  "outros": [
+    {
+      "nome": "Duolingo",
+      "site": "https://www.duolingo.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Duolingo",
+        "page_id": "141935472517297",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=141935472517297",
+        "ativos_total": 377,
+        "por_pais": {
+          "BR": 0,
+          "MX": 15,
+          "ES": 1,
+          "PT": 0
+        },
+        "mais_antigo_dias": 32
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1978584039770612",
+        "dias": 32
+      }
+    }
+  ],
+  "leitura": "Prova de margem altíssima (curso de idioma com 97% de margem), mas de um negócio anônimo e de língua não revelada; o nicho com prazo e exame não foi checado, então não há concorrente claro. Risco: mercado pequeno e Duolingo forte nos idiomas populares.",
+  "fontes": [
+    {
+      "titulo": "Empire Flippers: curso de idioma 88253",
+      "url": "https://empireflippers.com/listing/88253/"
+    },
+    {
+      "titulo": "Flippa: app de árabe com prática por IA (trecho)",
+      "url": "https://flippa.com/13419756-ios-and-android-arabic-learning-app-with-ai-powered-practice-1-93m-ttm-proceeds-819-475-installs-in-the-last-twelve-months-43-285-paid-subscriptions"
+    },
+    {
+      "titulo": "App Store BR: busca «aprender japonês»",
+      "url": "https://itunes.apple.com/search?term=aprender+japones&country=br&entity=software&limit=12"
+    }
+  ]
+}

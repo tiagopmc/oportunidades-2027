@@ -1,0 +1,104 @@
+{
+  "id": "LJ-1",
+  "ideia": "Histórias interativas e personagens com IA em PT-BR",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app de histórias com IA no top 100 iOS do BR, mas no Android já faturam Heyyyy (#35), WHIF (#51) e Emochi (#57)"
+    }
+  ],
+  "concorrente": {
+    "nome": "Heyyyy",
+    "site": "https://heyyyy.ai",
+    "o_que_vende": "App de histórias com personagens de IA que conversam por mensagem e reagem ao usuário ('Stories that text back'), lançado em 11/04/2026",
+    "preco": "Moedas e assinatura (faixa da categoria: US$ 0,99–299,99)",
+    "por_que_principal": "É o app do formato mais bem colocado no BR: #35 no top grossing de jogos Android (22/12/2026), já em 9 países e #51 em Portugal",
+    "meta": {
+      "status": "ok",
+      "pagina": "Heyyyy",
+      "page_id": "1060733120450646",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1060733120450646",
+      "ativos_total": 294,
+      "por_pais": {
+        "BR": 18,
+        "MX": 20,
+        "ES": 16,
+        "PT": 21,
+        "US": 99
+      },
+      "mais_antigo_dias": 11
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1189484196868274",
+      "inicio": "2026-12-16",
+      "dias": 11,
+      "formato": "vídeo",
+      "titulo": "O namorado dos seus sonhos te espera",
+      "texto": "tava entediada, criei meu próprio namorado de IA e coloquei a obsessão dele no máximo… agora ele NÃO me deixa perder nenhuma mensagem 😭",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=ai.heyyyy.app",
+      "pais": "BR",
+      "pagina": "Heyyyy",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Dulci",
+      "site": "https://play.google.com/store/apps/details?id=com.ai.dulci.chat",
+      "meta": {
+        "status": "ok",
+        "pagina": "Dulci",
+        "page_id": "1318682387996071",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1318682387996071",
+        "ativos_total": 416,
+        "por_pais": {
+          "BR": 0,
+          "MX": 11,
+          "ES": 76,
+          "PT": 0
+        },
+        "mais_antigo_dias": 69
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1165979389429412",
+        "dias": 69
+      }
+    },
+    {
+      "nome": "Emochi",
+      "meta": {
+        "status": "ok",
+        "pagina": "Emochi 101404",
+        "page_id": "1335336712999478",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1335336712999478",
+        "ativos_total": 32,
+        "por_pais": {
+          "BR": 0,
+          "MX": 5,
+          "ES": 11,
+          "PT": 11
+        },
+        "mais_antigo_dias": 17
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2987946751604437",
+        "dias": 17
+      }
+    }
+  ],
+  "leitura": "Não é brecha nova: é companion de IA, categoria lotada, e três apps já faturam no BR. Riscos: moderação de conteúdo adulto, regras das lojas, custo de LLM e estúdios asiáticos que lançam em 13 países em poucos meses.",
+  "fontes": [
+    {
+      "titulo": "Heyyyy no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=ai.heyyyy.app&hl=en_US"
+    },
+    {
+      "titulo": "Dulci no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.ai.dulci.chat"
+    }
+  ]
+}

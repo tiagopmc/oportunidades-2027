@@ -1,0 +1,87 @@
+{
+  "id": "R24",
+  "ideia": "Planejador colaborativo de viagem",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Wanderlog tem 2.347 avaliações no BR com interface só em inglês; Roterin (4.969) e Tripsy (3.176) já disputam"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "1.160 avaliações do Wanderlog no MX só em inglês; concorrência local não pesquisada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "925 avaliações do Wanderlog na ES; concorrência espanhola não pesquisada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Wanderlog",
+    "site": "https://wanderlog.com/",
+    "sede": "EUA",
+    "o_que_vende": "Planejador de viagem com roteiro, mapa, otimização de rota, orçamento, modo offline e colaboração em grupo",
+    "preco": "US$ 5,99–16,99/mês; US$ 31,99–59,99/ano",
+    "por_que_principal": "7º no top grossing de Travel dos EUA e ~US$ 324 mil em 30 dias (TrendApps, estimativa); título já localizado em PT e ES",
+    "meta": {
+      "status": "ok",
+      "pagina": "Wanderlog",
+      "page_id": "2252717695046985",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2252717695046985",
+      "ativos_total": 256,
+      "por_pais": {
+        "BR": 18,
+        "MX": 18,
+        "ES": 25,
+        "PT": 25,
+        "US": 119
+      },
+      "mais_antigo_dias": 213
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1617798539322387",
+      "inicio": "2026-05-28",
+      "dias": 213,
+      "formato": "dinâmico",
+      "titulo": "Wanderlog – مخطط الرحلات",
+      "texto": "هل أنت مستعد لمغامرتك القادمة؟ 🏖️ خطط، وشارك، وارسم خريطة لكل خطوة في طريقك مع تطبيق السفر المجاني الخاص بنا! ⭐️ تقييم 4.9 على App Store #traveltips #سفر_منفرد #wanderlust",
+      "cta": "Download",
+      "destino": "http://itunes.apple.com/app/id1476732439",
+      "pagina": "Wanderlog",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Roterin",
+      "site": "https://apps.apple.com/br/app/id1642568161",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Tripsy",
+      "site": "https://tripsy.app",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha fraca: Roterin e Tripsy já disputam o BR, e ChatGPT e Gemini fazem roteiros de graça. Viajar é episódico, então a assinatura cancela. Risco: churn alto e concorrente local. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Wanderlog, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/1476732439/"
+    },
+    {
+      "titulo": "App Store BR: busca «roteiro de viagem»",
+      "url": "https://itunes.apple.com/search?term=roteiro+de+viagem&country=br&entity=software&limit=10"
+    }
+  ]
+}

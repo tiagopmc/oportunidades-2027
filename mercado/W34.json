@@ -1,0 +1,125 @@
+{
+  "id": "W34",
+  "ideia": "Recepcionista por IA para prestadores e clínicas (WhatsApp e telefone)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A IA como função principal no WhatsApp é permitida no Brasil; os anúncios de atendente virtual são recentes (Waseller, 80 dias)."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "O Cyberstaff não anuncia em Portugal e nas lojas só há apps com 0 avaliações."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Ocupada: o Dejalia anuncia há 307 dias e a Soy Nela há 92; entrar só com nicho."
+    }
+  ],
+  "concorrente": {
+    "nome": "Dejalia",
+    "site": "https://dejalia.com",
+    "sede": "Espanha",
+    "o_que_vende": "Secretária por IA que atende ligações, agenda, anota e coleta dados de quem liga, com canal de WhatsApp Business.",
+    "preco": "€ 60/mês (Básico) a € 130/mês (Starter); WhatsApp por mais € 80/mês",
+    "por_que_principal": "É o anunciante mais durável da ideia em espanhol: anúncio de 307 dias na Espanha, vendendo exatamente a recepcionista por IA.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Dejalia - Secretaria 24/7",
+      "page_id": "708527609017301",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=708527609017301",
+      "ativos_total": 6,
+      "por_pais": {
+        "BR": 0,
+        "PT": 0,
+        "ES": 6,
+        "MX": 0,
+        "US": 3
+      },
+      "mais_antigo_dias": 395
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1144969651132815",
+      "inicio": "2025-11-27",
+      "dias": 395,
+      "formato": "vídeo",
+      "titulo": "Se aproximan fiestas y el teléfono no conoce descanso, aprovecha Black Friday y llévate tu secretaria virtual a mitad de precio y con instalación GRATUITA! 🎁",
+      "texto": "Aprovecha el black friday para ahorrar 400€ en secretaría con Inteligencia artificial. Te va a atender el teléfono, los mensajes, reservas, citas y todo lo que necesites sin que tengas que preocuparte por NADA! Haz una…",
+      "cta": "Learn more",
+      "pais": "ES",
+      "pagina": "Dejalia - Secretaria 24/7",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Waseller",
+      "site": "https://waseller.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Waseller",
+        "page_id": "106254142467934",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106254142467934",
+        "ativos_total": 50,
+        "por_pais": {
+          "BR": 50,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 160
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=5026947357531886",
+        "dias": 160
+      }
+    },
+    {
+      "nome": "Cyberstaff",
+      "site": "https://cyberstaff.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Cyberstaff",
+        "page_id": "907648435759422",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=907648435759422",
+        "ativos_total": 74,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 149
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1062306032995274",
+        "dias": 149
+      }
+    }
+  ],
+  "leitura": "Âncora de preço clara ('recepcionista de £ 2.000 contra £ 30'), mas a categoria comoditiza e a contraprova é fraca: o Call to AI fez US$ 49 em 30 dias. No Brasil, a Meta cobra mensagens de serviço; dados de paciente pedem cuidado.",
+  "fontes": [
+    {
+      "titulo": "Dejalia",
+      "url": "https://dejalia.com"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Dejalia",
+      "url": "https://www.facebook.com/ads/library/?id=1602535424124588"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Waseller",
+      "url": "https://www.facebook.com/ads/library/?id=1471688238500474"
+    },
+    {
+      "titulo": "TrustMRR: Call to AI",
+      "url": "https://trustmrr.com/startup/call-to-ai"
+    }
+  ]
+}

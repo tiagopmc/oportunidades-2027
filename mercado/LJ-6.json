@@ -1,0 +1,67 @@
+{
+  "id": "LJ-6",
+  "ideia": "Party game de palavras em PT-BR (impostor e charadas com temas locais)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O líder (Fakeit) só chega ao #100 do top grossing iOS no BR, contra #23 na Argentina: party game pago ainda é fraco aqui"
+    }
+  ],
+  "concorrente": {
+    "nome": "Imposter Game: Fakeit",
+    "site": "https://www.smakapps.io",
+    "o_que_vende": "Jogo de festa no celular para descobrir quem é o impostor, com pacotes de palavras e assinatura premium; em português e mais 24 idiomas",
+    "preco": "No BR: Premium R$ 29,90–299,90 (App Store, 26/12/2026)",
+    "por_que_principal": "Líder do formato na América Latina (AR #23, mais CO, MX e CL) e já em PT, com 3,4 mil avaliações na loja brasileira: ocupa o espaço da ideia",
+    "meta": {
+      "status": "ok",
+      "pagina": "Smak apps",
+      "page_id": "779658715231191",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=779658715231191",
+      "ativos_total": 19,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 19
+      },
+      "mais_antigo_dias": 17
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1489219723179665",
+      "inicio": "2026-12-10",
+      "dias": 17,
+      "formato": "vídeo",
+      "titulo": "One Word. One Liar.",
+      "texto": "One of your friends is lying. Can you catch them? 🕵️ Fakeit turns any hangout into the funniest game night. Free to play, no cards, just your phones.",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id6749012623",
+      "pais": "US",
+      "pagina": "Smak apps",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Charades Guessly",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Espaço (d): o líder já tem PT, há mais de 7 apps indie e o jogo é fácil de copiar. Só 0,62% dos usuários Android pagam no BR. Temas locais por IA são o único diferencial, e fraco.",
+  "fontes": [
+    {
+      "titulo": "Top grossing de jogos iOS da Argentina (RSS da Apple)",
+      "url": "https://itunes.apple.com/ar/rss/topgrossingapplications/limit=200/genre=6014/json"
+    },
+    {
+      "titulo": "Fakeit na App Store do Brasil",
+      "url": "https://apps.apple.com/br/app/id6749012623"
+    }
+  ]
+}

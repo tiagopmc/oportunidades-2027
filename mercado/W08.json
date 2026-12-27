@@ -1,0 +1,130 @@
+{
+  "id": "W08",
+  "ideia": "Ensaio de cinema e de casamento por IA (fotos e vídeo de 30 s) para quem não fez ensaio",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Vendedores com 5 a 26 dias, como o Sesión de Fotos con IA; é a janela enquanto o Brasil já tem estúdios de 6 a 8 meses."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Só vendedores recentes (Avai, 26 dias); nenhum estúdio durável de ensaio por IA anuncia na Espanha."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Frase exata com 2 anúncios e vendedor de 4 dias; ensaio por IA ainda sem dono."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Mesmo quadro da Argentina: 2 anúncios e vendedor recente; entra com a versão em espanhol."
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 5,
+      "motivo": "Demanda provada por 4 estúdios com anúncios de 176 a 230 dias, mas lotado; só com diferencial."
+    }
+  ],
+  "concorrente": {
+    "nome": "Casal Movie",
+    "site": "https://casalmovie.com.br",
+    "sede": "Brasil",
+    "o_que_vende": "Ensaio fotográfico de casal feito por IA a partir de selfies, com a promessa 'IA que respeita seu rosto'.",
+    "por_que_principal": "É o anunciante durável que prova o modelo em português: anúncio de 230 dias, o mais antigo entre 4 estúdios brasileiros de ensaio por IA (176 a 230 dias).",
+    "meta": {
+      "status": "ok",
+      "pagina": "Casal Movie",
+      "page_id": "144499272085367",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=144499272085367",
+      "ativos_total": 5,
+      "por_pais": {
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "CO": 0,
+        "BR": 5,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 230
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4588488314804914",
+      "inicio": "2026-05-11",
+      "dias": 230,
+      "formato": "vídeo",
+      "titulo": "IA que respeita seu rosto ✨",
+      "texto": "Cansada de gerar fotos com IA e o rosto sair deformado? 🤯 Agora você tem a solução definitiva. ✨ Mais de 100 prompts prontos e validados, apenas para copiar colar e postar. ✅ Rostos preservados com fidelidade absoluta…",
+      "cta": "Learn more",
+      "destino": "http://casalmovie.com.br/sua-foto-com-ia",
+      "pais": "BR",
+      "pagina": "Casal Movie",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Avai - Sesión de fotos con IA",
+      "site": "https://avai.app",
+      "meta": {
+        "status": "ok",
+        "pagina": "Avai - Sesión de fotos con IA",
+        "page_id": "1567219853133629",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1567219853133629",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 2,
+          "PT": 0
+        },
+        "mais_antigo_dias": 26
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1635720828328689",
+        "dias": 26
+      }
+    },
+    {
+      "nome": "Sesión de Fotos con IA",
+      "meta": {
+        "status": "ok",
+        "pagina": "Sesión de Fotos con IA",
+        "page_id": "1493800310485107",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1493800310485107",
+        "ativos_total": 13,
+        "por_pais": {
+          "BR": 0,
+          "MX": 13,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 15
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=3122481464761482",
+        "dias": 15
+      }
+    }
+  ],
+  "leitura": "Na China, mais de 100 lojas vendem pacotes de ¥ 89 a 199; no México e na Espanha os vendedores têm menos de um mês, a janela de entrada. Risco nº 1: 'não parece a gente'; IA grátis puxa o preço. Preço da Casal Movie não coletado.",
+  "fontes": [
+    {
+      "titulo": "Xinhua: ensaio de casamento por IA na China",
+      "url": "https://www.news.cn/fashion/20260826/8ede8aebff414f109fb029a60a8f7c1b/c.html"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Casal Movie",
+      "url": "https://www.facebook.com/ads/library/?id=4588488314804914"
+    }
+  ]
+}

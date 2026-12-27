@@ -1,0 +1,55 @@
+{
+  "id": "R11",
+  "ideia": "Confeitaria com IA: ficha técnica, preço e pedidos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "4 apps de custo e pedidos na loja BR, com 2 a 57 avaliações e nenhum com IA"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Mesma ferramenta para repostería em espanhol; concorrência não checada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Mesma ferramenta em espanhol; concorrência não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Lucro na Confeitaria",
+    "site": "https://apps.apple.com/br/app/id1571185374",
+    "sede": "Brasil",
+    "o_que_vende": "App brasileiro de custo e preço para confeitaria, sem IA",
+    "por_que_principal": "Maior app de custo para confeitaria na loja BR, ainda pequeno (57 avaliações); o análogo com lucro, um app de IA à venda na Flippa, atende o amador",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Confeitaria - Agenda e Pedidos",
+      "site": "https://www.develoops.com.br",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: apps locais pequenos e sem IA para quem vende doces. Risco: elo fraco com o análogo, que serve o confeiteiro amador, baixa disposição a pagar do microempreendedor informal e prova só por trecho da Flippa. Preço do líder local não visto.",
+  "fontes": [
+    {
+      "titulo": "Flippa: app de confeitaria com IA à venda (trecho)",
+      "url": "https://flippa.com/13317216-profitable-ai-baking-ios-app-with-4-7-star-528-ratings-77k-ttm-net-profit-subscriptions-and-91k-2026-annualized-net"
+    },
+    {
+      "titulo": "App Store BR: busca «confeitaria»",
+      "url": "https://itunes.apple.com/search?term=confeitaria&country=br&entity=software&limit=15"
+    }
+  ]
+}

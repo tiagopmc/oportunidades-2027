@@ -1,0 +1,122 @@
+{
+  "id": "W31",
+  "ideia": "Cristal 3D da foto, com relevo feito por IA e base de luz",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Vazio para o presente: no Brasil, 'cristal 3D' é tecnologia de depilação; a ArtPix só aparece como importada."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só vizinhos anunciam (copos gravados, joias); nenhum cristal 3D da foto com 60+ dias."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Uma única loja de cristal 3D, com 5 dias; nenhuma marca do tipo no topo do Trustpilot da Espanha."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Só 1 anúncio na frase exata e nenhuma marca de foto em cristal em Portugal."
+    }
+  ],
+  "concorrente": {
+    "nome": "ArtPix 3D",
+    "site": "https://artpix3d.com",
+    "sede": "EUA",
+    "o_que_vende": "Cristais com a foto gravada em 3D a laser, colares, chaveiros e bases de luz, com prévia em 3D antes de comprar.",
+    "por_que_principal": "Tem a prova de compra mais forte do estudo: 65.272 avaliações no Trustpilot, 2.971 nos últimos 12 meses, e 95 anúncios no mundo, nenhum nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "ArtPix 3D",
+      "page_id": "2351089468448531",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2351089468448531",
+      "ativos_total": 93,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 54
+      },
+      "mais_antigo_dias": 273
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1517942470114630",
+      "inicio": "2026-03-29",
+      "dias": 273,
+      "formato": "imagem",
+      "titulo": "Stunning 3D Photo Crystals 😍",
+      "texto": "A picture is worth a thousand words, but a 3D crystal keepsake is worth even more. 🥰 Transform your favorite photo into a breathtaking 3D crystal that will take your breath away. It's the perfect way to capture the…",
+      "cta": "Shop now",
+      "destino": "https://artpix3d.com/product-category/crystal/",
+      "pais": "US",
+      "pagina": "ArtPix 3D",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Eternal Love",
+      "meta": {
+        "status": "ok",
+        "pagina": "Eternal Love",
+        "page_id": "101836005603644",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101836005603644",
+        "ativos_total": 28,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 408
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=25473807315556625",
+        "dias": 408
+      }
+    },
+    {
+      "nome": "3D Crystal",
+      "site": "https://3dcrystal.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "3D Crystal",
+        "page_id": "539828166105305",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=539828166105305",
+        "ativos_total": 62,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 74
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2585712211929313",
+        "dias": 74
+      }
+    }
+  ],
+  "leitura": "Prova forte lá fora e vazio nos países-alvo; na Colômbia, a Eternal Love vende há 408 dias. Depende de gravador parceiro, com custo não verificado; riscos de quebra, frete e estorno por expectativa (as queixas da ArtPix são de tamanho). Preço não coletado.",
+  "fontes": [
+    {
+      "titulo": "Trustpilot: ArtPix 3D",
+      "url": "https://www.trustpilot.com/review/artpix3d.com"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Eternal Love na Colômbia",
+      "url": "https://www.facebook.com/ads/library/?id=25473807315556625"
+    }
+  ]
+}

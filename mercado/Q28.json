@@ -1,0 +1,102 @@
+{
+  "id": "Q28",
+  "ideia": "Relatório antes e depois para prestadores de serviço",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta, softwares de ordem de serviço anunciam (Auvo, 53 dias); apps de relatório fotográfico em PT com 0 a 22 avaliações"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "A Auvo Español anuncia há 87 dias; no iOS do México os apps de reporte fotográfico têm 0 a 1 avaliação"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Lojas com poucos apps, só de parte de trabajo; na Meta softwares de obra recentes (Docusite.ai, 8 dias)"
+    }
+  ],
+  "concorrente": {
+    "nome": "Auvo",
+    "site": "https://auvo.com/",
+    "sede": "Brasil (Goiânia)",
+    "o_que_vende": "Software de field service para empresas com equipes técnicas externas (Auvo Service e Auvo OPS)",
+    "preco": "Sob consulta: depende do produto, de usuários e de módulos",
+    "por_que_principal": "Ocupa a mídia do tema no BR (53 dias) e no MX (87 dias), mas vende gestão de equipe de campo; o relatório antes e depois para o cliente é só uma parte",
+    "meta": {
+      "status": "ok",
+      "pagina": "Auvo",
+      "page_id": "938284202855638",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=938284202855638",
+      "ativos_total": 130,
+      "por_pais": {
+        "BR": 115,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 56
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2189963808624394",
+      "inicio": "2026-11-01",
+      "dias": 56,
+      "formato": "dinâmico",
+      "titulo": "Mais produtividade",
+      "texto": "Aumente a produtividade da sua equipe externa com ordens de serviço digitais e relatórios automáticos no app! Mais eficiência, mais faturamento. Comece agora!",
+      "cta": "Learn more",
+      "destino": "http://fb.me/",
+      "pais": "BR",
+      "pagina": "Auvo",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Report & Run",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Docusite.ai",
+      "site": "https://software.docusite.ai/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Docusite.ai",
+        "page_id": "1502216136302899",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1502216136302899",
+        "ativos_total": 10,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 9,
+          "PT": 0
+        },
+        "mais_antigo_dias": 11
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2728822020881094",
+        "dias": 11
+      }
+    }
+  ],
+  "leitura": "Brecha: o pedido existe (64 comentários no Reddit), mas quem anuncia vende software de campo completo para equipes, não o link simples de antes e depois para o autônomo. Risco: evidência fraca de pagamento, concorrência de SaaS de ordem de serviço e preço baixo.",
+  "fontes": [
+    {
+      "titulo": "Pedido do app no Reddit (r/AppIdeas)",
+      "url": "https://www.reddit.com/r/AppIdeas/comments/1x8dmwr/someone_build_this_app_i_need_for_my_industry/"
+    },
+    {
+      "titulo": "Auvo",
+      "url": "https://auvo.com/"
+    }
+  ]
+}

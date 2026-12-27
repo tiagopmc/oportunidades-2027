@@ -1,0 +1,70 @@
+{
+  "id": "R13",
+  "ideia": "Sons para foco e sono com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Anima já tem 3.559 avaliações na loja BR, em PT e ES; os outros apps de batidas binaurais têm de 0 a 64"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Anima já fala espanhol; concorrência mexicana não checada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O Anima já fala espanhol; concorrência espanhola não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Anima: Batidas binaurais",
+    "site": "https://anima.support",
+    "o_que_vende": "App de batidas binaurais para foco, sono e relaxamento, em 17 idiomas, incluindo PT e ES",
+    "por_que_principal": "Líder localizado no BR (3.559 avaliações); a prova de receita do formato é um app anônimo à venda na Empire Flippers (US$ 279.857 de receita, selo EF)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Anima",
+      "page_id": "767731666432953",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=767731666432953",
+      "ativos_total": 191,
+      "por_pais": {
+        "BR": 9,
+        "MX": 0,
+        "ES": 0,
+        "PT": 9,
+        "US": 67
+      },
+      "mais_antigo_dias": 128
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1611213123888598",
+      "inicio": "2026-08-21",
+      "dias": 128,
+      "formato": "vídeo",
+      "titulo": "Essayez l'audio 8D sur Anima",
+      "texto": "Trop de pensées qui vous envahissent ? Mettez vos écouteurs et laissez-vous envelopper par l'audio 8D. Une expérience d'écoute unique conçue pour vous aider à faire abstraction des distractions, à ralentir le rythme et…",
+      "cta": "Download",
+      "destino": "https://app.adjust.com/1yxnocjz",
+      "pagina": "Anima",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [],
+  "leitura": "Brecha pequena: o Anima já está em PT e ES com tração. O análogo vende por criadores pagos por desempenho, não por anúncio. Risco: política de saúde da Meta para promessas de sono e foco. Sede e preço do Anima não vistos.",
+  "fontes": [
+    {
+      "titulo": "Empire Flippers: app de sons 96416",
+      "url": "https://empireflippers.com/listing/96416/"
+    },
+    {
+      "titulo": "App Store BR: busca «batidas binaurais»",
+      "url": "https://itunes.apple.com/search?term=batidas+binaurais&country=br&entity=software&limit=25"
+    }
+  ]
+}

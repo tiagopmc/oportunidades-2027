@@ -1,0 +1,82 @@
+{
+  "id": "R34",
+  "ideia": "Caça ao tesouro urbana por app",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Poucos e pequenos: Questo com 3 avaliações e outros apps de caça urbana com 0 na loja BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Não checado nesta rodada; a IA cria roteiros para qualquer cidade"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Não checado nesta rodada; mesmo app em espanhol"
+    }
+  ],
+  "concorrente": {
+    "nome": "Let's Roam",
+    "site": "https://www.letsroam.com/",
+    "sede": "EUA",
+    "o_que_vende": "Caças ao tesouro e tours autoguiados por app em cidades, para casais, amigos e equipes de empresa",
+    "por_que_principal": "~US$ 5,3 mi por ano contra US$ 10–25 mi (estimativas conflitantes) e 2.079 avaliações no Trustpilot; o app principal fatura menos de US$ 10 mil/mês",
+    "meta": {
+      "status": "ok",
+      "pagina": "LetsRoam",
+      "page_id": "1182524661618666",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1182524661618666",
+      "ativos_total": 1,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 121
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1279126980964292",
+      "inicio": "2026-08-28",
+      "dias": 121,
+      "formato": "vídeo",
+      "texto": "Join letsroam.life the best adventures are the ones you share, now there's an app for that too letsroam.life join for free today! #join #adventurestoshare #letsroamtogether #letsroam.life",
+      "cta": "Sign up",
+      "destino": "http://www.letsroam.life/",
+      "pagina": "LetsRoam",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Questo",
+      "site": "https://www.questoapp.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Poucos concorrentes no BR: apps de caça urbana quase sem avaliações. Mas a prova é fraca (estimativas que divergem e app de menos de US$ 10 mil/mês) e o conteúdo é cidade a cidade. Risco: sazonalidade. Preço da Let's Roam não verificado.",
+  "fontes": [
+    {
+      "titulo": "ZoomInfo: receita estimada da Let's Roam",
+      "url": "https://www.zoominfo.com/c/lets-roam/451130996"
+    },
+    {
+      "titulo": "AppGoblin: app da Let's Roam",
+      "url": "https://appgoblin.info/apps/1338916789"
+    },
+    {
+      "titulo": "App Store BR: busca «caça ao tesouro cidade»",
+      "url": "https://itunes.apple.com/search?term=ca%C3%A7a%20ao%20tesouro%20cidade&country=br&entity=software&limit=15"
+    }
+  ]
+}

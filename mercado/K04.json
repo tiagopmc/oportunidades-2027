@@ -1,0 +1,122 @@
+{
+  "id": "K04",
+  "ideia": "Vídeos de IA em massa para canal sem rosto (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "«canal dark» ×4,9 em 5 anos e ≈482 anúncios, todos de curso ou ferramenta; ninguém vende vídeos prontos por assinatura"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "ClipShort anuncia gerador de vídeo sem rosto há 411 dias; serviço «feito para você» sem concorrente achado"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "ClipShort com 238 anúncios e 1,22 mi de alcance na UE; nenhum serviço por assinatura em espanhol"
+    }
+  ],
+  "concorrente": {
+    "nome": "White Glove Content",
+    "site": "https://www.whiteglovecontent.com/",
+    "sede": "EUA",
+    "o_que_vende": "Assinatura de vídeos prontos para canal sem rosto: roteiro, voz de IA, edição, thumbnail e upload automático pelo painel",
+    "preco": "US$ 54, 124 ou 284 por mês",
+    "por_que_principal": "US$ 42.026 em 30 dias verificados por Stripe (TrustMRR, 23/12/2026), crescido só com Meta Ads; hoje roda 7 anúncios, só em US, GB e CA",
+    "meta": {
+      "status": "ok",
+      "pagina": "White Glove Content",
+      "page_id": "1034352979761385",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1034352979761385",
+      "ativos_total": 5,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 5
+      },
+      "mais_antigo_dias": 23
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1515385060501337",
+      "inicio": "2026-12-04",
+      "dias": 23,
+      "formato": "imagem",
+      "titulo": "We Make The Content. You Collect The Revenue.",
+      "texto": "This channel made $297,000 with zero face on camera. No filming. No editing. No voiceover. Our team built it, managed it, and uploaded every video. The owner just watched the revenue grow. We do this for clients every…",
+      "cta": "Learn more",
+      "destino": "https://www.whiteglovecontent.com/start",
+      "pais": "US",
+      "pagina": "White Glove Content",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "ClipShort",
+      "site": "https://www.clipshort.co/",
+      "meta": {
+        "status": "ok",
+        "pagina": "ClipShort",
+        "page_id": "400726813118021",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=400726813118021",
+        "ativos_total": 279,
+        "por_pais": {
+          "BR": 0,
+          "MX": 252,
+          "ES": 237,
+          "PT": 0
+        },
+        "mais_antigo_dias": 415
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1711503686199364",
+        "dias": 415
+      }
+    },
+    {
+      "nome": "Fábrica de Canais (DSR Digital)",
+      "site": "https://fabricadeferramentasia.com.br/fabrica-de-canais/",
+      "meta": {
+        "status": "ok",
+        "pagina": "DSR Digital",
+        "page_id": "146712651861893",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=146712651861893",
+        "ativos_total": 6,
+        "por_pais": {
+          "BR": 5,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 84
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1112228008411361",
+        "dias": 84
+      }
+    }
+  ],
+  "leitura": "Vetado: desde 15/07/2025 o YouTube não monetiza conteúdo de IA feito em massa com template, e canal que não monetiza cancela. O próprio análogo caiu 27% do pico. A versão testável é o K04-S, com roteiro original e edição humana, sem promessa de renda.",
+  "fontes": [
+    {
+      "titulo": "YouTube: política de monetização e conteúdo inautêntico",
+      "url": "https://support.google.com/youtube/answer/1311392?hl=en"
+    },
+    {
+      "titulo": "TrustMRR: White Glove Content, receita verificada",
+      "url": "https://trustmrr.com/startup/white-glove-content"
+    },
+    {
+      "titulo": "Anúncio do ClipShort na Biblioteca da Meta",
+      "url": "https://www.facebook.com/ads/library/?id=2184804682005359"
+    }
+  ]
+}

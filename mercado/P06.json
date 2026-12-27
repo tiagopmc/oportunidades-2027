@@ -1,0 +1,142 @@
+{
+  "id": "P06",
+  "ideia": "Pet virtual de autocuidado em PT/ES",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Finch tem 2,4 mil avaliações no BR só em inglês e nenhum anúncio aqui; língua materna e checkout com Pix são a brecha"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Finch sem anúncios no MX, enquanto o The Fabulous anuncia hábitos lá (66 ativos): a categoria compra mídia em espanhol"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O Finch tem 2,6 mil avaliações na Espanha, com pedidos de versão em espanhol; nenhum rival foi traduzido para o espanhol"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol sem rival traduzido e Instagram em 67,7% da população; cobrar pelo Mercado Pago (34% do e-commerce) via EBANX ou dLocal Go"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol sem rival traduzido e CPM de ~US$ 3,20 na Meta; Nequi e PSE pedem rota local de cobrança (EBANX ou dLocal Go)"
+    },
+    {
+      "cc": "CL",
+      "pais": "Chile",
+      "prioridade": 6,
+      "motivo": "Espanhol sem rival traduzido e Instagram em 67,9% da população; cartão local e Webpay pedem rota como EBANX ou dLocal Go"
+    }
+  ],
+  "concorrente": {
+    "nome": "Finch",
+    "site": "https://finchcare.com",
+    "sede": "EUA",
+    "o_que_vende": "App de pet virtual que cresce quando o usuário cumpre micro-hábitos de autocuidado, com assinatura Finch Plus; só em inglês",
+    "preco": "Finch Plus US$ 5,99–69,99; R$ 29,90–399,90; € 5,99–79,99",
+    "por_que_principal": "Prova o modelo: 788 mil avaliações nos EUA, ~US$ 1 mi/mês (estimativa da Adapty) e 307 anúncios ativos nos EUA, sem nenhum anúncio fora de lá",
+    "meta": {
+      "status": "ok",
+      "pagina": "Finch",
+      "page_id": "112516667335834",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112516667335834",
+      "ativos_total": 552,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "CO": 0,
+        "CL": 0,
+        "PT": 0,
+        "US": 304
+      },
+      "mais_antigo_dias": 275
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2086382558598056",
+      "inicio": "2026-03-27",
+      "dias": 275,
+      "formato": "imagem",
+      "titulo": "Self Care Pet Game",
+      "texto": "OF COURSE I needed to take care of a pet to take care of myself 😂 #finchapp",
+      "cta": "Learn more",
+      "destino": "https://finchcare.com/index-meta",
+      "pagina": "Finch",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "The Fabulous",
+      "site": "https://thefabulous.co",
+      "meta": {
+        "status": "ok",
+        "pagina": "The Fabulous",
+        "page_id": "290983137688447",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=290983137688447",
+        "ativos_total": 653,
+        "por_pais": {
+          "BR": 81,
+          "MX": 60,
+          "ES": 273,
+          "PT": 82
+        },
+        "mais_antigo_dias": 183
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2078630523050449",
+        "dias": 183
+      }
+    },
+    {
+      "nome": "Quabble",
+      "site": "https://quabble.app",
+      "meta": {
+        "status": "ok",
+        "pagina": "Quabble",
+        "page_id": "103050312720280",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103050312720280",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 5
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2227285757868426",
+        "dias": 5
+      }
+    }
+  ],
+  "leitura": "Brecha de idioma: o Finch fatura em inglês e não anuncia fora dos EUA, e o único rival traduzido (Quabble) não tem PT nem ES. Riscos: o Finch traduzir em 2027 e a política de saúde da Meta tirar a otimização para compra.",
+  "fontes": [
+    {
+      "titulo": "Finch na biblioteca de paywalls da Adapty",
+      "url": "https://adapty.io/paywall-library/finch/"
+    },
+    {
+      "titulo": "Finch na App Store da Espanha",
+      "url": "https://apps.apple.com/es/app/finch-self-care-pet/id1528595748"
+    },
+    {
+      "titulo": "Anúncio do Finch na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=3253352571525277"
+    }
+  ]
+}

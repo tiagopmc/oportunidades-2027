@@ -1,0 +1,103 @@
+{
+  "id": "W11",
+  "ideia": "Tatuagem criada por IA e provada na pele antes de marcar o estúdio",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Brasil é o 2º mercado do Tattoo AI (estimativa de terceiro), mas a frase exata não traz nenhum anúncio no Brasil."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Zero anúncios na frase exata em Portugal; reaproveita a versão em português."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "A busca na Colômbia não trouxe nenhum anúncio do tema."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Ocupado: o Tattooist anuncia há 110 dias e o ArtReel entrou há 12; por isso vem depois."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Ocupado: Tattooist há 110 dias e Tatship com 16 anúncios em inglês."
+    }
+  ],
+  "concorrente": {
+    "nome": "Tattoo AI",
+    "site": "https://apps.apple.com/app/id6479689893",
+    "sede": "Turquia (HUBX)",
+    "o_que_vende": "App que cria tatuagens por IA e mostra na pele; o título está em português no Brasil, mas o app é só em inglês.",
+    "preco": "US$ 6,99–9,99/semana ou US$ 29,99–39,99/ano",
+    "por_que_principal": "É o líder que prova o modelo: ~US$ 183 mil em 30 dias (estimativa de terceiro), com o Brasil como 2º mercado e 12.075 avaliações no iOS do Brasil.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Tattooist - AI Tattoo Generator",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tattooist - AI Tattoo Generator",
+        "page_id": "653024754554227",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=653024754554227",
+        "ativos_total": 57,
+        "por_pais": {
+          "BR": 5,
+          "MX": 3,
+          "ES": 31,
+          "PT": 32
+        },
+        "mais_antigo_dias": 110
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=851487001288520",
+        "dias": 110
+      }
+    },
+    {
+      "nome": "Tatship",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tatship - Virtual Tattoo Try-on Technology",
+        "page_id": "103493126094507",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103493126094507",
+        "ativos_total": 41,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 16,
+          "PT": 0
+        },
+        "mais_antigo_dias": 231
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=27086064837749731",
+        "dias": 231
+      }
+    }
+  ],
+  "leitura": "Lojas lotadas (Tatuagem My Photo com 302 mil avaliações no Play), mas a mídia está vazia no Brasil, em Portugal e na Colômbia. O Tattoo AI não foi buscado pelo nome na Meta. Risco: direitos dos desenhos e denúncia dentro do app.",
+  "fontes": [
+    {
+      "titulo": "trendapps: Tattoo AI",
+      "url": "https://trendapps.dev/app/ios/6479689893/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Tattooist",
+      "url": "https://www.facebook.com/ads/library/?id=851487001288520"
+    }
+  ]
+}

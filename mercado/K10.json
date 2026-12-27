@@ -1,0 +1,136 @@
+{
+  "id": "K10",
+  "ideia": "Lições interativas de raciocínio e matemática para adultos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Brilliant tem 1.049 avaliações na ES e anuncia lá só em inglês; ninguém vende lição interativa adulta em espanhol"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "1.573 avaliações do Brilliant no MX e pedidos explícitos de espanhol («SPANISH PLEASE!!!!»); concorrentes fracos"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita as trilhas de MX e ES; não checado nesta rodada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita as trilhas de MX e ES; não checado nesta rodada"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 5,
+      "motivo": "1.209 avaliações do Brilliant, mas mercado lotado de cursos de concurso de R$ 10 a 29,90 com anúncios de 220+ dias"
+    }
+  ],
+  "concorrente": {
+    "nome": "Brilliant",
+    "site": "https://brilliant.org/",
+    "sede": "EUA",
+    "o_que_vende": "Lições interativas de matemática, lógica, dados, programação e IA para adultos, web-first, com tutor de IA",
+    "preco": "US$ 24,99/mês; US$ 119,99–191,99/ano",
+    "por_que_principal": "~US$ 348 mil em 30 dias só no iOS (TrendApps, estimativa); 175 anúncios, com cartões de 244 dias entregando no BR, no MX e na ES, sempre em inglês",
+    "meta": {
+      "status": "ok",
+      "pagina": "Brilliant.org",
+      "page_id": "542971019063265",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=542971019063265",
+      "ativos_total": 176,
+      "por_pais": {
+        "ES": 44,
+        "MX": 44,
+        "CO": 44,
+        "AR": 44,
+        "BR": 44,
+        "PT": 44,
+        "US": 67
+      },
+      "mais_antigo_dias": 248
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2011615616449068",
+      "inicio": "2026-04-23",
+      "dias": 248,
+      "formato": "dinâmico",
+      "titulo": "Over 100k 5-star reviews. Start your trial today!",
+      "texto": "Designed by top experts from MIT, Stanford, and more. Join millions of students excelling on Brilliant.",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id913335252",
+      "pais": "ES",
+      "pagina": "Brilliant.org",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Prof. Leo - Escolhi Aprender Matemática",
+      "site": "https://escolhiaprendermatematica.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Prof. Leo - Escolhi Aprender Matemática",
+        "page_id": "113374707051834",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113374707051834",
+        "ativos_total": 191,
+        "por_pais": {
+          "BR": 187,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1149927844338560",
+        "dias": 1
+      }
+    },
+    {
+      "nome": "Professor Rafael Lima",
+      "site": "https://macetesdamatematica.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Professor Rafael Lima",
+        "page_id": "102056071327851",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102056071327851",
+        "ativos_total": 14,
+        "por_pais": {
+          "BR": 11,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 238
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1512722510474602",
+        "dias": 238
+      }
+    }
+  ],
+  "leitura": "Brecha em espanhol: o Brilliant já entrega anúncios no MX e na ES, mas só em inglês, e as avaliações pedem espanhol. Risco: ele pode traduzir, o conteúdo exige revisão humana e, no BR, infoprodutos de R$ 10 a 29,90 baixam a âncora de preço.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Brilliant, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/913335252/"
+    },
+    {
+      "titulo": "Avaliações do Brilliant na App Store do México",
+      "url": "https://itunes.apple.com/mx/rss/customerreviews/id=913335252/sortBy=mostRecent/json"
+    },
+    {
+      "titulo": "Anúncio do Brilliant na Biblioteca da Meta (244 dias)",
+      "url": "https://www.facebook.com/ads/library/?id=2011615616449068"
+    }
+  ]
+}

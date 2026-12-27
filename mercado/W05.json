@@ -1,0 +1,112 @@
+{
+  "id": "W05",
+  "ideia": "Arquivo de produção a partir da foto: SVG e DXF para laser e Cricut, PES e DST para bordado",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O líder não tem português e o local Vetorizador soma US$ 122; na Meta só anunciam bibliotecas de matrizes prontas, que são vizinhas."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Sem oferta em português: em Portugal a Meta só mostra bibliotecas de ficheiros para laser e máquinas."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Demanda provada: o Tu logo express vende digitalização há 97 dias; bibliotecas de matrizes ocupam o resto da mídia."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "O VectoSolve já tem espanhol, mas na Meta só há vendedores de digitalização com menos de 60 dias."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Frase exata com 11 anúncios e vendedores da solução com menos de 60 dias."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Mesmo quadro da Argentina: 11 anúncios e vendedores recentes; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "VectoSolve",
+    "site": "https://vectosolve.com",
+    "sede": "França",
+    "o_que_vende": "Converte imagem em arquivo de máquina (SVG, DXF, G-code, PES, DST, JEF), com prévia grátis com marca d'água; 13 idiomas, sem português.",
+    "preco": "US$ 6,99 por arquivo; US$ 7,99 a 14,99/mês; US$ 49/ano",
+    "por_que_principal": "Prova o modelo: 1.892 clientes pagantes em 98 países e US$ 24.020 acumulados pela Stripe; o dado parou em 24/11/2026, quando a chave da Stripe expirou.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=953698613678370",
+      "inicio": "2026-02-28",
+      "dias": 302,
+      "formato": "dinâmico",
+      "titulo": "Pacote de matrizes corujinhas marinheiras rippled",
+      "texto": "Matriz de bordado para você comprar, baixar e bordar na sua bordadeira eletrônica",
+      "cta": "Shop now",
+      "destino": "https://e-bordados.net/matrizes-de-bordados/",
+      "pais": "BR",
+      "pagina": "E-Bordados",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Tu logo express",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tu logo express",
+        "page_id": "100830658985990",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100830658985990",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 0,
+          "MX": 3,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 164
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1035400632773332",
+        "dias": 164
+      }
+    },
+    {
+      "nome": "StitchPilot",
+      "site": "https://stitchpilot.ai",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "PT sem líder e prova paga em 98 países, mas a janela é curta: 6 apps japoneses de 2026 já fazem isso, 3 com PT e ES, e a Brother converte imagem em bordado no Artspira+. Risco: suporte e reembolso por defeito técnico do bordado.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: VectoSolve",
+      "url": "https://trustmrr.com/startup/vectosolve"
+    },
+    {
+      "titulo": "VectoSolve",
+      "url": "https://vectosolve.com/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Tu logo express",
+      "url": "https://www.facebook.com/ads/library/?id=1365981655524669"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "Q26",
+  "ideia": "Pix Resgate: kit das primeiras horas depois do golpe",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "31,7 mi de registros no MED de janeiro a outubro de 2026 e perda média de R$ 2.270; na Meta só advogados (até 491 dias)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Fraude ou tentativa de burla foi 8,04% das queixas do Portal da Queixa em 2025, o 3º motivo; lojas com apps sem tração"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "SIC com 19.435 reclamações por suplantação de identidade; na Meta, páginas suspeitas de «recuperação» há até 224 dias"
+    }
+  ],
+  "concorrente": {
+    "nome": "reclamador",
+    "site": "https://www.reclamador.es/",
+    "sede": "Espanha",
+    "o_que_vende": "Reclamação ao banco por phishing e outras fraudes, com taxa adiantada e parte do valor recuperado",
+    "preco": "€ 19,99 adiantados + 25% + IVA no phishing",
+    "por_que_principal": "Prova que a vítima paga para reclamar ao banco: taxa adiantada mais êxito na ES. Sem página com anúncio ativo achada e sem versão em português",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Teixeira & Rodrigues",
+      "meta": {
+        "status": "ok",
+        "pagina": "Teixeira & Rodrigues Assessoria",
+        "page_id": "608180512381553",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=608180512381553",
+        "ativos_total": 24,
+        "por_pais": {
+          "BR": 16,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 494
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1262639418497912",
+        "dias": 494
+      }
+    },
+    {
+      "nome": "Claimy",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: a vítima no BR só acha advogados (até 491 dias) e, no MX e na CO, páginas suspeitas de recuperação; ninguém vende o kit de autoatendimento. Risco: quem abre o MED é o banco, «recuperação de dinheiro» é terreno de golpe na Meta e não prometer devolução.",
+  "fontes": [
+    {
+      "titulo": "Contestação de Pix após golpe (Diário do Comércio)",
+      "url": "https://diariodocomercio.com.br/legislacao/contestacao-de-pix-apos-golpe/"
+    },
+    {
+      "titulo": "reclamador: phishing bancário",
+      "url": "https://www.reclamador.es/banco/phishing-bancario/"
+    },
+    {
+      "titulo": "Resolução BCB 493 (MED 2.0)",
+      "url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=493"
+    }
+  ]
+}

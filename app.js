@@ -296,11 +296,190 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); a.parentNode.removeChild(a); }, 500);
   });
 
-  // Botão "Prompt para codar" em todos os cartões (testes, top 10 e ranking).
+  // Popup "Análise de mercado": mercado/<ID>.json traz os países para expandir, o principal concorrente,
+  // os anúncios ativos dele por país na Biblioteca de Anúncios da Meta e um anúncio-modelo com link.
+  var mkCache = {};
+  function fetchJSON(url) {
+    if (mkCache[url]) return Promise.resolve(mkCache[url]);
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (j) { mkCache[url] = j; return j; });
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function safeUrl(u) { return /^https?:\/\//i.test(String(u || '')) ? String(u) : ''; }
+  function ext(u, label) {
+    var s = safeUrl(u);
+    return s ? '<a href="' + esc(s) + '" target="_blank" rel="noopener">' + esc(label) + '</a>' : esc(label);
+  }
+  var regionNames = null;
+  try { regionNames = new Intl.DisplayNames(['pt-BR'], { type: 'region' }); } catch (e) { regionNames = null; }
+  function countryName(cc, fallback) {
+    if (fallback) return fallback;
+    try { return regionNames && /^[A-Z]{2}$/.test(cc) ? regionNames.of(cc) : cc; } catch (e) { return cc; }
+  }
+  function flag(cc) {
+    if (!/^[A-Z]{2}$/.test(cc || '')) return '';
+    return String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65);
+  }
+  function fmtDate(iso) {
+    var m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? m[3] + '/' + m[2] + '/' + m[1] : String(iso || '');
+  }
+  function fmtN(n) { try { return Number(n).toLocaleString('pt-BR'); } catch (e) { return String(n); } }
+  function plus(n, cap) { return cap && n >= cap ? fmtN(n) + '+' : fmtN(n); }
+
+  function metaBlock(meta) {
+    if (!meta) return '<p class="mk-muted">Sem coleta na Biblioteca de Anúncios.</p>';
+    if (meta.status === 'sem_pagina') return '<p class="mk-muted">Não achei a página deste concorrente na Biblioteca de Anúncios da Meta (busca pelo nome; ele pode anunciar com outro nome).</p>';
+    var total = Number(meta.ativos_total) || 0;
+    var cap = Number(meta.teto_por_pais) || 0;
+    var parcial = meta.pais_parcial || [];
+    var head = '<p><b>' + (total ? esc(meta.ativos_total_mais ? fmtN(total) + '+' : fmtN(total)) + ' anúncios ativos no mundo' : 'Nenhum anúncio ativo') + '</b>' +
+      (meta.pagina ? ' · página “' + esc(meta.pagina) + '”' : '') +
+      (meta.mais_antigo_dias ? ' · o mais antigo roda há ' + esc(fmtN(meta.mais_antigo_dias)) + ' dias' : '') + '</p>';
+    var pp = meta.por_pais || {};
+    var rows = Object.keys(pp).map(function (cc) {
+      var n = Number(pp[cc]) || 0;
+      var star = parcial.indexOf(cc) !== -1 ? '*' : '';
+      return '<li class="' + (n ? 'on' : 'off') + '"><span>' + flag(cc) + ' ' + esc(countryName(cc)) + '</span><b>' + esc((n ? plus(n, cap) : '0') + star) + '</b></li>';
+    }).join('');
+    return head + (rows ? '<p class="mk-muted">Anúncios ativos por país:</p><ul class="mk-countries">' + rows + '</ul>' : '') +
+      (parcial.length ? '<p class="mk-muted">* amostra; a Biblioteca não informou o total nesse país.</p>' : '') +
+      (safeUrl(meta.pagina_link) ? '<p>' + ext(meta.pagina_link, 'Ver todos os anúncios da página na Biblioteca da Meta ↗') + '</p>' : '');
+  }
+  function adBlock(ad) {
+    if (!ad || !safeUrl(ad.link)) return '';
+    var bits = [ad.formato, ad.inicio ? 'no ar desde ' + fmtDate(ad.inicio) : '', ad.dias ? ad.dias + ' dias' : '', ad.pais ? 'visto em ' + countryName(ad.pais) : ''].filter(Boolean);
+    return '<div class="mk-ad">' +
+      (bits.length ? '<p class="mk-ad-meta">' + esc(bits.join(' · ')) + '</p>' : '') +
+      (ad.titulo ? '<p class="mk-ad-title">' + esc(ad.titulo) + '</p>' : '') +
+      (ad.texto ? '<blockquote>' + esc(ad.texto) + '</blockquote>' : '') +
+      '<p class="mk-ad-links">' + ext(ad.link, 'Abrir o anúncio na Biblioteca da Meta ↗') +
+        (safeUrl(ad.destino) ? ' · ' + ext(ad.destino, 'Página de destino ↗') : '') +
+        (ad.cta ? ' · <span class="mk-muted">botão “' + esc(ad.cta) + '”</span>' : '') + '</p>' +
+    '</div>';
+  }
+  function renderMarket(j) {
+    var h = '';
+    if (j.leitura) h += '<p class="mk-lead">' + esc(j.leitura) + '</p>';
+    var ps = (j.paises_expandir || []).slice().sort(function (a, b) { return (a.prioridade || 9) - (b.prioridade || 9); });
+    if (ps.length) {
+      h += '<h4>Para onde expandir</h4><ol class="mk-paises">' + ps.map(function (p) {
+        return '<li><b>' + flag(p.cc) + ' ' + esc(countryName(p.cc, p.pais)) + '</b>' + (p.motivo ? '<span>' + esc(p.motivo) + '</span>' : '') + '</li>';
+      }).join('') + '</ol>';
+    }
+    var c = j.concorrente || {};
+    if (c.nome) {
+      h += '<h4>Principal concorrente</h4><div class="mk-comp">' +
+        '<p class="mk-comp-name">' + (safeUrl(c.site) ? ext(c.site, c.nome + ' ↗') : esc(c.nome)) + (c.sede ? ' <span class="mk-muted">· ' + esc(c.sede) + '</span>' : '') + '</p>' +
+        (c.o_que_vende ? '<p>' + esc(c.o_que_vende) + '</p>' : '') +
+        (c.preco ? '<p><b>Preço:</b> ' + esc(c.preco) + '</p>' : '') +
+        (c.por_que_principal ? '<p class="mk-muted">' + esc(c.por_que_principal) + '</p>' : '') + '</div>';
+      h += '<h4>Anúncios ativos do concorrente na Meta</h4>' + metaBlock(c.meta);
+      var am = c.anuncio_modelo || null;
+      var ad = adBlock(am);
+      if (ad) {
+        h += '<h4>' + (am.referencia_do_tema
+          ? 'Anúncio de referência do tema' + (am.pagina ? ' (de ' + esc(am.pagina) + ')' : '') + ', porque o concorrente não anuncia'
+          : 'Modelo de anúncio do concorrente') + '</h4>' + ad;
+      }
+    }
+    var outros = (j.outros || []).filter(function (o) { return o && o.nome; });
+    if (outros.length) {
+      h += '<h4>Outros concorrentes</h4><ul class="mk-list">' + outros.map(function (o) {
+        var m = o.meta || {};
+        var pp = m.por_pais || {};
+        var com = Object.keys(pp).filter(function (cc) { return Number(pp[cc]) > 0; });
+        var n = Number(m.ativos_total) || 0;
+        var resumo = !o.meta ? '' : m.status === 'sem_pagina' ? 'página não encontrada na Biblioteca' :
+          (!n ? 'sem anúncios ativos' : (m.ativos_total_mais ? fmtN(n) + '+' : fmtN(n)) + ' anúncios ativos' +
+            (com.length ? ' (' + com.map(function (cc) { return cc + ' ' + fmtN(pp[cc]); }).join(', ') + ')'
+              : (Object.keys(pp).length ? ' (nenhum em ' + Object.keys(pp).join(', ') + ')' : '')));
+        return '<li>' + (safeUrl(o.site) ? ext(o.site, o.nome + ' ↗') : esc(o.nome)) +
+          (resumo ? ' <span class="mk-muted">· ' + esc(resumo) + '</span>' : '') +
+          (o.anuncio_modelo && safeUrl(o.anuncio_modelo.link) ? ' · ' + ext(o.anuncio_modelo.link, 'ver anúncio ↗') : '') + '</li>';
+      }).join('') + '</ul>';
+    }
+    var loc = j.anunciantes_locais || {};
+    var locKeys = Object.keys(loc).filter(function (k) { return (loc[k] || []).length; });
+    if (locKeys.length) {
+      h += '<h4>Quem anuncia o tema nos países-alvo</h4><ul class="mk-list">' + locKeys.map(function (cc) {
+        return '<li><b>' + flag(cc) + ' ' + esc(countryName(cc)) + ':</b> ' + loc[cc].slice(0, 3).map(function (a) {
+          var det = [a.anuncios ? a.anuncios + ' anúncios' : '', a.dias ? a.dias + ' dias' : ''].filter(Boolean).join(', ');
+          return (safeUrl(a.link) ? ext(a.link, a.pagina) : esc(a.pagina)) + (det ? ' <span class="mk-muted">(' + esc(det) + ')</span>' : '');
+        }).join('; ') + '</li>';
+      }).join('') + '</ul>';
+    }
+    if ((j.fontes || []).length) {
+      h += '<h4>Fontes</h4><ul class="mk-list">' + j.fontes.map(function (f) {
+        return '<li>' + (safeUrl(f.url) ? ext(f.url, f.titulo || f.url) : esc(f.titulo)) + '</li>';
+      }).join('') + '</ul>';
+    }
+    var capTxt = j.teto_por_pais ? ', lendo até ' + j.teto_por_pais + ' anúncios por país (“' + j.teto_por_pais + '+” quer dizer isso ou mais)' : '';
+    h += '<p class="mk-foot">' + esc('Contagens de anúncios ativos informadas pela Biblioteca de Anúncios da Meta' + (j.coletado_em ? ' em ' + fmtDate(j.coletado_em) : '') + capTxt +
+      '. A leitura, os países e os motivos vêm da pesquisa de 22 a 26/12/2026 e podem divergir das contagens mais novas. ' +
+      'Anúncio ativo é sinal de teste, não prova de venda; nada aqui é garantia de resultado.') + '</p>';
+    return h;
+  }
+
+  var mk = document.createElement('div');
+  mk.className = 'pm-overlay mk-overlay';
+  mk.hidden = true;
+  mk.innerHTML =
+    '<div class="pm-dialog" role="dialog" aria-modal="true" aria-labelledby="mk-title">' +
+      '<div class="pm-head">' +
+        '<div><span class="pm-id" id="mk-id"></span><h3 id="mk-title">Análise de mercado</h3></div>' +
+        '<button type="button" class="pm-close" id="mk-close" aria-label="Fechar">×</button>' +
+      '</div>' +
+      '<div class="mk-body" id="mk-body" tabindex="0"></div>' +
+    '</div>';
+  document.body.appendChild(mk);
+  var mkBody = document.getElementById('mk-body');
+  var mkCurrent = { id: '', opener: null };
+
+  function openMarket(id, name, opener) {
+    mkCurrent = { id: id, opener: opener || null };
+    document.getElementById('mk-id').textContent = id + ' · Análise de mercado';
+    document.getElementById('mk-title').textContent = name || 'Análise de mercado';
+    mkBody.innerHTML = '<p class="mk-muted">Carregando a análise…</p>';
+    mk.hidden = false;
+    document.body.classList.add('pm-open');
+    document.getElementById('mk-close').focus();
+    fetchJSON('mercado/' + encodeURIComponent(id) + '.json').then(function (j) {
+      if (mkCurrent.id !== id) return;
+      mkBody.innerHTML = renderMarket(j);
+      mkBody.scrollTop = 0;
+    }).catch(function (err) {
+      mkBody.innerHTML = '<p class="mk-muted">' + (/404/.test(String(err && err.message))
+        ? 'A análise de mercado desta ideia ainda não foi gerada.'
+        : 'Não consegui carregar a análise agora. Tente de novo em instantes.') + '</p>';
+    });
+  }
+  function closeMarket() {
+    mk.hidden = true;
+    if (modal.hidden) document.body.classList.remove('pm-open');
+    if (mkCurrent.opener) mkCurrent.opener.focus();
+  }
+  document.getElementById('mk-close').addEventListener('click', closeMarket);
+  mk.addEventListener('click', function (e) { if (e.target === mk) closeMarket(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !mk.hidden) closeMarket(); });
+
+  // Botões "Análise de mercado" e "Prompt para codar" em todos os cartões (testes, top 10 e ranking).
   document.querySelectorAll('article.card, article.test').forEach(function (card) {
     var d = cardData(card);
     if (!d.id) return;
     var body = card.querySelector('.body') || card;
+    var m = document.createElement('button');
+    m.type = 'button';
+    m.className = 'mk-open-btn';
+    m.textContent = 'Análise de mercado';
+    m.addEventListener('click', function () { openMarket(d.id, d.name, m); });
+    body.appendChild(m);
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'pm-open-btn';
@@ -309,12 +488,20 @@
     body.appendChild(b);
   });
 
-  // Link direto: ...#prompt=P06 abre o popup daquela ideia.
+  // Links diretos: ...#prompt=P06 abre o prompt e ...#mercado=P06 abre a análise de mercado daquela ideia.
+  function nameOf(id) {
+    var card = Array.prototype.find.call(document.querySelectorAll('article.card'), function (c) { return cardData(c).id === id; });
+    return card ? cardData(card).name : id;
+  }
   var fromHash = location.hash.match(/prompt=([^&]+)/);
   if (fromHash) {
     var pid = decodeURIComponent(fromHash[1]);
-    var card = Array.prototype.find.call(document.querySelectorAll('article.card'), function (c) { return cardData(c).id === pid; });
-    openPrompt(pid, card ? cardData(card).name : pid, null);
+    openPrompt(pid, nameOf(pid), null);
+  }
+  var fromMk = location.hash.match(/mercado=([^&]+)/);
+  if (fromMk) {
+    var mid = decodeURIComponent(fromMk[1]);
+    openMarket(mid, nameOf(mid), null);
   }
 
   paintLikes();

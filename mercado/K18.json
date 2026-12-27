@@ -1,0 +1,128 @@
+{
+  "id": "K18",
+  "ideia": "Assistente da família que transforma bilhete e mensagem em agenda (app próprio)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta, nada vendido à família, só agenda escolar vendida à escola; apps que leem foto têm de 0 a 16 avaliações"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, nenhum anunciante relevante; TimeTree e Cozi lideram o Play, mas nenhum lê bilhete ou mensagem"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na Meta, Familioo e Peasycal com 1 anúncio cada, de até 6 dias; a Skylight não anuncia na UE"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Português reaproveita a versão brasileira; Portugal não foi checado"
+    }
+  ],
+  "concorrente": {
+    "nome": "Skylight",
+    "site": "https://myskylight.com/",
+    "sede": "EUA",
+    "o_que_vende": "Tela de calendário para a cozinha e assinatura Plus com o Sidekick, que transforma e-mails, papéis e PDFs em eventos da família",
+    "preco": "Skylight Plus US$ 79/ano; Calendar 2 US$ 299,99",
+    "por_que_principal": "US$ 75 mi de receita em 2021 (Forbes), sem investidor externo, e negócio que dobrou em 2026 (declarado); 956 anúncios de fim de ano, só em US/CA/AU/GB",
+    "meta": {
+      "status": "ok",
+      "pagina": "Skylight",
+      "page_id": "620732004665539",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=620732004665539",
+      "ativos_total": 789,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 427
+      },
+      "mais_antigo_dias": 61
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2422468738159535",
+      "inicio": "2026-10-27",
+      "dias": 61,
+      "formato": "dinâmico",
+      "titulo": "In My Organized Family Era",
+      "texto": "Skylight Calendar keeps everyone on the same page — literally. Schedules, chores, and reminders, all on one touchscreen hub.",
+      "cta": "Shop now",
+      "destino": "https://myskylight.com/products/skylight-calendar",
+      "pais": "US",
+      "pagina": "Skylight",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Zapia",
+      "site": "https://www.zapia.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Zapia AI",
+        "page_id": "110450452113518",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110450452113518",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 0,
+          "MX": 1,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 4
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2098087487564198",
+        "dias": 4
+      }
+    },
+    {
+      "nome": "FamilyWall",
+      "site": "https://play.google.com/store/apps/details?id=com.familywall",
+      "meta": {
+        "status": "ok",
+        "pagina": "FamilyWall - Family Organizer",
+        "page_id": "144291815707408",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=144291815707408",
+        "ativos_total": 80,
+        "por_pais": {
+          "BR": 4,
+          "MX": 5,
+          "ES": 5,
+          "PT": 4
+        },
+        "mais_antigo_dias": 47
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1123300670591620",
+        "dias": 47
+      }
+    }
+  ],
+  "leitura": "Brecha: ninguém vende à família, no BR, MX ou ES, um app que lê bilhete e vira agenda; a Skylight só anuncia em inglês. Risco: o grátis pode bastar (Zapia, Meta AI, Gemini), a Meta veta assistente de IA geral no WhatsApp Business e a procura no Trends é esparsa.",
+  "fontes": [
+    {
+      "titulo": "Comunicado da Skylight sobre crescimento (via Finviz)",
+      "url": "https://finviz.com/news/397117/skylight-expands-credit-facility-to-75-million-to-help-families-share-the-load-through-every-stage-of-life"
+    },
+    {
+      "titulo": "Anúncio da Skylight na Biblioteca da Meta",
+      "url": "https://www.facebook.com/ads/library/?id=2422468738159535"
+    },
+    {
+      "titulo": "Zapia, assistente grátis em PT/ES",
+      "url": "https://www.zapia.com/"
+    }
+  ]
+}

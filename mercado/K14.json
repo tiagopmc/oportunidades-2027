@@ -1,0 +1,66 @@
+{
+  "id": "K14",
+  "ideia": "Mensagens do ídolo por assinatura com artistas latinos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum anunciante nem app do formato fora do K-pop; apps de artistas de 2017–2018 (Zezé Di Camargo & Luciano, Luan Santana) não pegaram"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum anunciante nem app de mensagens de artistas latinos; a DearU já tem espanhol e pode trazer o K-pop"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita a plataforma do MX; não checado nesta rodada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita a plataforma do MX; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Bubble (DearU)",
+    "site": "https://play.google.com/store/apps/details?id=com.dearu.bubble.jyp",
+    "sede": "Coreia do Sul",
+    "o_que_vende": "App de mensagens de estrelas: por assinatura mensal, o fã recebe textos, fotos e áudios do artista num chat que parece 1:1",
+    "preco": "₩ 5.000 por mês no app (era ₩ 4.500 até jul/2025)",
+    "por_que_principal": "Receita de ₩ 22,8 bi e lucro operacional de ₩ 9,2 bi no 3º tri/2026 (declarado); 1,97 mi de assinaturas e 108 mil assinantes no Japão; sem página de anúncios",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Ferve",
+      "site": "https://apps.apple.com/app/id6740833133",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Espaço vazio: ninguém vende mensagens de artistas latinos por assinatura no BR, MX, CO e AR. Risco: depende de contratos com artistas e selos, há substitutos grátis (assinatura do Instagram, canais do WhatsApp) e a DearU já tem app em espanhol.",
+  "fontes": [
+    {
+      "titulo": "Sports Kyunghyang: resultado da DearU no 3º tri/2026",
+      "url": "https://sports.khan.co.kr/en/article/202611261241007"
+    },
+    {
+      "titulo": "Asia Economy: previsão de receita da DearU",
+      "url": "https://view.asiae.co.kr/en/article/2026090917245557663"
+    },
+    {
+      "titulo": "bubble for JYPnation no Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.dearu.bubble.jyp"
+    }
+  ]
+}

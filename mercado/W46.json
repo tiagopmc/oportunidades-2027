@@ -1,0 +1,117 @@
+{
+  "id": "W46",
+  "ideia": "Redes sociais por preço fixo, feitas por pessoas, com IA no rascunho",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Agências anunciam há 271 dias e há 875 anúncios de gestão de redes; o preço fixo produtizado é o diferencial."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Agências e cursos anunciam (uma agência há 814 dias); nenhum serviço com preço fixo público como o do Feedbird."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Agências e mentorias anunciam (Lienna Studio há 111 dias); o Feedbird não chegou."
+    }
+  ],
+  "concorrente": {
+    "nome": "Feedbird",
+    "site": "https://feedbird.com",
+    "sede": "EUA",
+    "o_que_vende": "Posts de redes sociais feitos por designers e redatores reais, com gerente de conta, por mensalidade fixa.",
+    "preco": "A partir de US$ 99/mês",
+    "por_que_principal": "Prova a oferta produtizada contra a agência: 193 anúncios, um de 296 dias, com a copy 'US$ 99/mês contra US$ 2.000 da agência'; nada nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Feedbird",
+      "page_id": "100855649463511",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100855649463511",
+      "ativos_total": 193,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 165
+      },
+      "mais_antigo_dias": 296
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=954496846925664",
+      "inicio": "2026-03-06",
+      "dias": 296,
+      "formato": "dinâmico",
+      "titulo": "$199/mo Social Media Management",
+      "texto": "$199/mo gets you a real team handling your company's social media. ✅ 10 custom posts from actual designers & copywriters ✅ Dedicated account manager (a real human, not a chatbot) ✅ Free onboarding call to nail your…",
+      "cta": "Book now",
+      "destino": "https://www.feedbird.com/social-media-management",
+      "pagina": "Feedbird",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Agência S3",
+      "site": "https://agencias3.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Agência S3",
+        "page_id": "290344451021289",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=290344451021289",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 3,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 271
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2272559903271652",
+        "dias": 271
+      }
+    },
+    {
+      "nome": "Lienna Studio",
+      "site": "https://liennastudio.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Lienna Studio",
+        "page_id": "629913223533323",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=629913223533323",
+        "ativos_total": 6,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 6,
+          "PT": 0
+        },
+        "mais_antigo_dias": 111
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2591508174610641",
+        "dias": 111
+      }
+    }
+  ],
+  "leitura": "Margem de serviço, não de software, e a promessa é justamente 'não é IA'. Freelancers baratos e agências locais ocupam a mídia nos três países. A brecha é o preço fixo e público.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Feedbird",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100855649463511"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Agência S3",
+      "url": "https://www.facebook.com/ads/library/?id=2272559903271652"
+    }
+  ]
+}

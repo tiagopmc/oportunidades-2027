@@ -1,0 +1,98 @@
+{
+  "id": "K12",
+  "ideia": "Desafio com depósito e pote para quem cumpre (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum anunciante do formato na Meta; mas a MP 1.394 proibiu apostas de quota fixa e o pote cai nessa regra"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum anunciante na Meta e Play quase vazio; a lei mexicana não foi pesquisada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anunciante do formato na Meta; regras espanholas não checadas"
+    }
+  ],
+  "concorrente": {
+    "nome": "Challengers (챌린저스)",
+    "site": "https://apps.apple.com/kr/app/id1438855824",
+    "sede": "Coreia do Sul",
+    "o_que_vende": "App coreano de desafios de hábito com caução: quem falha perde parte do depósito; hoje também paga cashback de marcas",
+    "por_que_principal": "Receita de ₩ 27,3 bi em 2025 (declarado à MTN); 157 anúncios só na Coreia, com cartões de 258 dias, hoje promovendo teste de produtos com cashback",
+    "meta": {
+      "status": "ok",
+      "pagina": "챌린저스",
+      "page_id": "455246294969951",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=455246294969951",
+      "ativos_total": 160,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 262
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2011510119722882",
+      "inicio": "2026-04-09",
+      "dias": 262,
+      "formato": "vídeo",
+      "titulo": "올리브영, 쿠팡, 무신사 ID만 있으면 가능",
+      "texto": "SNS / 블로그 없어도 누구나 가능! 제품 체험단에 참여하고 정가 대비 저렴하게 제품을 체험하세요!",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id1438855824",
+      "pagina": "챌린저스",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "HealthyWage",
+      "site": "https://www.healthywage.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "HealthyWage",
+        "page_id": "144140160061",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=144140160061",
+        "ativos_total": 126,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 41
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1780992603130500",
+        "dias": 41
+      }
+    }
+  ],
+  "leitura": "Vetado: a MP 1.394 (25/09/2026) proibiu as apostas de quota fixa, e o pote redistribuído não cabe no porto seguro do fantasy; Stripe e Google Play também proíbem. O espaço está vazio no BR, MX e ES, mas só a versão K12-S pode ser testada. Preço não visto.",
+  "fontes": [
+    {
+      "titulo": "MP 1.394/2026 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm"
+    },
+    {
+      "titulo": "Lei 14.790/2023 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm"
+    },
+    {
+      "titulo": "MTN: receita da Challengers em 2025",
+      "url": "https://news.mtn.co.kr/news-detail/2026062214005670349"
+    }
+  ]
+}

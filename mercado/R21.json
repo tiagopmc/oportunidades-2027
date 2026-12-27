@@ -1,0 +1,117 @@
+{
+  "id": "R21",
+  "ideia": "Microaprendizado visual (psicologia, filosofia, livros)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "1.429 avaliações do Imprint no MX só em inglês, com pedidos de espanhol e queixa de preço"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "496 avaliações do Imprint na ES só em inglês; Blinkist e Nibble já falam espanhol"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "114 avaliações do Imprint; Blinkist, Headway e Nibble já falam PT"
+    }
+  ],
+  "concorrente": {
+    "nome": "Imprint",
+    "site": "https://www.imprintapp.com/",
+    "sede": "EUA",
+    "o_que_vende": "Lições ilustradas de psicologia, filosofia, livros e finanças para aprender em poucos minutos por dia",
+    "preco": "US$ 15,99/mês; US$ 29,99–99,99/ano",
+    "por_que_principal": "~US$ 190 mil em 30 dias (TrendApps, estimativa) e 64.124 avaliações nos EUA; a demanda hispânica aparece nas avaliações do MX",
+    "meta": {
+      "status": "ok",
+      "pagina": "Imprint: Learn Visually",
+      "page_id": "2093351790978732",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2093351790978732",
+      "ativos_total": 2240,
+      "por_pais": {
+        "MX": 0,
+        "ES": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 1470
+      },
+      "mais_antigo_dias": 94
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2065928624042098",
+      "inicio": "2026-09-24",
+      "dias": 94,
+      "formato": "vídeo",
+      "titulo": "Start Your Free Trial Today.",
+      "texto": "“This app made learning fun and addictive.” - Alex, Imprint user",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=com.polywise.lucid",
+      "pagina": "Imprint: Learn Visually",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Blinkist",
+      "site": "https://www.blinkist.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Blinkist",
+        "page_id": "400646766650321",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=400646766650321",
+        "ativos_total": 692,
+        "por_pais": {
+          "BR": 15,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 114
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2623154588201032",
+        "dias": 114
+      }
+    },
+    {
+      "nome": "12min",
+      "site": "https://12min.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "12min - Resumos de Livros",
+        "page_id": "341177436046250",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=341177436046250",
+        "ativos_total": 173,
+        "por_pais": {
+          "BR": 141,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 178
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2109475563249104",
+        "dias": 178
+      }
+    }
+  ],
+  "leitura": "Demanda hispânica visível nas avaliações, mas concorrentes já localizados (Blinkist, Headway, Nibble e o brasileiro 12min) com funis agressivos. Risco: direitos de resumir livros e queixas de preço no MX. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Imprint, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/1482780647/"
+    },
+    {
+      "titulo": "Avaliações do Imprint na App Store do México",
+      "url": "https://itunes.apple.com/mx/rss/customerreviews/id=1482780647/sortBy=mostRecent/json"
+    }
+  ]
+}

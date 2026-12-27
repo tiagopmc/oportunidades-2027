@@ -1,0 +1,95 @@
+{
+  "id": "R16",
+  "ideia": "Agente administrativo para psicólogos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Não pesquisado nesta rodada; como no BR o PsicoManager já embutiu IA, o MX vira a aposta"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Não pesquisado nesta rodada; dado clínico e regras locais a checar"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Klarify",
+    "site": "https://klarify.ca",
+    "sede": "EUA",
+    "o_que_vende": "Agente de IA que faz o trabalho fora da sessão: notas clínicas, plano de tratamento, cartas, cobrança de convênio e captação",
+    "por_que_principal": "Sem receita divulgada; diz atender de 6 mil a 12.300 terapeutas (números divergentes) e funcionar em qualquer língua; YC Spring 2026",
+    "meta": {
+      "status": "ok",
+      "pagina": "klarify",
+      "page_id": "100774414817399",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100774414817399",
+      "ativos_total": 12,
+      "por_pais": {
+        "MX": 0,
+        "ES": 0,
+        "CO": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 62
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1467612628647180",
+      "inicio": "2026-10-26",
+      "dias": 62,
+      "formato": "vídeo",
+      "titulo": "Get ahead of your allergy",
+      "texto": "Picnics are out, but preparing for hay fever season is in. Talk to your doctor to see how you can prepare now for next year.",
+      "cta": "Learn more",
+      "destino": "https://ca.klarify.me/pages/find-an-allergist",
+      "pagina": "klarify",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "PsicoManager",
+      "site": "https://www.psicomanager.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "PsicoManager",
+        "page_id": "705960706094132",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=705960706094132",
+        "ativos_total": 16,
+        "por_pais": {
+          "BR": 16,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 10
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1150131717627743",
+        "dias": 10
+      }
+    }
+  ],
+  "leitura": "No BR a vaga é do PsicoManager (40 mil+ psicólogos, IA embutida). MX e ES não foram pesquisados. Risco: dado sensível de saúde, regras dos conselhos e prova fraca: o Klarify não divulga receita nem preço e diz funcionar em qualquer língua.",
+  "fontes": [
+    {
+      "titulo": "Y Combinator: Klarify",
+      "url": "https://www.ycombinator.com/companies/klarify"
+    },
+    {
+      "titulo": "PsicoManager",
+      "url": "https://www.psicomanager.com.br/"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "R06",
+  "ideia": "Álbum de fotos do evento por QR",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado: WedShoots grátis e em PT (1.992 avaliações), POV (389) e 6+ entrantes de 2025–2026"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Casamentos e festas de 15 anos em espanhol; concorrência mexicana não checada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "WedShoots",
+    "site": "https://www.wedshoots.com",
+    "sede": "Espanha",
+    "o_que_vende": "App grátis em que os convidados reúnem as fotos do casamento num álbum compartilhado; do grupo do Casamentos.com.br",
+    "preco": "Grátis",
+    "por_que_principal": "Grátis, em PT e com 1.992 avaliações no BR; a prova de receita do formato é um app anônimo com US$ 14.621 em 30 dias (RevenueCat), caindo 17%",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "POV",
+      "site": "https://pov.camera",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Lotado: WedShoots grátis, POV e 6+ entrantes no BR. A prova é de um app anônimo, em queda de 17% em 30 dias. Risco: categoria com opção grátis e compra por evento, sem recorrência. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: app de álbum por QR com receita verificada",
+      "url": "https://trustmrr.com/startup/confidential-startup-93"
+    },
+    {
+      "titulo": "App Store BR: busca «fotos casamento convidados»",
+      "url": "https://itunes.apple.com/search?term=fotos+casamento+convidados&country=br&entity=software&limit=20"
+    }
+  ]
+}

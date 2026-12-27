@@ -1,0 +1,134 @@
+{
+  "id": "W09",
+  "ideia": "Figurinhas-caricatura do casal para mensageiros e par de avatares que se completam",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A ferramenta grátis domina, mas o pacote pronto é artesanal (1 a 2 semanas); na Meta, só caricaturistas e apps recentes."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "270 anúncios de stickers personalizados, quase todos impressos; ninguém vende o pacote de caricatura do casal."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Só um app de figurinha por selfie, com 5 dias; o resto é impressão e humor."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "64 anúncios, de impressos e de um app com 5 dias; nenhum pacote de caricatura pronto."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Anúncios de stickers impressos para negócios; caricatura do casal sem vendedor."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Impressão de stickers com 59 a 289 dias, sem pacote digital do casal; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "Sticker.ly",
+    "site": "https://sticker.ly",
+    "sede": "Coreia do Sul (grupo Naver)",
+    "o_que_vende": "App grátis para criar e baixar pacotes de figurinhas para WhatsApp e outros mensageiros.",
+    "preco": "Grátis",
+    "por_que_principal": "É a ferramenta que o público já usa: 743.847 avaliações no iOS do Brasil. Concorre pelo 'faça você mesmo', não pelo pacote pronto do casal.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Sticker.ly",
+      "page_id": "104660150942704",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104660150942704",
+      "ativos_total": 4,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "AR": 0,
+        "CO": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 32
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2243779749853776",
+      "inicio": "2026-11-25",
+      "dias": 32,
+      "formato": "vídeo",
+      "texto": "Klik, kirim, beres!🎶🤣 #stickerly #stikerwa #fyp #stiker #meme",
+      "cta": "Download",
+      "destino": "http://play.google.com/store/apps/details?id=com.snowcorp.stickerly.android",
+      "pagina": "Sticker.ly",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Prime Caricaturas",
+      "meta": {
+        "status": "ok",
+        "pagina": "Prime Caricaturas",
+        "page_id": "1401031663092966",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1401031663092966",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 3,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 51
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1136296172274607",
+        "dias": 51
+      }
+    },
+    {
+      "nome": "Sticker Maker & Cute Emoji",
+      "meta": {
+        "status": "ok",
+        "pagina": "Sticker Maker & Cute Emoji",
+        "page_id": "1450185941512940",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1450185941512940",
+        "ativos_total": 143,
+        "por_pais": {
+          "BR": 121,
+          "MX": 112,
+          "ES": 110,
+          "PT": 76
+        },
+        "mais_antigo_dias": 5
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1073089529140346",
+        "dias": 5
+      }
+    }
+  ],
+  "leitura": "No Japão, 642 ilustradores vendem figurinha-caricatura de ¥ 3.000 a 35.000; em PT/ES a ferramenta grátis domina e o pacote pronto é artesanal e lento. Risco: IA grátis puxa o preço e a semelhança do rosto decide a venda.",
+  "fontes": [
+    {
+      "titulo": "coconala: figurinhas-caricatura sob encomenda",
+      "url": "https://coconala.com/search?keyword=%E4%BC%BC%E9%A1%94%E7%B5%B5%20LINE%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97"
+    },
+    {
+      "titulo": "App Store Brasil: busca por figurinhas personalizadas",
+      "url": "https://itunes.apple.com/search?term=figurinhas+personalizadas&country=br&entity=software&limit=15"
+    }
+  ]
+}

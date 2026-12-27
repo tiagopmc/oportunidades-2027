@@ -1,0 +1,105 @@
+{
+  "id": "W45",
+  "ideia": "Simulador facial 3D antes do procedimento estético",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Simuladores de 2026 sem tração nas lojas (0 a 35 avaliações) e só um simulador de rinoplastia anunciando, há 18 dias."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, só cirurgiões e clínicas, sem app de simulação; nas lojas, já há app forte (62,2 mil avaliações)."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Prioridade menor: lojas ocupadas (62,2 mil avaliações) e cirurgiões já anunciam simulação antes da rinoplastia."
+    }
+  ],
+  "concorrente": {
+    "nome": "Vlas",
+    "site": "https://apps.apple.com/kr/app/id6784174726",
+    "sede": "Coreia do Sul",
+    "o_que_vende": "App que escaneia o rosto em 30 s e simula o procedimento em 3D, com controles deslizantes e antes e depois em 360°.",
+    "preco": "₩ 12.900–24.900 por relatório 3D",
+    "por_que_principal": "Prova que o laudo 3D vende: 22º em faturamento de Estilo de vida na Coreia em 26/12/2026, lançado em 26/06/2026; sem português nem espanhol.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1323508409509386",
+      "inicio": "2026-12-09",
+      "dias": 18,
+      "formato": "dinâmico",
+      "titulo": "Simulador de Rinoplastia e Rinomodelação",
+      "texto": "Replicare RINO | Simulador de Rinoplastia e Rinomodelação Desenvolvido para treinar com realismo, precisão e segurança, o RINO recria a anatomia nasal em tamanho real, permitindo simulações de cortes, acessos e…",
+      "cta": "Shop now",
+      "destino": "https://www.replicare.com.br/shop",
+      "pais": "BR",
+      "pagina": "RepliCare",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "RepliCare",
+      "site": "https://replicare.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "RepliCare",
+        "page_id": "879637602374291",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=879637602374291",
+        "ativos_total": 11,
+        "por_pais": {
+          "BR": 8,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 166
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2700342230436973",
+        "dias": 166
+      }
+    },
+    {
+      "nome": "Gangnam Unni",
+      "meta": {
+        "status": "ok",
+        "pagina": "강남언니",
+        "page_id": "1497160797238875",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1497160797238875",
+        "ativos_total": 225,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 100
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=27674968412176362",
+        "dias": 100
+      }
+    }
+  ],
+  "leitura": "Sinal só por ranking, sem receita do app; o Gangnam Unni fatura ₩ 75,22 bi como plataforma, mas vazou dados de 219.665 pessoas. Só 18+, biometria é dado sensível e a publicidade médica segue regras do CFM.",
+  "fontes": [
+    {
+      "titulo": "App Store Coreia: Vlas",
+      "url": "https://apps.apple.com/kr/app/id6784174726"
+    },
+    {
+      "titulo": "NewsSpace: resultado do Gangnam Unni em 2025",
+      "url": "https://www.newsspace.kr/mobile/article.html?no=15572"
+    }
+  ]
+}

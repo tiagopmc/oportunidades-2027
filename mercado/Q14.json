@@ -1,0 +1,98 @@
+{
+  "id": "Q14",
+  "ideia": "Zona Livre: dirigir na Europa sem multa surpresa (ZTL, ZFE, vinhetas e pedágio eletrônico), com free flow no BR",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 1,
+      "motivo": "Pedágio eletrônico de € 0,32 por viagem e lojas ainda vazias em PT; a Green-Zones não tem português"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "7 apps de ZTL e zonas com 0 a 1 avaliação na App Store ES; a ZBE espanhola entra no mesmo pacote"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "5,6 mi de cobranças de free flow vencidas em 29/04/2026; hoje a multa é de R$ 195,23 e 5 pontos depois de 30 dias"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Idioma: mesma versão em espanhol para quem aluga carro na Europa; o México não foi pesquisado para esta ideia"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Idioma: a versão em espanhol serve sem custo extra; dor e concorrência não medidas na Argentina"
+    }
+  ],
+  "concorrente": {
+    "nome": "Green-Zones",
+    "site": "https://www.green-zones.eu/en/",
+    "sede": "Alemanha (EES European Eco Service GmbH, Berlim)",
+    "o_que_vende": "Selos ambientais, vinhetas e registros para zonas de baixa emissão da Europa, vendidos online",
+    "por_que_principal": "Prova a demanda: declara 280 mil+ selos e vinhetas vendidos, com site em 9 idiomas, mas sem português",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1579219574247818",
+      "inicio": "2026-10-01",
+      "dias": 87,
+      "formato": "vídeo",
+      "titulo": "En Dvuelta ganamos 4 de cada 5 multas",
+      "texto": "¿Has recibido alguna multa en los últimos 20 días? Te alegrará saber que todas se pueden recurrir. Olvídate de pagar multas y deja tus recursos en manos de nuestros abogados expertos. Somos líderes con más de 30 años…",
+      "cta": "Call now",
+      "pais": "ES",
+      "pagina": "Dvuelta, Recursos de Multas",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Sem Parar",
+      "site": "https://www.semparar.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Sem Parar",
+        "page_id": "696657293725751",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=696657293725751",
+        "ativos_total": 549,
+        "por_pais": {
+          "BR": 261,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 187
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1514376500439455",
+        "dias": 187
+      }
+    }
+  ],
+  "leitura": "Brecha: em PT e na ES os apps de zonas têm 0 a 1 avaliação e o líder não fala português; no BR o free flow virou multa. Risco: base de zonas sempre atualizada, responsabilidade se o aviso falhar, sazonalidade (testar de abril a junho) e o app CNH do Brasil avisa de graça.",
+  "fontes": [
+    {
+      "titulo": "Multas de ZTL na Itália (Centro Europeu do Consumidor França)",
+      "url": "https://www.europe-consommateurs.eu/en/topics/vehicles/fines/ztl-italy/"
+    },
+    {
+      "titulo": "Green-Zones",
+      "url": "https://www.green-zones.eu/en/"
+    },
+    {
+      "titulo": "Free flow: milhões quitam sem multa (Agência Gov)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/apos-200-dias-anistia-governo-federal-milhoes-quitam-freflow-sem-multa"
+    }
+  ]
+}

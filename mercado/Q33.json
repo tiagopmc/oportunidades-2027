@@ -1,0 +1,70 @@
+{
+  "id": "Q33",
+  "ideia": "Original ou não: autenticidade de perfume, tênis e cosmético por foto",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Perfume recebido sem selo nem número de série (Reclame Aqui); Meta quase vazia (8 anúncios) e apps de autenticação pequenos"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Meta vazia para «verificar autenticidad» (3 anúncios); a LegitApp tem 3,3 mil avaliações no Play, sem anunciar"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na Meta só um vendedor que diz verificar peça por peça (16 dias); nas lojas a LegitApp e apps de IA pequenos"
+    }
+  ],
+  "concorrente": {
+    "nome": "LegitApp",
+    "site": "https://legitapp.com/",
+    "o_que_vende": "Autenticação de tênis, bolsas e itens de luxo por fotos enviadas pelo app, com resposta em minutos",
+    "preco": "Tênis a partir de US$ 3; luxo a partir de US$ 10",
+    "por_que_principal": "Prova o avulso por item: declara 3 mi de casos e tem 3,3 mil avaliações no Play MX e ES. Sem página com anúncio ativo achada",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2669638330171732",
+      "inicio": "2026-10-29",
+      "dias": 59,
+      "formato": "vídeo",
+      "texto": "🚨 ORIGINAL OU FALSIFICADO? SUA PELE PODE PAGAR UM PREÇO MUITO ALTO! Você sabe o que realmente está aplicando na sua pele? 👀 Produtos falsificados podem conter substâncias desconhecidas, ingredientes não declarados e…",
+      "cta": "Visit Instagram profile",
+      "destino": "https://instagram.com/elahcosmeticos",
+      "pais": "BR",
+      "pagina": "Elah Perfumaria & Cosméticos",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "CheckCheck",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: a falsificação gera queixa no BR e a mídia em PT/ES está quase vazia. Risco: acurácia baixa por foto em perfume e cosmético, a responsabilidade pelo veredito é da empresa e a recorrência é baixa.",
+  "fontes": [
+    {
+      "titulo": "LegitApp",
+      "url": "https://legitapp.com/"
+    },
+    {
+      "titulo": "CBP: apreensões de falsificações em 2025",
+      "url": "https://www.cbp.gov/sites/default/files/2026-05/ipr_seizure_stats_fiscal_year_2025_pbrb_5471.0326.pdf"
+    },
+    {
+      "titulo": "Perfume sem selo no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/auma-perfumaria/perfume-recebido-com-embalagem-violada-sem-selo-e-sem-numero-de-serie-indicando-possivel-falsificacao_wkkizriRQ7VzTts3/"
+    }
+  ]
+}

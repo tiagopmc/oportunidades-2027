@@ -1,0 +1,118 @@
+{
+  "id": "K05",
+  "ideia": "Treinador de conversa e habilidades sociais com IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Escola do Carisma vende curso a R$ 297 com instrutor de IA; os apps traduzidos de 2025–2026 têm de 0 a 3 avaliações na loja BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, só Coach Social e um psicólogo; o Kari Coach tem 17 avaliações na loja MX"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na Meta, Cursos Nascor e Coach Social; nenhum app de conversa por IA anunciando"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita roleplays e criativos de MX e ES; não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita roleplays e criativos de MX e ES; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Smoothspeak",
+    "site": "https://smoothspeak.ai",
+    "o_que_vende": "Coach de conversa e paquera com IA, com sugestões de resposta direto no teclado do celular",
+    "por_que_principal": "Anúncio de 321 dias e 6 cartões com 90+ dias em US/GB/AU, nenhum em BR/MX/ES; a prova de receita da categoria é um app anônimo à venda na Flippa (US$ 1,08 mi)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Smoothspeak: AI Dating Coach",
+      "page_id": "827533200452745",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=827533200452745",
+      "ativos_total": 18,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "CO": 0,
+        "PT": 0,
+        "US": 18
+      },
+      "mais_antigo_dias": 325
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4470495263178994",
+      "inicio": "2026-02-05",
+      "dias": 325,
+      "formato": "vídeo",
+      "texto": "Get rizz in your keyboard. Don’t get left on read and join 100,000+ users already loving Smoothspeak!",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id6739810324",
+      "pais": "US",
+      "pagina": "Smoothspeak: AI Dating Coach",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "RIZZ",
+      "site": "https://play.google.com/store/apps/details?id=com.rizzlabs.rizz",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Escola do Carisma",
+      "site": "https://escoladocarisma.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Escola do Carisma",
+        "page_id": "803080849554945",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=803080849554945",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 4,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 84
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1674718467516541",
+        "dias": 84
+      }
+    }
+  ],
+  "leitura": "Brecha: nenhum app de conversa por IA anuncia em PT/ES, e o Smoothspeak só compra mídia em inglês. Risco: o RIZZ tem 5 mi+ em PT no Play, «como puxar assunto» caiu a 0,26 em 5 anos e namoro é restrito na Meta. Preço e sede do Smoothspeak não vistos.",
+  "fontes": [
+    {
+      "titulo": "Flippa: app de habilidades sociais à venda (trecho)",
+      "url": "https://flippa.com/14217923-social-skills-app-for-ios-and-android-bite-sized-lessons-and-practice-scenarios-1-08m-revenue-361k-net-profit-14k-paying-subscribers"
+    },
+    {
+      "titulo": "Anúncio do Smoothspeak na Biblioteca da Meta (321 dias)",
+      "url": "https://www.facebook.com/ads/library/?id=4470495263178994"
+    },
+    {
+      "titulo": "Escola do Carisma: curso Destrave Social",
+      "url": "https://escoladocarisma.com.br/lp/destrave-social/"
+    }
+  ]
+}

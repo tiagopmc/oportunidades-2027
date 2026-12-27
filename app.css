@@ -38,4 +38,31 @@ body.pm-open{overflow:hidden}
 .ver{font-size:12px;font-weight:700;border-radius:999px;padding:3px 8px}
 .ver-verde{background:#dff3e6;color:#145a32}.ver-amarelo{background:#fff3cd;color:#6b4e00}.ver-vermelho{background:#fde0e0;color:#8a1c1c}
 .cross a{display:inline-block;margin-top:14px;background:#ffd54f;color:#3e2a00;font-weight:800;padding:11px 16px;border-radius:999px;text-decoration:none}
+.cross{display:inline-block;margin:0 8px 0 0}
 nav.top a.nav-cross{color:#0b6e4f}
+/* Botão e popup da análise de mercado */
+.mk-open-btn{margin-top:12px;width:100%;border:1px solid #0b6e4f;background:#fff;color:#0b6e4f;border-radius:10px;padding:10px 12px;font:700 14px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer}
+.mk-open-btn:hover{background:#0b6e4f;color:#fff}
+.mk-open-btn + .pm-open-btn{margin-top:8px}
+.mk-open-btn:focus-visible{outline:3px solid #0b6e4f;outline-offset:2px}
+.mk-body{padding:6px 18px 20px;overflow:auto;border-top:1px solid #e4e1da;flex:1;font-size:15px;line-height:1.5;color:#1d1d1f}
+.mk-body h4{margin:18px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#5f6368}
+.mk-body p{margin:4px 0}
+.mk-body a{color:#1565c0;font-weight:600}
+.mk-lead{background:#f1f7f4;border-left:4px solid #0b6e4f;padding:10px 12px;border-radius:6px;margin-top:12px!important}
+.mk-paises{margin:0;padding-left:22px}
+.mk-paises li{margin:0 0 8px}
+.mk-paises li span{display:block;color:#3c4043;font-size:14px}
+.mk-comp{background:#fbfaf7;border:1px solid #e4e1da;border-radius:10px;padding:10px 12px}
+.mk-comp-name{font-weight:800;font-size:16px}
+.mk-countries{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.mk-countries li{display:flex;justify-content:space-between;gap:8px;border:1px solid #e4e1da;border-radius:8px;padding:6px 10px;font-size:14px}
+.mk-countries li.on{background:#e8f5ee;border-color:#b6dcc6}
+.mk-countries li.off{background:#fdf2f2;border-color:#f3c9c9;color:#8a1c1c}
+.mk-ad{border:1px solid #e4e1da;border-radius:10px;padding:10px 12px;background:#fff}
+.mk-ad blockquote{margin:6px 0;padding:6px 10px;border-left:3px solid #cfcac0;color:#3c4043;font-size:14px;white-space:pre-line}
+.mk-ad-title{font-weight:700}
+.mk-ad-meta,.mk-muted{color:#5f6368;font-size:13px}
+.mk-list{margin:0;padding-left:18px;font-size:14px}
+.mk-list li{margin:0 0 6px}
+.mk-foot{margin-top:18px!important;border-top:1px solid #e4e1da;padding-top:10px;color:#5f6368;font-size:12px}

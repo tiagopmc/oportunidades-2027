@@ -1,0 +1,98 @@
+{
+  "id": "R31",
+  "ideia": "Kit de pintura feito da sua foto (por números ou com diamantes)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Vendedores estrangeiros no Mercado Livre e kits genéricos de R$ 65 a 150 no Mercado Livre e no Magalu"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Não verificado nesta rodada; exigiria impressão sob demanda local"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não verificado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Diamond Art Club",
+    "site": "https://www.diamondartclub.com",
+    "sede": "EUA",
+    "o_que_vende": "Kits de pintura com diamantes (strass) para adultos, com imagens convertidas à mão; não faz kit da foto do cliente",
+    "por_que_principal": "Marca de referência do formato nos EUA, com estimativas de US$ 1,7–3,3 mi por mês contra ~US$ 2 mi por ano (divergência de ~10×)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Diamond Art Club",
+      "page_id": "806616546201167",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=806616546201167",
+      "ativos_total": 258,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 151
+      },
+      "mais_antigo_dias": 248
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=921675117573401",
+      "inicio": "2026-04-23",
+      "dias": 248,
+      "formato": "dinâmico",
+      "titulo": "No Skill Required, Just Fun 💎",
+      "texto": "Ready to unleash your inner artist? 🎨💎 No skills required! Our licensed designs make it easy & fun. Start creating today and get hooked on the world's #1 diamond art kits 😌",
+      "cta": "Shop now",
+      "destino": "http://diamondartclub.com/",
+      "pagina": "Diamond Art Club",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Crafty by Numbers",
+      "site": "https://craftybynumbers.com/pt-pt",
+      "meta": {
+        "status": "ok",
+        "pagina": "Crafty by Numbers",
+        "page_id": "113523675169663",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113523675169663",
+        "ativos_total": 158,
+        "por_pais": {
+          "BR": 0,
+          "MX": 44,
+          "ES": 16,
+          "PT": 16
+        },
+        "mais_antigo_dias": 89
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1859927288586075",
+        "dias": 89
+      }
+    }
+  ],
+  "leitura": "Formato com uau (sua foto vira o quadro), mas a prova é só de estimativas que divergem 10× e o líder não faz kit da foto. Risco: margem, frete, prazo de produção e concorrência chinesa barata. Preço do Diamond Art Club não visto.",
+  "fontes": [
+    {
+      "titulo": "Copyfy: receita estimada do Diamond Art Club",
+      "url": "https://www.copyfy.io/en/shops/diamondartclub.com"
+    },
+    {
+      "titulo": "Diamond Art Club: como as imagens são convertidas",
+      "url": "https://www.diamondartclub.com/en-at/pages/the-diamond-art-club-difference"
+    },
+    {
+      "titulo": "Magalu: kits de pintura numerada no BR",
+      "url": "https://m.magazineluiza.com.br/busca/pintura+numerada"
+    }
+  ]
+}

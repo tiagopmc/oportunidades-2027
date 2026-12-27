@@ -1,0 +1,59 @@
+{
+  "id": "Q30",
+  "ideia": "Sinistro automático de extravio para loja própria",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lojista reembolsou o cliente do próprio bolso com pacote parado havia 15 dias (17/12/2026); Meta e lojas vazias"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Lojas vazias e, na Meta, só lojas oferecendo «seguro de envío»; ninguém cobra o sinistro pela loja"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: lojas vazias e, na Meta, só lojas citando seguro de envio; a Espanha não foi pesquisada a fundo"
+    }
+  ],
+  "concorrente": {
+    "nome": "LateShipment",
+    "site": "https://www.lateshipment.com/",
+    "o_que_vende": "Auditoria de frete e abertura de sinistro de extravio para lojas, cobrando parte do reembolso recuperado",
+    "preco": "35% do recuperado (25% no plano ONE+)",
+    "por_que_principal": "Prova o modelo de êxito: audita frete e cobra o sinistro só quando recupera, nos EUA, no Canadá e no RU; sem versão em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Refund Retriever",
+      "site": "https://www.refundretriever.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR o lojista paga o extravio do próprio bolso e ninguém abre o sinistro por ele. Risco: cada transportadora tem processo manual, o agregador de frete pode embutir a função e a ideia não passou por verificação legal.",
+  "fontes": [
+    {
+      "titulo": "LateShipment: preços",
+      "url": "https://www.lateshipment.com/pricing"
+    },
+    {
+      "titulo": "Pacote parado e venda perdida no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/facilzap/mercadoria-sem-atualizacao-ha-15-dias-venda-perdida-e-prazo-abusivo-de-devolucao-sem-comprovacao-da-localizacao-do-pacote_DmHExxr6pFwVCTWb/"
+    },
+    {
+      "titulo": "Produto extraviado: quem paga (Melhor Envio)",
+      "url": "https://melhorenvio.com.br/blog/frete-e-logistica/produto-extraviado/"
+    }
+  ]
+}

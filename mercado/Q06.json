@@ -1,0 +1,116 @@
+{
+  "id": "Q06",
+  "ideia": "Conta de luz por foto: a IA acha o erro e monta a reclamação",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "70.288 reclamações de energia no consumidor.gov.br em 2025 (medição 10,24%); na Meta ninguém vende a revisão, só encanadores e solar"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "~37 mil queixas contra a CFE na Profeco (2021–2025), 2.849 ainda abertas, por erro no cálculo do consumo; Meta sem quem venda a revisão"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "5.456 queixas de energia em 2025 no Portal da Queixa, 19,94% por dupla faturação; na Meta só comparadores de tarifa"
+    }
+  ],
+  "concorrente": {
+    "nome": "Raci Energia",
+    "o_que_vende": "Revisão do contrato de luz para cortar a fatura sem trocar de companhia («solo con revisar tu contrato»)",
+    "preco": "Promete cortar até 25 € por mês; preço do serviço não visto",
+    "por_que_principal": "Único que vende a revisão da conta de luz com anúncio longo em PT/ES: 582 dias e 596 mil de alcance na ES. Site oficial e página não localizados",
+    "meta": {
+      "status": "ok",
+      "pagina": "Raci Energia",
+      "page_id": "666572203198030",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=666572203198030",
+      "ativos_total": 1,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "PT": 0,
+        "ES": 1,
+        "US": 0
+      },
+      "mais_antigo_dias": 585
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1228368035342214",
+      "inicio": "2025-05-21",
+      "dias": 585,
+      "formato": "vídeo",
+      "texto": "📉 ¿Te imaginas recortar hasta 25 € al mes de tu factura sin cambiar de compañía? Solo con revisar tu contrato, eliminamos cargos innecesarios y optimizamos tu tarifa. Nosotros lo analizamos y tú decides.",
+      "pais": "ES",
+      "pagina": "Raci Energia",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Mineko",
+      "site": "https://www.mineko.de/",
+      "meta": {
+        "status": "ok",
+        "pagina": "MINEKO",
+        "page_id": "414871678649283",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=414871678649283",
+        "ativos_total": 26,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 13
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1199427902488582",
+        "dias": 13
+      }
+    },
+    {
+      "nome": "Entiende Tu Energía",
+      "meta": {
+        "status": "ok",
+        "pagina": "Entiende Tu Energía",
+        "page_id": "1164585860071813",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1164585860071813",
+        "ativos_total": 19,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 15,
+          "PT": 0
+        },
+        "mais_antigo_dias": 148
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2104684130444466",
+        "dias": 148
+      }
+    }
+  ],
+  "leitura": "Brecha: na ES a revisão já se paga em anúncio (582 dias), mas no BR, no MX e em PT ninguém vende a solução e as lojas só têm apps das distribuidoras. Risco: base de tarifas por distribuidora, não orientar a não pagar e caso de irregularidade exige perito.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios, Espanha, «factura de la luz»",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=factura+de+la+luz&search_type=keyword_exact_phrase&media_type=all"
+    },
+    {
+      "titulo": "Portal da Queixa: mais de 5.000 queixas de energia",
+      "url": "https://portaldaqueixa.com/news/energia-mais-de-5000-queixas-contra-o-setor-expoem-crise-de-confianca"
+    },
+    {
+      "titulo": "Queixas sem solução na Profeco, CFE entre elas (El Imparcial, 07/04/2026)",
+      "url": "https://www.elimparcial.com/mexico/2026/04/07/mas-de-7-mil-quejas-siguen-sin-resolverse-en-profeco-y-afectan-a-usuarios-de-cfe-walmart-y-aerolineas-mientras-los-procesos-pueden-tardar-hasta-5-anos-sin-garantia-de-conciliacion/"
+    }
+  ]
+}

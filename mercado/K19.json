@@ -1,0 +1,142 @@
+{
+  "id": "K19",
+  "ideia": "Caso de crime em episódios com suspeitos interrogáveis por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Demanda paga em espanhol: Detective for a Day vende caixa a 29 € com anúncio de 482 dias; ninguém oferece suspeito por IA"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Detective Codex anuncia 4 casos em PDF a US$ 16,99 (44 anúncios no MX); concorrentes fracos e sem IA"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "Na Meta, só testes de Natal e infantis, como a Missão Lupa a R$ 29,90; nenhum caso adulto com IA anuncia"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita casos e criativos de MX e ES; não checado nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita casos e criativos de MX e ES; não checado nesta rodada"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 6,
+      "motivo": "Português reaproveita a versão brasileira; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Hunt A Killer",
+    "site": "https://www.huntakiller.com/",
+    "sede": "EUA",
+    "o_que_vende": "Casos de assassinato para resolver em casa, em caixas com documentos e pistas, avulsos ou por temporada; vende também na Amazon e na Target",
+    "preco": "Caso avulso a partir de US$ 29,99",
+    "por_que_principal": "US$ 27 mi de receita em 2019 (Forbes) e US$ 200 mi acumulados até a venda à Relatable em 2024 (Fortune); hoje anuncia pouco: 14 anúncios, 11 nos EUA",
+    "meta": {
+      "status": "ok",
+      "pagina": "Hunt A Killer",
+      "page_id": "964323150311792",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=964323150311792",
+      "ativos_total": 14,
+      "por_pais": {
+        "ES": 0,
+        "MX": 0,
+        "BR": 0,
+        "AR": 0,
+        "CO": 0,
+        "PT": 0,
+        "US": 11
+      },
+      "mais_antigo_dias": 45
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1896572958383808",
+      "inicio": "2026-11-12",
+      "dias": 45,
+      "formato": "dinâmico",
+      "titulo": "A Murder Mystery Made With Morbid",
+      "texto": "The Slicer stopped killing when the suspect died. The letters just started again. 🔪 Abigail Fencer found a box in her attic, and now she thinks her father could be the Salem Slicer. Go through the evidence and find…",
+      "cta": "Shop now",
+      "destino": "https://www.huntakiller.com/products/salem-slicer",
+      "pais": "US",
+      "pagina": "Hunt A Killer",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Detective for a Day",
+      "site": "https://detectiveforaday.es/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Detective for a Day",
+        "page_id": "112652074625142",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112652074625142",
+        "ativos_total": 235,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 46,
+          "PT": 40
+        },
+        "mais_antigo_dias": 486
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4222827727953850",
+        "dias": 486
+      }
+    },
+    {
+      "nome": "Detective Codex",
+      "site": "https://www.detectivecodex.store/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Detective Codex",
+        "page_id": "1211118828755107",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1211118828755107",
+        "ativos_total": 97,
+        "por_pais": {
+          "BR": 0,
+          "MX": 38,
+          "ES": 97,
+          "PT": 0
+        },
+        "mais_antigo_dias": 59
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1107391928843119",
+        "dias": 59
+      }
+    }
+  ],
+  "leitura": "Brecha: há demanda paga em espanhol (caixas e PDFs com anúncios duráveis) e ninguém anuncia suspeito interrogável por IA. Risco: o formato passou do pico nos EUA, a IA precisa ser coerente com o caso e o caso avulso não paga o CAC; a aposta é a temporada.",
+  "fontes": [
+    {
+      "titulo": "Fortune: venda da Hunt A Killer à Relatable",
+      "url": "https://fortune.com/2024/02/23/what-do-you-meme-relatable-murder-mystery-game-hunt-a-killer-acquisition"
+    },
+    {
+      "titulo": "Forbes Argentina: receita da Hunt A Killer",
+      "url": "https://www.forbesargentina.com/negocios/como-dos-empresarios-fracasados-comenzaron-hacer-millones-vendiendo-misterios-asesinatos-n4328/amp"
+    },
+    {
+      "titulo": "Detective for a Day, caixa de caso na Espanha",
+      "url": "https://detectiveforaday.es/"
+    }
+  ]
+}

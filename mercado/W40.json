@@ -1,0 +1,96 @@
+{
+  "id": "W40",
+  "ideia": "Produto em 3D e AR em 3 minutos para lojas virtuais",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Só 1 vendedor de produto em 3D anuncia há 60+ dias; mídia fraca para o lojista."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Anúncios de 'productos en 3d' são de varejistas; nenhuma ferramenta de 3D para lojistas anuncia."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Zero anúncios de 'realidad aumentada para ecommerce' na frase exata."
+    }
+  ],
+  "concorrente": {
+    "nome": "Meshy",
+    "site": "https://www.meshy.ai",
+    "o_que_vende": "Ferramenta que gera modelo 3D a partir de imagem e exporta USDZ, GLB e 3MF, para criadores e estúdios.",
+    "preco": "R$ 54 a 380/mês (cobrado em reais)",
+    "por_que_principal": "É a referência que cobra pela geração 3D e já cobra em reais; na Meta aparece só via criadores (539 anúncios citam 'Meshy AI').",
+    "meta": {
+      "status": "ok",
+      "pagina": "Meshy",
+      "page_id": "356321574233840",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=356321574233840",
+      "ativos_total": 486,
+      "por_pais": {
+        "BR": 76,
+        "MX": 72,
+        "ES": 168,
+        "PT": 164,
+        "US": 94
+      },
+      "mais_antigo_dias": 83
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4759714080927657",
+      "inicio": "2026-10-05",
+      "dias": 83,
+      "formato": "dinâmico",
+      "titulo": "Your Build, Not a Preset",
+      "texto": "Your character sheet says one thing. Every mini on the shelf says something else. ✅ Written notes or your own artwork both work as the starting point ✅ Body type, outfit, weapon and pose come from your notes, not a…",
+      "cta": "Sign up",
+      "destino": "https://www.meshy.ai/3d-printing-makers",
+      "pagina": "Meshy",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Tripo",
+      "site": "https://www.tripo3d.ai",
+      "meta": {
+        "status": "ok",
+        "pagina": "Tripo 3D",
+        "page_id": "797517306780951",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=797517306780951",
+        "ativos_total": 540,
+        "por_pais": {
+          "BR": 54,
+          "MX": 33,
+          "ES": 51,
+          "PT": 31
+        },
+        "mais_antigo_dias": 66
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1790264792298289",
+        "dias": 66
+      }
+    },
+    {
+      "nome": "Polycam",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro para o lojista: não está confirmado que lojista pague por 3D gerado por IA, e Tripo e Polycam são grátis ou baratos. Peça brilhante gera malha ruim e a plataforma pode lançar a função de graça. Sede do Meshy não verificada.",
+  "fontes": [
+    {
+      "titulo": "Meshy: preços",
+      "url": "https://www.meshy.ai/pricing"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "C1-34",
+  "ideia": "A criança é o herói: jogo web de presente com avatar, nome, pet e cidade",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Os concorrentes vistos vendem em inglês (GameQ, Muksun); nenhum jogo de presente com a criança como herói em PT (c)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Mesmo vazio em espanhol; Dia das Crianças em 30/04 e Reis em 06/01 como datas de presente"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Espanhol sem oferta local vista; Reis (06/01) é a data de presente infantil"
+    },
+    {
+      "cc": "FR",
+      "pais": "França",
+      "prioridade": 4,
+      "motivo": "Concorrentes só em inglês; cartão em 52% do e-commerce, simples de cobrar pela conta dos EUA"
+    }
+  ],
+  "concorrente": {
+    "nome": "Muksun Games",
+    "site": "https://muksungames.com/",
+    "o_que_vende": "Jogo personalizado de 3 fases com lugares do cliente, feito sob encomenda para dar de presente, com selo 'NOT AI'",
+    "preco": "US$ 99 (trecho de busca)",
+    "por_que_principal": "Vende o mesmo tipo de presente, um jogo personalizado com os lugares do cliente, a US$ 99 e em inglês; não há dado de vendas",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "GameQ",
+      "site": "https://gameq.gg/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Encaixe de presente em PT/ES, mas a evidência é fraca (trechos de busca, sem vendas) e o jogo é compra única: o custo de aquisição precisa caber no ticket. Riscos: imagem de criança e qualidade do jogo.",
+  "fontes": [
+    {
+      "titulo": "Muksun Games",
+      "url": "https://muksungames.com/"
+    },
+    {
+      "titulo": "GameQ",
+      "url": "https://gameq.gg/"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "Q24",
+  "ideia": "Cofre de milhas: alerta de resgate não autorizado e de expiração",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~30 mil pontos Livelo usados sem autorização (13/08/2026); na Meta só gestores e cursos de milhas, e o Milha.AI há 15 dias"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta nenhum monitor de milhas; nas lojas só o Wallet Millas, com 21 avaliações"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Depois: na Meta só bancos e varejo falando de pontos (Revolut, Unide); nas lojas apps de milhas pequenos"
+    }
+  ],
+  "concorrente": {
+    "nome": "AwardWallet",
+    "site": "https://awardwallet.com/",
+    "sede": "EUA",
+    "o_que_vende": "App que acompanha saldos e validade de milhas e pontos de vários programas",
+    "preco": "US$ 49,99 por ano (Plus)",
+    "por_que_principal": "Prova o modelo: declara 25 mil+ pagantes no Plus. Sem página com anúncio ativo achada e sem versão em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Milha.AI",
+      "meta": {
+        "status": "ok",
+        "pagina": "Milha.AI",
+        "page_id": "608993365637196",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=608993365637196",
+        "ativos_total": 6,
+        "por_pais": {
+          "BR": 6,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 60
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1025464357239819",
+        "dias": 60
+      }
+    },
+    {
+      "nome": "Mundo com Milhas",
+      "meta": {
+        "status": "ok",
+        "pagina": "O Mundo com Milhas",
+        "page_id": "104469139191637",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104469139191637",
+        "ativos_total": 80,
+        "por_pais": {
+          "BR": 80,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 207
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1179259651930831",
+        "dias": 207
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR há milhas usadas sem autorização e ninguém vende o alerta; os grandes apps são dos próprios programas. Risco: os termos dos programas proíbem raspagem, não guardar senha de terceiros e nicho pequeno (o líder americano tem 25 mil pagantes).",
+  "fontes": [
+    {
+      "titulo": "AwardWallet: preços",
+      "url": "https://awardwallet.com/pricing"
+    },
+    {
+      "titulo": "Pontos usados sem autorização no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/stix/estorno-urgente-de-pontos-livelo-utilizados-sem-autorizacao-em-parceiros_8heG_KjwTL0TIjXu/"
+    }
+  ]
+}

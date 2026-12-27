@@ -1,0 +1,87 @@
+{
+  "id": "Q42",
+  "ideia": "Contrata Seguro: fornecedor checado, contrato lido e pagamento por etapa (planejados, reforma e festa)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~18 reclamações de 2026 por planejados atrasados ou não entregues numa busca; fábrica fechada deixou clientes sem os móveis"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta só 1 anúncio de «remodelación con garantía»; ninguém vende proteção ao contratante (país não pesquisado a fundo)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na Meta só 2 anúncios de «reforma con garantía», de uma reformadora; nenhum serviço do lado do cliente"
+    }
+  ],
+  "concorrente": {
+    "nome": "Trustap",
+    "site": "https://www.trustap.com/",
+    "sede": "Irlanda",
+    "o_que_vende": "Pagamento com custódia para marketplaces e lojas: o vendedor só recebe depois que a entrega é confirmada",
+    "preco": "Custódia de 4% a 5% por transação, mais mensalidade",
+    "por_que_principal": "Vizinho: prova que se paga pela custódia (4% a 5%), base do pagamento por etapa, mas não lê contrato nem checa fornecedor",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1018230807596655",
+      "inicio": "2026-07-17",
+      "dias": 163,
+      "formato": "dinâmico",
+      "titulo": "Converse conoscoConstrua sua casa a partir de R$ 480/m² Outras opções: Sua obra do jeito certo! Construção e Reforma com Garantia Da Fundação ao Acabamento",
+      "texto": "🏠 Construa sua casa com quem tem mais de 16 anos de experiência! Da fundação ao acabamento, entregamos sua obra com qualidade, dentro do prazo e com excelente custo-benefício. ✅ Obra entregue no padrão Casa da Caixa…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Lgs Master Construções & Reformas",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "WedSafe",
+      "site": "https://www.wedsafe.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "WedSafe Wedding Insurance",
+        "page_id": "52242642197",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=52242642197",
+        "ativos_total": 73,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 205
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1849614935997259",
+        "dias": 205
+      }
+    }
+  ],
+  "leitura": "Brecha: quem contrata planejados, reforma ou festa não tem produto do lado dele em PT/ES; a Meta só tem as próprias empresas. Risco: revisar contrato encosta em consultoria jurídica, acusar fornecedor gera processo e custódia ou seguro são regulados.",
+  "fontes": [
+    {
+      "titulo": "Reforma entre as maiores queixas nos EUA (RISMedia)",
+      "url": "https://www.rismedia.com/2019/08/06/home-improvement-construction-complaints"
+    },
+    {
+      "titulo": "Fábrica de planejados fechada no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/planearte-moveis-planejados/clientes-relatam-prejuizos-com-fabrica-de-moveis-planejados-que-fechou-as-portas-em-ribeirao-preto_C-fMHGom6ldMTuvh/"
+    },
+    {
+      "titulo": "Trustap: preços",
+      "url": "https://www.trustap.com/pricing"
+    }
+  ]
+}

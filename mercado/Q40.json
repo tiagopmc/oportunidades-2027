@@ -1,0 +1,93 @@
+{
+  "id": "Q40",
+  "ideia": "Depois do Adeus: cobranças, contas e seguros do falecido organizados por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Seguro seguiu cobrando depois do óbito, com as contas bloqueadas até o inventário; na Meta só advogados e cartórios (60+ dias)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Há registro oficial dos seguros de vida do falecido, consultável por 5 anos; 4 apps de herança com 0 a 1 avaliação"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "«Juicio sucesorio» tem 110 anúncios, só de escritórios (um com 316 dias); nenhum organizador para a família"
+    }
+  ],
+  "concorrente": {
+    "nome": "Settld",
+    "site": "https://www.settld.care/",
+    "sede": "Reino Unido",
+    "o_que_vende": "Avisa bancos, contas e serviços sobre um falecimento de uma vez, grátis para a família",
+    "preco": "Grátis para a família; parceiros pagam (1.400+)",
+    "por_que_principal": "Prova o modelo B2B2C: 1.400+ parceiros pagam e 56% das buscas acham ativo acima de £ 1.760; sem versão em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=950735737685067",
+      "inicio": "2026-04-07",
+      "dias": 264,
+      "formato": "carrossel",
+      "texto": "Você sabia que milhões de inventários já foram realizados diretamente em cartório no Brasil? Desde 2007, o inventário extrajudicial vem transformando a forma como famílias regularizam bens e heranças. Mais agilidade.…",
+      "cta": "Visit Instagram profile",
+      "destino": "http://instagram.com/cartoriosmh",
+      "pais": "BR",
+      "pagina": "Cartório SMH",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Empathy",
+      "site": "https://www.empathy.com/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "B&S LEGAL",
+      "meta": {
+        "status": "ok",
+        "pagina": "B&S LEGAL",
+        "page_id": "102882436041467",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102882436041467",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 0,
+          "MX": 2,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 319
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2016609992284846",
+        "dias": 319
+      }
+    }
+  ],
+  "leitura": "Brecha: a família enlutada só acha advogados e cartórios (60+ dias no BR); ninguém organiza cobranças e contas do falecido em PT/ES. Risco: inventário exige advogado, indicar advogado com comissão é captação, dados do falecido e anúncio sensível.",
+  "fontes": [
+    {
+      "titulo": "Settld",
+      "url": "https://www.settld.care/"
+    },
+    {
+      "titulo": "Espanha: certificado de seguros de vida do falecido",
+      "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/certificado-contratos-seguros"
+    },
+    {
+      "titulo": "Seguro cobrado após o óbito no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/sulamerica-vida/cobranca-indevida-de-seguro-apos-falecimento-e-dificuldade-de-contato-com-a-seguradora-para-estorno_f71swpzL9dkkzLzA/"
+    }
+  ]
+}

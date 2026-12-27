@@ -1,0 +1,94 @@
+{
+  "id": "W28",
+  "ideia": "Diário a dois: a foto do dia vira desenho e o ano vira pôster",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app do formato foto vira desenho em português e nenhum anunciante de diário de casal."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só 1 anúncio irrelevante na frase exata; nenhum app do formato em espanhol."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anunciante do formato; apps de casal como SumOne e Love8 não fazem o desenho."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Nenhum app do formato em português; reaproveita a versão do Brasil."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Nenhum app do formato em espanhol; entra com a versão feita para o México."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Nenhum app do formato em espanhol; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "mote",
+    "site": "https://apps.apple.com/kr/app/id6844396039",
+    "sede": "Coreia do Sul",
+    "o_que_vende": "Diário em que a foto do dia vira desenho tipo adesivo, com diário compartilhado, widget, calendário e pôster do ano.",
+    "preco": "₩ 5.900/mês ou ₩ 49.000/ano (Plus)",
+    "por_que_principal": "Prova o formato: 27º em faturamento de Estilo de vida na Coreia 12 dias após o lançamento (14/12/2026), com 43 avaliações; sem português nem espanhol.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "SumOne",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Love8",
+      "meta": {
+        "status": "ok",
+        "pagina": "Love8-Lovely Moments",
+        "page_id": "1063309233530386",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1063309233530386",
+        "ativos_total": 304,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 36
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=4631897007049280",
+        "dias": 36
+      }
+    }
+  ],
+  "leitura": "Sinal muito novo (12 dias) e medido só por posição no ranking, sem receita. Apps de casal grátis lotam as lojas (SumOne com 163,4 mil avaliações) e diários perdem usuários rápido. O nome 'mote' é genérico para buscar.",
+  "fontes": [
+    {
+      "titulo": "App Store Coreia: mote",
+      "url": "https://apps.apple.com/kr/app/id6844396039"
+    },
+    {
+      "titulo": "App Store Coreia: ranking de Estilo de vida",
+      "url": "https://itunes.apple.com/kr/rss/topgrossingapplications/limit=60/genre=6012/json"
+    }
+  ]
+}

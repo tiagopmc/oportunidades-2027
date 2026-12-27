@@ -1,0 +1,79 @@
+{
+  "id": "Q43",
+  "ideia": "Raio-X da franquia antes de assinar",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Lei 13.966 obriga a Circular de Oferta a listar quem saiu nos últimos 24 meses e permite anular sem ela; lojas vazias"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 2,
+      "motivo": "Depois: a FTC agiu contra taxas ilegais cobradas de franqueados em 12/07/2024"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Depois: franqueadoras anunciam há até 211 dias (Chemdry) e ninguém fala com o candidato; lojas vazias"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Nenhum serviço de raio-X para o candidato achado; na Meta só franqueadoras e um escritório que atende franqueados",
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1240546318129452",
+      "inicio": "2026-08-02",
+      "dias": 147,
+      "formato": "carrossel",
+      "titulo": "Seja Um Franqueado - Maria Gasolina Express",
+      "texto": "Do zero à sua franquia inaugurada em apenas 7 passos 📈 Sem letras miúdas e sem mistério. Nós preparamos um guia rápido para te mostrar como transformamos interessados em franqueados de sucesso. O seu futuro negócio já…",
+      "cta": "Learn more",
+      "destino": "https://lp2.mariagasolinaexpress.com.br/seja-um-franqueado",
+      "pais": "BR",
+      "pagina": "Maria Gasolina Express",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Craveiro Advocacia e Consultoria",
+      "meta": {
+        "status": "ok",
+        "pagina": "Craveiro Advocacia e Consultoria",
+        "page_id": "1301418709885681",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1301418709885681",
+        "ativos_total": 8,
+        "por_pais": {
+          "BR": 5,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 129
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1069504748950104",
+        "dias": 129
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro e verde: ninguém vende a leitura da Circular de Oferta para o candidato, e a lei já obriga a lista de ex-franqueados. Na Meta só franqueadoras e um escritório (126 dias). Risco: compra única, sem parecer jurídico e LGPD no contato com ex-franqueados.",
+  "fontes": [
+    {
+      "titulo": "Lei 13.966/2019 (franquias)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13966.htm"
+    },
+    {
+      "titulo": "FTC: regra de franquias",
+      "url": "https://www.ftc.gov/legal-library/browse/rules/franchise-rule"
+    },
+    {
+      "titulo": "Franqueado sem retorno no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/af-360/nao-caia-nessa-investi-na-af-360-nao-tive-retorno-e-ainda-querem-cobrar-para-encerrar_pCTkC242Xn3qHwMv/"
+    }
+  ]
+}

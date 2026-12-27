@@ -1,0 +1,44 @@
+{
+  "id": "Q49",
+  "ideia": "Kit contra crédito vinculado a serviço não entregue",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Entrada financiada em 24 parcelas de R$ 706 seguiu cobrada depois que a loja sumiu (27/09/2025); concorrência não pesquisada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "A Ley 16/2011, art. 29, deixa o consumidor reclamar ao financiador quando o serviço não é entregue"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 3,
+      "motivo": "Depois: 58% das compras de solar residencial em 2023 foram financiadas, com taxas embutidas de 10% a 30% (CFPB)"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Concorrência não pesquisada e nenhum pagante achado"
+  },
+  "outros": [],
+  "leitura": "Sem concorrente claro: a ideia não passou pela Meta nem pelas lojas e nenhum pagante foi achado. Brecha: a lei espanhola já dá a rota contra o financiador. Risco: a base legal brasileira (contratos coligados) não foi verificada e exige parecer.",
+  "fontes": [
+    {
+      "titulo": "Ley 16/2011 de crédito ao consumo (BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10970"
+    },
+    {
+      "titulo": "Dívida de móveis nunca recebidos no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/excelence-planejados/empresa-desapareceu-e-estamos-sendo-cobrados-por-divida-de-moveis-que-nunca-recebemos_UdLNPhvKxoo9oIAV/"
+    },
+    {
+      "titulo": "CFPB: financiamento de energia solar",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-solar-financing/"
+    }
+  ]
+}

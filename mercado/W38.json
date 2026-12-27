@@ -1,0 +1,121 @@
+{
+  "id": "W38",
+  "ideia": "Software para coach on-line com migração feita pela equipe",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado (MFIT Personal com 145,8 mil avaliações; Nexur há 190 dias); o ângulo é a migração feita pela equipe."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Harbiz anuncia há 80 dias; a frase exata de app para treinadores tem só 3 anúncios."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Apps para treinadores anunciam há poucos dias (Askesis, Hero); nenhum durável."
+    }
+  ],
+  "concorrente": {
+    "nome": "1FIT",
+    "site": "https://1fit.com",
+    "sede": "Reino Unido",
+    "o_que_vende": "Software para coach on-line com treinos, nutrição, check-ins, pagamentos e chat, com migração dos alunos feita pela equipe.",
+    "preco": "£ 40 (citado nos anúncios)",
+    "por_que_principal": "Prova a oferta de migração assistida na Meta: 108 anúncios, um de 278 dias, no Reino Unido, na Irlanda e na França; nada nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "1FIT",
+      "page_id": "105987115867812",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105987115867812",
+      "ativos_total": 108,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 4
+      },
+      "mais_antigo_dias": 278
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2585068375241306",
+      "inicio": "2026-03-24",
+      "dias": 278,
+      "formato": "dinâmico",
+      "titulo": "Built For Coaches Who Outgrew",
+      "texto": "Your coaching is only as good as the systems behind it. If you're still bouncing between apps, manually chasing check-ins, and losing hours to admin every week, you already know something needs to change. 1FIT puts…",
+      "cta": "Sign up",
+      "destino": "https://1fit.com/",
+      "pagina": "1FIT",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Nexur",
+      "site": "https://aplicativonexur.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Nexur",
+        "page_id": "1919443014953610",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1919443014953610",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 190
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1027280579833936",
+        "dias": 190
+      }
+    },
+    {
+      "nome": "Harbiz",
+      "site": "https://app.harbiz.io",
+      "meta": {
+        "status": "ok",
+        "pagina": "Harbiz Mexico",
+        "page_id": "1021293821074692",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1021293821074692",
+        "ativos_total": 16,
+        "por_pais": {
+          "BR": 0,
+          "MX": 6,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 149
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1503152648283732",
+        "dias": 149
+      }
+    }
+  ],
+  "leitura": "Mercado lotado: no Brasil o MFIT Personal domina as lojas e há 2,8 mil anúncios de consultoria on-line. Suporte pesado e regras de conselho profissional não verificadas. A brecha é só a migração feita pela equipe.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: 1FIT",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105987115867812"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Nexur",
+      "url": "https://www.facebook.com/ads/library/?id=1027280579833936"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Harbiz",
+      "url": "https://www.facebook.com/ads/library/?id=4487314818208616"
+    }
+  ]
+}

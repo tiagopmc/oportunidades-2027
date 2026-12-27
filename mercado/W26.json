@@ -1,0 +1,111 @@
+{
+  "id": "W26",
+  "ideia": "Cabine de vídeo com IA para donos de cabine de festa (entrega por QR e WhatsApp)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Locadoras de cabine anunciam há até 1.273 dias e nenhum software de vídeo com IA para o operador anuncia."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Um 'booth con IA' já é vendido há 334 dias; falta o software para os operadores."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Locadoras de cabine anunciam (212 dias) e nenhum software para o operador."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Cabines para eventos anunciam há 172 dias; nenhum software com IA para o operador."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Fotomatones para casamento anunciam (até 332 dias); nenhum software de vídeo com IA."
+    }
+  ],
+  "concorrente": {
+    "nome": "Snapbar",
+    "site": "https://snapbar.com",
+    "o_que_vende": "Cabine de vídeo com IA para eventos e marcas: a foto do convidado vira clipe com a logo, entregue por QR, e-mail ou SMS.",
+    "preco": "US$ 1.995 por evento (125 envios); planos anuais a partir de US$ 4.995",
+    "por_que_principal": "Prova o modelo de vídeo com IA em evento a US$ 1.995 por evento, com caso de 16.000+ leads para a Coca-Cola (declarado). Sem página achada na Meta.",
+    "meta": {
+      "status": "ok",
+      "pagina": "snapbar.to",
+      "page_id": "101761314994777",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101761314994777",
+      "ativos_total": 1,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 1
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1840544180577754",
+      "inicio": "2026-12-26",
+      "dias": 1,
+      "formato": "vídeo",
+      "texto": "2026, you were a movie. ✨📸 Hundreds of prints, thousands of laughs, and unforgettable nights across the GTA. Thank you to every couple, host, and corporate team who trusted The Snap Bar to bring the energy this year.…",
+      "cta": "Book now",
+      "destino": "http://instagram.com/snapbar.to",
+      "pagina": "snapbar.to",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Snappic",
+      "site": "https://www.snappic.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Snappic E-com Growth",
+        "page_id": "142927889567063",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=142927889567063",
+        "ativos_total": 10,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 2
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1003528769191809",
+        "dias": 2
+      }
+    }
+  ],
+  "leitura": "Serviço final antigo e nenhum software para o operador anunciando em PT/ES. Atenção: na Meta, 'snapbar.to' e 'Snappic E-com Growth' são outros negócios. Risco: margem apertada no teto e consentimento do rosto dos convidados. Sede não verificada.",
+  "fontes": [
+    {
+      "titulo": "Snapbar: AI Video Booth",
+      "url": "https://snapbar.com/ai-video-booth"
+    },
+    {
+      "titulo": "Snappic: preços",
+      "url": "https://www.snappic.com/pricing"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio de locadora de cabine no Brasil",
+      "url": "https://www.facebook.com/ads/library/?id=1900772873642127"
+    }
+  ]
+}

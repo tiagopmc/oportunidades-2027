@@ -1,0 +1,93 @@
+{
+  "id": "LJ-8",
+  "ideia": "App cristão em PT-BR com IA (oração guiada e estudo bíblico conversacional)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Bible Chat fatura no Android de CO, AR, MX e CL, mas fica fora do top 100 do BR; o Hallow tem o BR como 2ª loja (41,3 mil avaliações)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Mesma língua do produto; mercado não pesquisado nas notas"
+    }
+  ],
+  "concorrente": {
+    "nome": "Hallow",
+    "site": "https://hallow.com",
+    "o_que_vende": "App católico de oração e meditação guiadas em áudio, por assinatura, em 7 idiomas, incluindo português",
+    "preco": "R$ 249,90/ano no BR (US$ 69,99)",
+    "por_que_principal": "Domina o país de entrada: o BR é a 2ª loja do Hallow em avaliações (41,3 mil), e o app já fala português",
+    "meta": {
+      "status": "ok",
+      "pagina": "Hallow",
+      "page_id": "531203563996048",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=531203563996048",
+      "ativos_total": 1173,
+      "por_pais": {
+        "BR": 8,
+        "PT": 0,
+        "MX": 26,
+        "ES": 5,
+        "US": 671
+      },
+      "mais_antigo_dias": 194
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1495635018975107",
+      "inicio": "2026-06-16",
+      "dias": 194,
+      "formato": "vídeo",
+      "titulo": "Jetzt gratis testen! 👉",
+      "texto": "✨ Tägliches Gebet war noch nie so einfach. Hallow ist deine persönliche Pause für Gebet und inneren Frieden. 🙏",
+      "cta": "Install now",
+      "destino": "https://appstack.link/deeplink/resolve",
+      "pagina": "Hallow",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Bible Chat",
+      "meta": {
+        "status": "ok",
+        "pagina": "The Bible Chat App",
+        "page_id": "1503477619518570",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1503477619518570",
+        "ativos_total": 3337,
+        "por_pais": {
+          "BR": 91,
+          "MX": 255,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 13
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1488337516791463",
+        "dias": 13
+      }
+    },
+    {
+      "nome": "Bíblia Offline",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Categoria já estudada e disputada: o Hallow ocupa o BR em português, e o Bible Chat prova a IA bíblica paga na América hispânica, mas não fatura no BR. Riscos: apps de Bíblia grátis e a regra da Meta que proíbe perguntar a religião no anúncio.",
+  "fontes": [
+    {
+      "titulo": "Hallow na App Store do Brasil",
+      "url": "https://apps.apple.com/br/app/id1405323394"
+    },
+    {
+      "titulo": "Política da Meta sobre atributos pessoais",
+      "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/"
+    }
+  ]
+}

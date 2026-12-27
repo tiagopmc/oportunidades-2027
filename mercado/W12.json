@@ -1,0 +1,110 @@
+{
+  "id": "W12",
+  "ideia": "Ditado por voz que sai como texto pronto, no desktop, na extensão e no teclado",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum vendedor em português; a Wispr Flow começou há 11 dias, em inglês, e o teclado que reescreve tem só 61 avaliações (Quikk)."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Wispr Flow com 23 anúncios em inglês, todos de 11 dias; nenhum local anuncia ditado que reescreve."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Wispr Flow com 11 anúncios em inglês; o resto da mídia são vizinhos de voz e vídeo com IA."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Wispr Flow com 12 anúncios em inglês há 11 dias; nenhum produto em português europeu."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Frase com 12 anúncios, todos vizinhos; ninguém vende o ditado que sai pronto."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Só vizinhos na frase exata (12 anúncios); mercado aberto para a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "Wispr Flow",
+    "site": "https://wisprflow.ai",
+    "sede": "EUA",
+    "o_que_vende": "Ditado por voz que limpa e formata o texto no campo onde está o cursor; Mac, Windows, Linux, iPhone, iPad e Android, em 100+ idiomas.",
+    "preco": "US$ 15/mês, ou US$ 12/mês no plano anual (Pro)",
+    "por_que_principal": "É o líder entrando agora: top 100 de Productivity em 5 países ricos, 250 anúncios nos EUA e anúncios em inglês no BR, MX, ES e PT há 11 dias (coleta de 26/12/2026).",
+    "meta": {
+      "status": "ok",
+      "pagina": "Wispr Flow",
+      "page_id": "110864474787474",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110864474787474",
+      "ativos_total": 270,
+      "por_pais": {
+        "BR": 24,
+        "MX": 23,
+        "ES": 11,
+        "PT": 12,
+        "AR": 10,
+        "CO": 21,
+        "US": 251
+      },
+      "mais_antigo_dias": 18
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1714267383642401",
+      "inicio": "2026-12-09",
+      "dias": 18,
+      "formato": "vídeo",
+      "titulo": "Type faster by not typing",
+      "texto": "The secret to typing faster is to not type at all. 🤫 I use voice dictation instead. The only one I use is Flow, because it picks up on my mistakes. Try Wispr Flow free on your Android phone.",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=com.wispr.flowapp",
+      "pagina": "Wispr Flow",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Voicy",
+      "site": "https://usevoicy.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Quikk",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Receita provada (Voicy com US$ 235 mil em ~13 meses, verificado), mas o desktop já fala todos os idiomas e o ditado nativo é grátis. A janela é a copy em PT/ES antes de a Wispr traduzir. No iOS, o teclado não acessa o microfone.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Voicy",
+      "url": "https://trustmrr.com/startup/voicy"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: Wispr Flow",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110864474787474"
+    },
+    {
+      "titulo": "Wispr Flow: preços",
+      "url": "https://wisprflow.ai/pricing"
+    }
+  ]
+}

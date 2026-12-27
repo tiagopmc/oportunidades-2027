@@ -1,0 +1,118 @@
+{
+  "id": "Q32",
+  "ideia": "Raio-X do carro usado com vistoria guiada por vídeo",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Só ofertas recentes na Meta (Autodna, 2 dias); o app oficial mi DGT tem nota 1,93 no Play"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "VehiTrack (26 dias) e AutoCheck (29 dias) acabaram de entrar; «historial vehicular» tem 20 anúncios"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "«1 em 2 carros com dano», diz a carVertical; REPUVE tem 441 anúncios e apps de histórico com até 15 mil avaliações"
+    }
+  ],
+  "concorrente": {
+    "nome": "carVertical",
+    "site": "https://www.carvertical.com/",
+    "sede": "Lituânia",
+    "o_que_vende": "Relatório de histórico de carro usado, comprado online antes de fechar negócio",
+    "preco": "Sem preço avulso na página inicial; pacotes com até 40% de desconto",
+    "por_que_principal": "Líder que prova o modelo: declara 6 mi de usuários e está nas lojas de PT e MX (17,8 mil avaliações no Play), mas tem 0 anúncios próprios nos 6 países",
+    "meta": {
+      "status": "ok",
+      "pagina": "carVertical",
+      "page_id": "289099618251560",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=289099618251560",
+      "ativos_total": 181,
+      "por_pais": {
+        "ES": 0,
+        "CO": 0,
+        "MX": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 51
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1105900168899299",
+      "inicio": "2026-11-06",
+      "dias": 51,
+      "formato": "dinâmico",
+      "titulo": "Otkrij mane automobila uz carVertical ➡️",
+      "texto": "Pametna kupovina auta počinje sa pravim znanjem. Otkrij stvarnu kilometražu sa carVertical i koristi to da pregovaraš o boljoj ceni. 🔍 Istorija kilometraže: osiguraj da brojač kilometara priča pravu priču. 🚗…",
+      "cta": "Learn more",
+      "destino": "https://www.carvertical.com/rs/landing/no-vin-precheck",
+      "pagina": "carVertical",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Autodna.es",
+      "site": "https://autodna.es/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Autodna.es",
+        "page_id": "824999200694284",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=824999200694284",
+        "ativos_total": 6,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 6,
+          "PT": 0
+        },
+        "mais_antigo_dias": 5
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=41531077783150221",
+        "dias": 5
+      }
+    },
+    {
+      "nome": "VehiTrack",
+      "site": "https://vehitrack.co/",
+      "meta": {
+        "status": "ok",
+        "pagina": "VehiTrack",
+        "page_id": "1494128637106997",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1494128637106997",
+        "ativos_total": 9,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 29
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1473209544764804",
+        "dias": 29
+      }
+    }
+  ],
+  "leitura": "Brecha: o BR já lotou (consultas e cautelares com 100+ dias), então o alvo é ES, CO e MX, onde só há ofertas recentes. Risco: recorrência baixa, fontes de dados licenciadas por país e «laudo cautelar» exige credenciamento.",
+  "fontes": [
+    {
+      "titulo": "carVertical México",
+      "url": "https://www.carvertical.com/mx"
+    },
+    {
+      "titulo": "Olho no Carro (referência de preço no BR)",
+      "url": "https://www.olhonocarro.com.br/"
+    }
+  ]
+}

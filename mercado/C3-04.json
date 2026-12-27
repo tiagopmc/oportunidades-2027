@@ -1,0 +1,87 @@
+{
+  "id": "C3-04",
+  "ideia": "Quiz com paywall na web em PT e ES (ferramenta para apps de assinatura)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "No BR, o link externo da Apple paga 15% (10% no reduzido); nenhuma das ferramentas citadas foi confirmada com Pix"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Pela conta Stripe dos EUA, só cartão com recusa alta; checkout com OXXO e Mercado Pago via EBANX ou dLocal Go é o diferencial"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Na UE, o link externo da Apple paga 15% (10%) contra 26% na loja; quiz em espanhol para apps europeus"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Mesma regra europeia de link externo (15% ou 10%); checkout com MB WAY (34% do e-commerce) e Multibanco"
+    }
+  ],
+  "concorrente": {
+    "nome": "FunnelFox",
+    "site": "https://funnelfox.com",
+    "o_que_vende": "Plataforma para montar funis web-to-app com quiz, checkout, testes A/B e fluxo de cancelamento para apps de assinatura",
+    "preco": "Sem preço público (vende por demonstração)",
+    "por_que_principal": "É a ferramenta dedicada que as notas citam para quiz longo e paywall web; declara '1000+ leading apps' e US$ 2 bi processados (site, 26/12/2026)",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Adapty",
+      "site": "https://adapty.io",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "RevenueCat",
+      "site": "https://www.revenuecat.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "RevenueCat",
+        "page_id": "660447554323117",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=660447554323117",
+        "ativos_total": 12,
+        "por_pais": {
+          "BR": 6,
+          "MX": 0,
+          "ES": 6,
+          "PT": 6
+        },
+        "mais_antigo_dias": 20
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1014915224468146",
+        "dias": 20
+      }
+    }
+  ],
+  "leitura": "O paywall na web dobrou a receita por pagante num caso da Adapty (de US$ 23,76 para US$ 47,59), mas os líderes são estrangeiros com caixa e a vantagem depende da comissão da Apple. A cunha é o checkout local (Pix, OXXO, MB WAY).",
+  "fontes": [
+    {
+      "titulo": "Adapty: um ano de paywall na web",
+      "url": "https://adapty.io/blog/app-to-web-paywalls-ios-one-year-data/"
+    },
+    {
+      "titulo": "FunnelFox: padrões de funis web2app em 2026",
+      "url": "https://blog.funnelfox.com/web2app-funnel-patterns-2026/"
+    },
+    {
+      "titulo": "RevenueCat: State of Subscription Apps 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps-2026/"
+    }
+  ]
+}

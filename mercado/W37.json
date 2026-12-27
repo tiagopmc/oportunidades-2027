@@ -1,0 +1,70 @@
+{
+  "id": "W37",
+  "ideia": "Foto que ganha vida em AR, no cartão impresso e em miniatura na mesa",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum vendedor do formato; os anúncios de 'foto que ganha vida' são de cabines e vizinhos."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Lojas com poucos apps do formato e nenhum vendedor em português achado."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Na Meta só vizinhos (caneca mágica, espelho para eventos); nenhum cartão com AR."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Só vizinhos; o Pixelier já tem postal em AR em espanhol, com 1 avaliação."
+    }
+  ],
+  "concorrente": {
+    "nome": "Kinetic Snaps",
+    "site": "https://apps.apple.com/us/app/kinetic-snaps/id6475014917",
+    "o_que_vende": "QR com vídeo que toca em realidade aumentada sobre a foto impressa, sem baixar app; 72 h grátis e três planos mensais.",
+    "por_que_principal": "É o vendedor mais próximo do formato, mas com tração pequena: 6 avaliações na App Store; sem página achada na Meta.",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Pixelier",
+      "site": "https://apps.apple.com/us/app/pixelier-photo-printing/id1622689753",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Picsified",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: o formato quase não vende lá fora. O 3D em USDZ ficou barato (US$ 0,41) e abre em AR no iPhone sem app, mas falta prova de demanda. O rastreio falha em impressão brilhante. Sede e preço do Kinetic Snaps não verificados.",
+  "fontes": [
+    {
+      "titulo": "App Store EUA: Kinetic Snaps",
+      "url": "https://apps.apple.com/us/app/kinetic-snaps/id6475014917"
+    },
+    {
+      "titulo": "App Store EUA: Pixelier",
+      "url": "https://apps.apple.com/us/app/pixelier-photo-printing/id1622689753"
+    },
+    {
+      "titulo": "Apple: AR Quick Look",
+      "url": "https://developer.apple.com/augmented-reality/quick-look/"
+    }
+  ]
+}

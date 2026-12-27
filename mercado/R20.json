@@ -1,0 +1,97 @@
+{
+  "id": "R20",
+  "ideia": "Programas de força guiados por treinador",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Befit é 5º no top grossing de Saúde e Fitness do BR; o Ladder tem só 111 avaliações e 1 pedido de PT"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "FIT by You (7º) e silBe (11º) já faturam no MX; o Ladder tem ≈0,3% das avaliações dos EUA"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "The Ginger Club (6º) e Bestcycling (9º) no top grossing da ES; o Ladder tem 360 avaliações"
+    }
+  ],
+  "concorrente": {
+    "nome": "Ladder",
+    "site": "https://joinladder.com",
+    "sede": "EUA",
+    "o_que_vende": "Programas de treino de força liderados por coaches, com treino em vídeo para acompanhar e comunidade",
+    "preco": "US$ 29,99–49,99/mês; US$ 179,99–479,99/ano",
+    "por_que_principal": "1º no top grossing de Saúde e Fitness dos EUA, com estimativas de US$ 5,5 a 7,3 mi por mês; ~180 anúncios (estimativa de terceiro, não checada)",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Befit",
+      "site": "https://apps.apple.com/br/app/id6504535443",
+      "meta": {
+        "status": "ok",
+        "pagina": "Befit Global",
+        "page_id": "579556665246995",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=579556665246995",
+        "ativos_total": 189,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 24
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1037878362689070",
+        "dias": 24
+      }
+    },
+    {
+      "nome": "FIT by You",
+      "site": "https://fitbyyou.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "FIT by You",
+        "page_id": "108812618062957",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108812618062957",
+        "ativos_total": 34,
+        "por_pais": {
+          "BR": 0,
+          "MX": 29,
+          "ES": 1,
+          "PT": 0
+        },
+        "mais_antigo_dias": 70
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2157711015121181",
+        "dias": 70
+      }
+    }
+  ],
+  "leitura": "Maior receita do escopo, mas pior brecha: apps de criadores locais já faturam no BR, MX e ES, e a demanda latina pelo Ladder é fraca. Risco: o produto é o treinador humano, e os vídeos pedem legenda ou dublagem.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Ladder, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/1502936453/"
+    },
+    {
+      "titulo": "Top grossing de Saúde e Fitness da App Store do México",
+      "url": "https://itunes.apple.com/mx/rss/topgrossingapplications/limit=100/genre=6013/json"
+    },
+    {
+      "titulo": "Growth Hacking Lab: estudo de caso do Ladder",
+      "url": "https://thegrowthhackinglab.com/case-studies/ladder-4m-revenue-fitness-app/"
+    }
+  ]
+}

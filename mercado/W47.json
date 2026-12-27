@@ -1,0 +1,121 @@
+{
+  "id": "W47",
+  "ideia": "Bordado do pet (ou do casal) em moletom, com desenho de linha feito por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Só vendedores recentes (Bordados Tian, 39 dias; Niduko, 16 dias, a MXN 899): mercado abrindo, sem durável."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Lojas vazias para o formato e nenhuma marca do moletom bordado do pet achada."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Ocupado por bordadeiras locais (Bordatopos há 222 dias); entrar com prévia por IA e prazo menor."
+    }
+  ],
+  "concorrente": {
+    "nome": "Bordatopos",
+    "site": "https://bordatopos.es",
+    "sede": "Espanha",
+    "o_que_vende": "Moletons bordados com o retrato do pet, vendidos como presente que emociona.",
+    "por_que_principal": "É o anunciante local durável nos países de entrada: anúncio de 222 dias na Espanha vendendo exatamente o moletom bordado do pet.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Bordatopos",
+      "page_id": "348376008353453",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=348376008353453",
+      "ativos_total": 27,
+      "por_pais": {
+        "MX": 0,
+        "PT": 0,
+        "ES": 18,
+        "BR": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 222
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1964103034980522",
+      "inicio": "2026-05-19",
+      "dias": 222,
+      "formato": "imagem",
+      "titulo": "¿Buscas un regalo que emocione de verdad?",
+      "texto": "Nada de velas. Nada de tazas genéricas. Una sudadera con su mascota bordada. Hecha solo para ella, con su foto, su perro, su historia. 🎁 Ideal para cumpleaños, San Valentín o simplemente porque sí ✂️ Bordado artesanal…",
+      "cta": "See details",
+      "destino": "https://bordatopos.es/collections/personalizados-mascotas",
+      "pais": "ES",
+      "pagina": "Bordatopos",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Lucy & Lola",
+      "site": "https://lucyandlolashop.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "The Lucy & Lola Shop",
+        "page_id": "109426488281053",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=109426488281053",
+        "ativos_total": 66,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 5
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1166724592809306",
+        "dias": 5
+      }
+    },
+    {
+      "nome": "Bordados Tian",
+      "site": "https://bordadostian.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Bordados Tian",
+        "page_id": "360611717129996",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=360611717129996",
+        "ativos_total": 18,
+        "por_pais": {
+          "BR": 0,
+          "MX": 18,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 40
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1700187671443925",
+        "dias": 40
+      }
+    }
+  ],
+  "leitura": "Prova de compra forte lá fora (a Lucy & Lola declara 75 mil+ clientes) e, no Brasil, a Luv Line vende há 403 dias. Depende de bordado sob demanda com custo não verificado; fidelidade do rosto pequeno e troca por tamanho. Preço não coletado.",
+  "fontes": [
+    {
+      "titulo": "Lucy & Lola",
+      "url": "https://lucyandlolashop.com/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Bordatopos",
+      "url": "https://www.facebook.com/ads/library/?id=1964103034980522"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Luv Line no Brasil",
+      "url": "https://www.facebook.com/ads/library/?id=1560571585130870"
+    }
+  ]
+}

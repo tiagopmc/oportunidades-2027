@@ -1,0 +1,141 @@
+{
+  "id": "K08",
+  "ideia": "Ranking de força e ligas para academia em PT/ES",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Liftoff, só em inglês, tem 2.931 avaliações na loja BR, pedido de português e queixa de R$ 399/ano; não anunciava no país em 23/12, mas em 27/12 já tinha 20 anúncios ativos aqui"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "3.055 avaliações do Liftoff na ES e concorrentes de ranking fracos (CLOUT Tracker, Roxta); ele só começou a anunciar em espanhol em 11/12"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "6.546 avaliações do Liftoff no MX, a maior proporção sobre os EUA da amostra; mas o Fitbod anuncia em espanhol há 288 dias"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita app e criativos de MX e ES; concorrência argentina não checada nesta rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita app e criativos de MX e ES; concorrência colombiana não checada nesta rodada"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 6,
+      "motivo": "Português reaproveita a versão brasileira; a loja de Portugal ficou fora da coleta"
+    }
+  ],
+  "concorrente": {
+    "nome": "Liftoff",
+    "site": "https://liftoffrank.com/",
+    "sede": "EUA",
+    "o_que_vende": "App de musculação que transforma cargas em ranks por grupo muscular, com XP, níveis, sequências e ligas entre amigos; 600+ exercícios",
+    "preco": "US$ 3,99–14,99/mês ou US$ 39,99–79,99/ano; renovação de ~R$ 399/ano no BR",
+    "por_que_principal": "30º no top grossing de Saúde e Fitness dos EUA (23/12/2026) e ~US$ 387 mil em 30 dias (TrendApps, estimativa); 480 anúncios ativos, nenhum no BR",
+    "meta": {
+      "status": "ok",
+      "pagina": "Liftoff app",
+      "page_id": "235745449626682",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=235745449626682",
+      "ativos_total": 1291,
+      "por_pais": {
+        "BR": 20,
+        "ES": 108,
+        "MX": 115,
+        "AR": 106,
+        "CO": 99,
+        "PT": 53,
+        "US": 490
+      },
+      "mais_antigo_dias": 109
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1442511257768474",
+      "inicio": "2026-09-09",
+      "dias": 109,
+      "formato": "vídeo",
+      "titulo": "Finally. The gym has an XP bar ⭐",
+      "texto": "What if leveling your in-game character also leveled you up in real life? The number one reason people quit the gym isn't laziness, it's lag. You put in work but your body doesn't visibly change in the mirror for…",
+      "cta": "Download",
+      "destino": "https://liftoff.go.link/",
+      "pagina": "Liftoff app",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Fitbod",
+      "site": "https://fitbod.me/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Fitbod",
+        "page_id": "1680675265485923",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1680675265485923",
+        "ativos_total": 1858,
+        "por_pais": {
+          "BR": 103,
+          "MX": 107,
+          "ES": 116,
+          "PT": 0
+        },
+        "mais_antigo_dias": 377
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1616774602823502",
+        "dias": 377
+      }
+    },
+    {
+      "nome": "Gym WP",
+      "site": "https://start.gymwp.app/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Gym WP",
+        "page_id": "692211717791746",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=692211717791746",
+        "ativos_total": 14,
+        "por_pais": {
+          "BR": 8,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 33
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=975841651943464",
+        "dias": 33
+      }
+    }
+  ],
+  "leitura": "Brecha no BR: quase ninguém faz ranking de força, embora a categoria de treino seja lotada (Hevy, GymRats). Risco que cresceu: o Liftoff anuncia em espanhol desde 11/12 e, em 27/12, já tinha 20 anúncios ativos no BR; os apps locais podem copiar os ranks, e a receita do modelo é só estimativa.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Liftoff, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/6448081563/"
+    },
+    {
+      "titulo": "Top grossing de Saúde e Fitness da App Store dos EUA",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6013/json"
+    },
+    {
+      "titulo": "Avaliações do Liftoff na App Store do Brasil",
+      "url": "https://itunes.apple.com/br/rss/customerreviews/id=6448081563/sortBy=mostRecent/json"
+    }
+  ]
+}

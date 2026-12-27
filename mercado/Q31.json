@@ -1,0 +1,64 @@
+{
+  "id": "Q31",
+  "ideia": "Backup e troca de sistema de gestão (ERP, PDV e agenda)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Hotel teria de redigitar 5 anos de clientes para sair do sistema (Reclame Aqui); nas lojas nada dedicado em PT"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "O Data Act da UE proíbe taxa de troca de nuvem a partir de 12/01/2027; fornecedores já anunciam que mudar de software dá receio"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Fornecedores anunciam que trocar de sistema não é começar do zero (PULPO, 118 dias); ninguém vende o backup independente"
+    }
+  ],
+  "concorrente": {
+    "nome": "Rewind",
+    "site": "https://rewind.com/",
+    "o_que_vende": "Backup automático de dados de aplicativos SaaS, como QuickBooks e Shopify",
+    "preco": "Por calculadora, sem valor fixo publicado",
+    "por_que_principal": "Prova lá fora que se paga para não perder os dados do SaaS, com investimento da H.I.G.; não há produto parecido em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1880064025980992",
+      "inicio": "2026-06-05",
+      "dias": 205,
+      "formato": "carrossel",
+      "titulo": "MSYS Imob",
+      "texto": "🔁 Pensando em trocar de sistema, mas inseguro com o processo? Você não está sozinho — muitas imobiliárias adiam essa decisão por medo de perder dados, comprometer a operação ou não ter apoio suficiente. No MSYS Imob…",
+      "cta": "Visit Instagram profile",
+      "destino": "http://instagram.com/msysimob",
+      "pais": "BR",
+      "pagina": "MSYS Imob",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [],
+  "leitura": "Brecha: a dor de ficar preso ao fornecedor aparece no BR e a UE abre a porta em 2027, mas ninguém vende backup e mudança independentes em PT/ES. Risco: depende da API de cada fornecedor, que pode ser cortada, e da segurança dos dados.",
+  "fontes": [
+    {
+      "titulo": "Rewind: preços",
+      "url": "https://rewind.com/pricing/"
+    },
+    {
+      "titulo": "Data Act da UE (Regulamento 2023/2854)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng"
+    },
+    {
+      "titulo": "Migração de dados travada no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/app-sistemas/venda-nao-condiz-com-a-entrega-implantacao-falha-migracao-de-dados-complexa-e-multa-de-cancelamento-abusiva-de-sistema-hoteleiro_AEXenQrP1M3uFoQf/"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "Q11-S",
+  "ideia": "Guardião dos pais do lado do idoso: check-up de extratos, check-in diário e alerta à família (sob condição do Q11)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "5,66 mi de idosos moram sós (Censo 2022) e 6,23 mi de aposentados contestaram descontos do INSS; na Meta só advogados; 8 clones de check-in sem avaliação"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Na App Store ES os 2 clones de check-in diário têm no máximo 1 avaliação; na Meta só teleassistência (DomusVi, 57 dias)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "Apps de alerta e de check-in para idosos com 0 avaliações; Carefull e EverSafe só atendem os EUA"
+    }
+  ],
+  "concorrente": {
+    "nome": "Carefull",
+    "site": "https://www.getcarefull.com/",
+    "sede": "EUA",
+    "o_que_vende": "Monitora as contas de idosos contra golpe e erro e avisa a família",
+    "preco": "US$ 29,99/mês para 2 pessoas",
+    "por_que_principal": "Prova que a família paga pela segurança financeira do idoso: US$ 19,7 mi captados. Sem página com anúncio ativo achada e migrando para bancos (B2B2C)",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Snug",
+      "site": "https://apps.apple.com/us/app/snug-daily-safety-check-in/id1122758716",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "TeleHelp",
+      "meta": {
+        "status": "ok",
+        "pagina": "TeleHelp",
+        "page_id": "589473807763607",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=589473807763607",
+        "ativos_total": 77,
+        "por_pais": {
+          "BR": 76,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 200
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1054439420242234",
+        "dias": 200
+      }
+    }
+  ],
+  "leitura": "Brecha: o idoso que mora só e o filho que paga não têm produto em PT/ES; na mídia só advogados de INSS e teleassistência. Risco: consentimento do idoso, nunca pedir senha do gov.br, ligação de IA que se identifica e prazo do INSS já encerrado.",
+  "fontes": [
+    {
+      "titulo": "Carefull",
+      "url": "https://www.getcarefull.com/"
+    },
+    {
+      "titulo": "O app chinês de check-in diário (Euronews, 14/01/2026)",
+      "url": "https://www.euronews.com/next/2026/01/14/what-is-the-are-you-dead-app-and-why-is-it-so-popular-in-china-and-beyond"
+    },
+    {
+      "titulo": "Mais idosos vivem sozinhos, diz o Censo (IstoÉ)",
+      "url": "https://istoe.com.br/mais-idosos-vivem-sozinhos-no-brasil-revela-censo-do-ibge"
+    }
+  ]
+}

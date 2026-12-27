@@ -1,0 +1,57 @@
+{
+  "id": "Q47",
+  "ideia": "Saída limpa de faculdade e curso EAD",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Escola cobrou R$ 3.024 de quem desistiu 12 dias depois (27/04/2026); lojas vazias e Meta só com ruído"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "A CEAC tem 15% de avaliações de 1 estrela no Trustpilot ES; lojas vazias para sair de curso"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Depois: lojas vazias e Meta só com ruído para «darse de baja»; o México não foi pesquisado a fundo"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Ninguém vende a saída de curso; as buscas na Meta só trazem academias e ruído",
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1150737263972596",
+      "inicio": "2026-10-26",
+      "dias": 62,
+      "formato": "imagem",
+      "titulo": "Curso + Conversação = R$39 ao mês",
+      "texto": "Curso + Conversação = R$39 ao mês",
+      "cta": "See details",
+      "destino": "https://promocao.englishbay.com.br/",
+      "pais": "BR",
+      "pagina": "EnglishBay",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [],
+  "leitura": "Sem concorrente claro: a dor aparece em casos isolados e ninguém vende a saída de curso. Risco: o arrependimento em 7 dias já é grátis pelo mesmo canal, não há evidência de pagamento e as regras do EAD mudam até ~05/2027.",
+  "fontes": [
+    {
+      "titulo": "Cobrança após cancelamento de pós no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/ebpos-escola-brasileira-de-pos-graduacao/insatisfacao-com-cancelamento-de-matricula-e-cobranca-abusiva-de-pos-graduacao_b4hkkCqx69dEjvw8/"
+    },
+    {
+      "titulo": "CEAC no Trustpilot Espanha",
+      "url": "https://es.trustpilot.com/review/www.ceac.es"
+    },
+    {
+      "titulo": "Decreto 12.456/2025 (EAD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12456.htm"
+    }
+  ]
+}

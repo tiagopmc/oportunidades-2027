@@ -1,0 +1,82 @@
+{
+  "id": "Q45",
+  "ideia": "Robô que reserva citas de imigração e de consulado (vetado)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "Cita de Extranjería de 8 a 14 semanas e mercado negro de € 50 a 200 por cita; o Interior reconheceu o colapso da web"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Depois: 319 anúncios de «AIMA»; vale só a versão sem robô (Q45-S)"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "Depois: quem vai emigrar começa no BR («imigração» com 2.240 anúncios); vale só a versão sem robô"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Quem vende a cita hoje são revendedores ilegais (€ 15 a 200); nenhuma empresa legal faz isso",
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2628910930942501",
+      "inicio": "2026-12-06",
+      "dias": 21,
+      "formato": "imagem",
+      "titulo": "Cita Previa Extranjería Rápida",
+      "texto": "Cita Previa de Extranjería en 24 horas!",
+      "cta": "Contact us",
+      "destino": "https://t.me/cita_extranjeria",
+      "pais": "ES",
+      "pagina": "DBAS Agency",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Extranjería App",
+      "site": "https://apps.apple.com/app/id6450997467",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Unik Abogados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Unik Abogados",
+        "page_id": "110475121969714",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110475121969714",
+        "ativos_total": 4,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 4,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1137
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=653865203607168",
+        "dias": 1137
+      }
+    }
+  ],
+  "leitura": "Vetado: a Polícia Nacional prendeu 21 pessoas por robôs que vendiam citas, tratados como dano informático. O espaço é dos revendedores ilegais; teste só a versão Q45-S, que prepara o dossiê e avisa sem reservar.",
+  "fontes": [
+    {
+      "titulo": "Polícia Nacional desarticula venda de citas por robôs (Ministério do Interior)",
+      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-la-venta-fraudulenta-de-citas-de-extranjeria-mediante-bots/"
+    },
+    {
+      "titulo": "Interior reconhece o colapso da web de Extranjería (Vozpópuli)",
+      "url": "https://www.vozpopuli.com/espana/politica/interior-reconoce-el-colapso-en-la-web-de-extranjeria-por-el-mercado-negro-de-citas.html"
+    }
+  ]
+}

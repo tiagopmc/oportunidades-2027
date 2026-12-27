@@ -1,0 +1,136 @@
+{
+  "id": "K06-S",
+  "ideia": "Copiloto de vagas com envio pelo usuário + simulador de entrevista por voz (sob condição do K06)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A AIApply anuncia só em inglês e os locais têm poucos dias (ParakeetAI, Resllo); «entrevista de emprego» caiu a 0,45 em 5 anos"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, a AIApply em inglês e páginas de vagas remotas; no Play, Computrabajo, Indeed e Glassdoor"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Espanhol reaproveita o simulador do MX; não checado nesta rodada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Espanhol reaproveita o simulador do MX; não checado nesta rodada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Na Meta, AIApply em inglês, ESSAE Formación e Cluely; o InfoJobs proíbe automação, então o envio fica com o candidato"
+    }
+  ],
+  "concorrente": {
+    "nome": "Final Round AI",
+    "site": "https://www.finalroundai.com/",
+    "sede": "EUA",
+    "o_que_vende": "Copiloto e simulador de entrevista com IA para quem procura emprego; diz ter pagantes em mais de 150 países",
+    "preco": "A partir de US$ 25/mês, sem teste grátis",
+    "por_que_principal": "Foi de US$ 1 mi a US$ 10 mi de ARR entre 01/2024 e 08/2025 (ARR.Club, estimativa); é a maior prova de receita da categoria, mas tem só 13 anúncios, 10 deles nos EUA",
+    "meta": {
+      "status": "ok",
+      "pagina": "Final Round AI",
+      "page_id": "132212573314144",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=132212573314144",
+      "ativos_total": 13,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "AR": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 10
+      },
+      "mais_antigo_dias": 30
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1815920843000382",
+      "inicio": "2026-11-27",
+      "dias": 30,
+      "formato": "vídeo",
+      "titulo": "Ace Interviews with AI Power",
+      "texto": "Crush your dream job interview with Final Round AI",
+      "cta": "Subscribe",
+      "destino": "https://www.finalroundai.com/",
+      "pais": "US",
+      "pagina": "Final Round AI",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "AI Apply",
+      "site": "https://aiapply.co/",
+      "meta": {
+        "status": "ok",
+        "pagina": "AI Apply",
+        "page_id": "156455650886383",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=156455650886383",
+        "ativos_total": 418,
+        "por_pais": {
+          "BR": 94,
+          "MX": 94,
+          "ES": 94,
+          "PT": 91
+        },
+        "mais_antigo_dias": 215
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1322117609986431",
+        "dias": 215
+      }
+    },
+    {
+      "nome": "Tsenta",
+      "site": "https://tsenta.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Singh in USA",
+        "page_id": "1177104278811699",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1177104278811699",
+        "ativos_total": 13,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 136
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2556149754848162",
+        "dias": 136
+      }
+    }
+  ],
+  "leitura": "Versão segura: o copiloto acha a vaga e adapta o currículo, mas o envio fica com o candidato. Concorrente ativo: a AIApply, com 90–94 anúncios em inglês em BR, MX e ES. Risco: simular entrevista num chat grátis é commodity, e quem é contratado cancela.",
+  "fontes": [
+    {
+      "titulo": "ARR.Club: evolução de receita da Final Round AI",
+      "url": "https://www.arr.club/final-round"
+    },
+    {
+      "titulo": "Y Combinator: Tsenta",
+      "url": "https://www.ycombinator.com/companies/tsenta"
+    },
+    {
+      "titulo": "Anúncio da AIApply na Biblioteca da Meta (211 dias)",
+      "url": "https://www.facebook.com/ads/library/?id=1322117609986431"
+    }
+  ]
+}

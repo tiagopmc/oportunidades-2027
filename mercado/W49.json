@@ -1,0 +1,115 @@
+{
+  "id": "W49",
+  "ideia": "Estudo alinhado ao material da escola, vendido aos pais",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Reforço on-line anuncia (Reforcei há 121 dias), mas ninguém segue o livro da escola como o líder holandês."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Os anúncios de apoio às tarefas são de centros locais; nenhum app por currículo anuncia."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "La Pizarra en Casa anuncia há 111 dias; o StudyGo não chegou."
+    }
+  ],
+  "concorrente": {
+    "nome": "StudyGo",
+    "site": "https://studygo.com",
+    "sede": "Holanda",
+    "o_que_vende": "Estudo ligado aos livros da escola: 8.000 vídeos, 100.000 questões e reforço on-line ilimitado, com 7 dias grátis.",
+    "por_que_principal": "É o app mais durável da coleta: 341 anúncios, 29 de 30 com 60+ dias (até 212), e 4,99 mi de alcance na Holanda; nenhum nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "StudyGo",
+      "page_id": "185245904829908",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=185245904829908",
+      "ativos_total": 341,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 212
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=971859628891185",
+      "inicio": "2026-05-29",
+      "dias": 212,
+      "formato": "imagem",
+      "titulo": "Probeer nu 7 dagen gratis",
+      "texto": "Heeft je kind moeite met schoolvakken? Met StudyGo Pro ondersteun je je kind met online bijles. ✅ Plan makkelijk in je wil 💻 Volg onbeperkt online bijles 📚 Extra ondersteuning met uitlegvideo's en oefenvragen Je kunt…",
+      "cta": "See details",
+      "destino": "https://studygo.com/nl/bijles/",
+      "pagina": "StudyGo",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Reforcei",
+      "meta": {
+        "status": "ok",
+        "pagina": "Reforcei",
+        "page_id": "1232719716589735",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1232719716589735",
+        "ativos_total": 13,
+        "por_pais": {
+          "BR": 11,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 121
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2572991659795530",
+        "dias": 121
+      }
+    },
+    {
+      "nome": "La Pizarra en Casa",
+      "site": "https://lapizarraencasa.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "La Pizarra en Casa",
+        "page_id": "108717800877526",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108717800877526",
+        "ativos_total": 7,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 4,
+          "PT": 0
+        },
+        "mais_antigo_dias": 111
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1062499356526977",
+        "dias": 111
+      }
+    }
+  ],
+  "leitura": "Modelo preso ao currículo local: exige conteúdo por país, e o líder tem 8 mil vídeos. Mercado ocupado e Brainly forte nas lojas. O ECA Digital exige supervisão parental; anúncio para os pais, sem perfilar menores. Preço não coletado.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: StudyGo",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=185245904829908"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da La Pizarra en Casa",
+      "url": "https://www.facebook.com/ads/library/?id=2128895231353550"
+    }
+  ]
+}

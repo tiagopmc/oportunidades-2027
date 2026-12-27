@@ -1,0 +1,114 @@
+{
+  "id": "P12",
+  "ideia": "Acessibilidade corrigida no código (sem overlay) para lojas Shopify pequenas",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 1,
+      "motivo": "5.114 ações de acessibilidade em 2025, 70% contra e-commerce e 64% contra empresas com menos de US$ 25 mi, sem isenção para micro"
+    },
+    {
+      "cc": "DE",
+      "pais": "Alemanha",
+      "prioridade": 2,
+      "motivo": "Fiscalização do EAA ativa desde 26/09/2025, sem multa relatada; o teto citado vai de € 100 mil a € 500 mil"
+    },
+    {
+      "cc": "FR",
+      "pais": "França",
+      "prioridade": 3,
+      "motivo": "Carrefour condenado em Caen (04/06/2026) a € 500/dia após 6 meses; multa máxima de € 300 mil"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Multa máxima de € 1 milhão, a maior da lista; a busca em espanhol não achou anunciante de correção no código"
+    },
+    {
+      "cc": "IT",
+      "pais": "Itália",
+      "prioridade": 5,
+      "motivo": "Canal de denúncias da AgID desde 11/03/2026 e multa de até € 40 mil ou 5%; o widget da Aruba ancora o preço em € 29/ano"
+    },
+    {
+      "cc": "NL",
+      "pais": "Países Baixos",
+      "prioridade": 6,
+      "motivo": "Autodeclaração de acessibilidade obrigatória desde 15/10/2025 e multa de até € 103 mil; quase ninguém anuncia na Meta"
+    }
+  ],
+  "concorrente": {
+    "nome": "TestParty",
+    "site": "https://testparty.ai/",
+    "o_que_vende": "App que varre e corrige no código-fonte do tema as falhas WCAG de lojas Shopify, WordPress e Drupal, sem overlay",
+    "preco": "Pro ~US$ 599/mês na Shopify; varredura da home grátis",
+    "por_que_principal": "Já vende a correção no código para Shopify (nota 5,0, 28 avaliações a ~US$ 599/mês, '200+ brands' declarado) e deixa vazio o degrau da loja pequena",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "accessiBe",
+      "site": "https://accessibe.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "accessiBe",
+        "page_id": "1064341897086118",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1064341897086118",
+        "ativos_total": 8,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 21
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1470004171243635",
+        "dias": 21
+      }
+    },
+    {
+      "nome": "AccessiBit",
+      "site": "https://accessibit.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "AccessiBit",
+        "page_id": "102433212788061",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102433212788061",
+        "ativos_total": 8,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 66
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1882991039802257",
+        "dias": 66
+      }
+    }
+  ],
+  "leitura": "Dor paga nos EUA e degrau de preço vazio entre o overlay (US$ 490/ano) e o TestParty (~US$ 599/mês). O canal não é a Meta: a accessiBe tem 6 anúncios. Risco: prometer conformidade, pela qual a FTC multou a accessiBe em US$ 1 mi.",
+  "fontes": [
+    {
+      "titulo": "TestParty na Shopify App Store",
+      "url": "https://apps.shopify.com/testparty"
+    },
+    {
+      "titulo": "Relatório de ações de acessibilidade de 2025 (UsableNet)",
+      "url": "https://info.usablenet.com/2025-year-end-digital-accessibility-lawsuit-report-plain-text"
+    },
+    {
+      "titulo": "Fiscalização do EAA por país (Level Access)",
+      "url": "https://www.levelaccess.com/compliance-overview/european-accessibility-act-eaa/"
+    }
+  ]
+}

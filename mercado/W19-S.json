@@ -1,0 +1,126 @@
+{
+  "id": "W19-S",
+  "ideia": "Guia de introdução alimentar com nutricionista responsável; a foto só identifica o alimento",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Demanda provada: 1.594 anúncios de 'introdução alimentar', com infoprodutos de até 841 dias; nenhum app anuncia."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "175 anúncios de cursos e receitas e nenhum app; o Solid Starts só traduziu o título no México."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Guias e cursos de BLW anunciam (74 dias); o Solid Starts tem ficha em espanhol no Google Play."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "106 anúncios de infoprodutos (até 347 dias) e nenhum app; mesmo idioma do Brasil."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "98 anúncios de cursos e produtos para bebê; nenhum app de introdução alimentar."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "138 anúncios, quase todos de pediatria e lojas; nenhum app anuncia."
+    }
+  ],
+  "concorrente": {
+    "nome": "Solid Starts",
+    "site": "https://solidstarts.com",
+    "sede": "EUA",
+    "o_que_vende": "App de introdução alimentar do bebê, com conteúdo por alimento e assistente de IA; interface só em inglês.",
+    "preco": "US$ 19,99/mês ou US$ 99,99/ano; MXN 399/mês no México",
+    "por_que_principal": "É o líder que prova o modelo: ~US$ 500 a 608 mil por mês (duas estimativas de terceiros) e 49.173 avaliações nos EUA; só anuncia nos EUA (26 anúncios).",
+    "meta": {
+      "status": "ok",
+      "pagina": "Solid Starts",
+      "page_id": "102312321163259",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102312321163259",
+      "ativos_total": 27,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "AR": 0,
+        "CO": 0,
+        "US": 26
+      },
+      "mais_antigo_dias": 48
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4548621308800193",
+      "inicio": "2026-11-09",
+      "dias": 48,
+      "formato": "imagem",
+      "titulo": "Trusted by 6M+ Parents Worldwide",
+      "texto": "Wondering how best to serve yogurt for a 6-month-old, or what gagging vs. choking looks like? Solid Starts gives you step-by-step guidance on 500+ foods, built by pediatricians, feeding therapists, and swallowing…",
+      "cta": "Download",
+      "destino": "https://try.solidstarts.com/venus/08-24-2026_lw_lp3",
+      "pais": "US",
+      "pagina": "Solid Starts",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Pratinho",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Recetas para Peques + BLW",
+      "site": "https://recetasparapeques.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Recetas para Peques + BLW",
+        "page_id": "885972261255463",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=885972261255463",
+        "ativos_total": 19,
+        "por_pais": {
+          "BR": 0,
+          "MX": 9,
+          "ES": 8,
+          "PT": 0
+        },
+        "mais_antigo_dias": 74
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1827938124882672",
+        "dias": 74
+      }
+    }
+  ],
+  "leitura": "Versão segura: guia educativo revisado por nutricionista responsável e foto só para achar o alimento. A mídia é dos infoprodutos de nutricionistas, que já vendem a mesma entrega. Sem afiliado de fórmula, mamadeira ou bico (NBCAL).",
+  "fontes": [
+    {
+      "titulo": "trendapps: Solid Starts",
+      "url": "https://trendapps.dev/app/ios/1564189151/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio de Recetas para Peques + BLW",
+      "url": "https://www.facebook.com/ads/library/?id=1827938124882672"
+    },
+    {
+      "titulo": "NBCAL (Lei 11.265/2006)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11265.htm"
+    }
+  ]
+}

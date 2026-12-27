@@ -1,0 +1,116 @@
+{
+  "id": "W48",
+  "ideia": "Parede de quadros montada por IA com as fotos do celular",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 1,
+      "motivo": "Entrantes recentes (Emotiles, 28 dias) e quadros artesanais; a parede montada por IA não tem dono."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Saal Digital há 89 dias e Mixtiles e Emotiles entraram há 15 a 18 dias; o Wallpoet não chegou."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Prioridade menor: o anunciante mais antigo é o Recuadro.co, com 107 dias, e o Wallpoet não anuncia."
+    }
+  ],
+  "concorrente": {
+    "nome": "Wallpoet",
+    "site": "https://wallpoet.com",
+    "sede": "Europa (maior alcance na Suécia)",
+    "o_que_vende": "Parede de quadros com as fotos do celular, com sugestão automática de composição, filtros e gabarito para pendurar.",
+    "por_que_principal": "É o mais longevo do formato na Meta: anúncio de 905 dias e 3,48 mi de alcance na UE, com sugestão automática de composição; nenhum anúncio nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Wallpoet",
+      "page_id": "2230797663645690",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2230797663645690",
+      "ativos_total": 70,
+      "por_pais": {
+        "PT": 0,
+        "ES": 0,
+        "CO": 0,
+        "BR": 0,
+        "MX": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 905
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1000736561520280",
+      "inicio": "2024-07-05",
+      "dias": 905,
+      "formato": "imagem",
+      "titulo": "Gör konst av dina foton",
+      "texto": "Hej! Mitt namn är Erik. Våren 2016 gifte sig jag och min fru i en villa i underbara Toscana i Italien 🇮🇹 Ett minne för livet! Några år senare ville jag sätta upp ett FOTO från bröllopet på vår tavelvägg. Jag hade…",
+      "cta": "Shop now",
+      "destino": "https://wallpoet.com/sv/create/",
+      "pagina": "Wallpoet",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Mixtiles",
+      "site": "https://mixtiles.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Mixtiles",
+        "page_id": "809772659057569",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=809772659057569",
+        "ativos_total": 1457,
+        "por_pais": {
+          "BR": 0,
+          "MX": 19,
+          "ES": 106,
+          "PT": 74
+        },
+        "mais_antigo_dias": 689
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=489871710824590",
+        "dias": 689
+      }
+    },
+    {
+      "nome": "Saal Digital España",
+      "meta": {
+        "status": "ok",
+        "pagina": "Saal Digital España",
+        "page_id": "1534860103427370",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1534860103427370",
+        "ativos_total": 43,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 41,
+          "PT": 0
+        },
+        "mais_antigo_dias": 144
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1036600642450749",
+        "dias": 144
+      }
+    }
+  ],
+  "leitura": "Lotado nos 6 países (89 a 1.348 dias), com laboratórios locais fortes; a composição por IA é o único diferencial. Moldura, frete e quebra pesam. Sede exata e preço do Wallpoet não verificados.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Wallpoet",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2230797663645690"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Saal Digital na Espanha",
+      "url": "https://www.facebook.com/ads/library/?id=4571689569741647"
+    }
+  ]
+}

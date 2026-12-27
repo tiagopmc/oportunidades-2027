@@ -1,0 +1,96 @@
+{
+  "id": "W14",
+  "ideia": "Fotógrafo de IA: câmera que guia pose e enquadramento, com modo namorado",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app do formato anuncia; há 10 clones de 2026 na loja do Brasil, com 0 a 32 avaliações e sem tração."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, só câmeras de segurança e fotógrafos; nas lojas, clones sem tração."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anunciante do formato; os anúncios de 'cómo posar' são de fotógrafos."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Só 1 anúncio irrelevante na frase exata em Portugal; formato sem dono."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Zero anúncios nas frases de poses na Argentina."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Zero anúncios nas frases de poses na Colômbia."
+    }
+  ],
+  "concorrente": {
+    "nome": "Doka",
+    "site": "https://apps.apple.com/cn/app/id6751240418",
+    "sede": "China",
+    "o_que_vende": "Câmera com 'fotógrafo de IA' que indica composição e pose e faz retoque; sem português.",
+    "preco": "¥ 19,90/mês; ¥ 58 ou 149/ano; ¥ 88 vitalício",
+    "por_que_principal": "Prova que a câmera guiada vira assinatura: 24º em faturamento de Foto e Vídeo na China em 26/12/2026, com 3.065 avaliações; tem só 2 avaliações no Brasil.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1190911213736434",
+      "inicio": "2026-12-21",
+      "dias": 6,
+      "formato": "vídeo",
+      "texto": "POSES PARA FOTOS DE SELFIE + dica de iluminação com @mercadolivre Ahh, e corre para o app que está tendo varias promoções de black friday 🤩😮‍💨 ID: N1KPQB-0NRW @mercadolivre #MeusFavsDoMercadoLivre #MercadoLivre",
+      "cta": "Shop now",
+      "destino": "https://www.mercadolivre.com.br/home/recommendations/pom",
+      "pais": "BR",
+      "pagina": "Fernanda - videos",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "GudoCam",
+      "site": "https://apps.apple.com/kr/app/id6759212077",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Posera",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Sinal pago só na Ásia, por posição e preço, sem receita absoluta. Em PT/ES a brecha é de distribuição, porque os clones já existem. Risco: o Google pôs o Camera Coach no Pixel 10 Pro e o sistema pode absorver o recurso.",
+  "fontes": [
+    {
+      "titulo": "App Store China: Doka",
+      "url": "https://apps.apple.com/cn/app/id6751240418"
+    },
+    {
+      "titulo": "App Store Coreia: GudoCam",
+      "url": "https://apps.apple.com/kr/app/id6759212077"
+    },
+    {
+      "titulo": "Google: Camera Coach",
+      "url": "https://blog.google/products/pixel/how-to-use-camera-coach/"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "R03",
+  "ideia": "Busca reversa de imagem contra golpe do amor e perfil falso",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O LensAI já capta o BR (178 avaliações em PT), prova de que o brasileiro paga o utilitário; o ângulo golpe do amor diferencia"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Mesmo ângulo de perfil falso em espanhol; concorrência mexicana não checada"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Mesmo ângulo de perfil falso em espanhol; concorrência espanhola não checada"
+    }
+  ],
+  "concorrente": {
+    "nome": "LensAI",
+    "site": "https://apps.apple.com/app/id6742223442",
+    "sede": "EUA",
+    "o_que_vende": "App iOS que procura imagens parecidas em vários buscadores; grátis até 3 buscas por dia",
+    "preco": "US$ 4,99/semana, 12,99/mês, 39,99/ano ou 59,99 vitalício",
+    "por_que_principal": "MRR de US$ 41.159 verificado pela App Store, +12,5% em 30 dias (TrustMRR, 23/12/2026), com margem de 100%, o que sugere crescimento orgânico",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Google Lens",
+      "site": "https://lens.google/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Prova de que o BR paga utilitário americano, mas brecha pequena: o LensAI já está em PT e o Google Lens é grátis. Diferença possível: ângulo de golpe do amor e perfil falso. Risco: LGPD e privacidade. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: LensAI, receita verificada",
+      "url": "https://trustmrr.com/startup/lensai-reverse-image-search.md"
+    },
+    {
+      "titulo": "App Store BR: ficha e avaliações do LensAI",
+      "url": "https://itunes.apple.com/lookup?id=6760366949,6742223442,1487761500&country=br"
+    }
+  ]
+}

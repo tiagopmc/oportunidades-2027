@@ -1,0 +1,55 @@
+{
+  "id": "C2-02",
+  "ideia": "Clipe automático da aula de surf vendido ao aluno pelo WhatsApp",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Fotop prova que o brasileiro compra foto esportiva (categoria Surf); clipe automático na aula do mar não apareceu (a)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Alunos de surf quase todos estrangeiros ('99% são estrangeiros' numa escola), que compram por impulso no fim da aula"
+    }
+  ],
+  "concorrente": {
+    "nome": "Fotop",
+    "site": "https://www.fotop.com.br/",
+    "sede": "Brasil",
+    "o_que_vende": "Marketplace de fotos esportivas: fotógrafos vendem as fotos dos eventos aos atletas, com categoria de surf",
+    "preco": "Sem mensalidade para o fotógrafo",
+    "por_que_principal": "Domina o país de entrada: prova que o brasileiro compra foto esportiva ('+32k' fotógrafos, categoria Surf); clipe automático na aula do mar não apareceu",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "CheckMySurf",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Flowstate",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Pagamento só provado em piscinas de ondas (US$ 2 por foto, cesta 16% maior). No mar, filmar e separar cada aluno é o risco técnico, e reconhecimento facial e imagem de menor esbarram na LGPD e no RGPD.",
+  "fontes": [
+    {
+      "titulo": "Wavepool Mag sobre fotos na Flowstate",
+      "url": "https://wavepoolmag.com/flowstate-adds-photography-to-their-product-offerings/"
+    },
+    {
+      "titulo": "Fotop",
+      "url": "https://www.fotop.com.br/"
+    }
+  ]
+}

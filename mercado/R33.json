@@ -1,0 +1,72 @@
+{
+  "id": "R33",
+  "ideia": "Modelos mecânicos de madeira",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Brasil não aparece no seletor de países da Ugears; concorrência local não verificada"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O México já aparece no seletor da Ugears; o espaço depende de produção local e preço"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Ugears",
+    "site": "https://ugearsmodels.com/",
+    "sede": "Ucrânia",
+    "o_que_vende": "Kits de madeira cortada a laser que montam, sem cola, mecanismos que se movem",
+    "por_que_principal": "US$ 1,4 mi em 6 campanhas no Kickstarter (2015–2018, declarado) e varejo na FNAC e no El Corte Inglés; receita atual não achada",
+    "meta": {
+      "status": "ok",
+      "pagina": "Ugears",
+      "page_id": "1462603770681943",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1462603770681943",
+      "ativos_total": 273,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "ES": 22,
+        "PT": 0,
+        "US": 49
+      },
+      "mais_antigo_dias": 650
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1154346195902544",
+      "inicio": "2025-03-17",
+      "dias": 650,
+      "formato": "dinâmico",
+      "titulo": "Дерев'яні 3D-пазли, що дарують теплі спогади",
+      "texto": "Дайте волю своєму внутрішньому творцю з 3D-пазлами Ugears. Моделі складаються без клею, готові до розфарбовування.",
+      "cta": "Shop now",
+      "destino": "https://ugears.ua/",
+      "pagina": "Ugears",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [],
+  "leitura": "Prova fraca: só o crowdfunding de 2015–2018, sem receita atual. É físico e a IA acrescenta pouco. Risco: produção, propriedade do design e tíquete contra o CAC. Preço da Ugears não verificado.",
+  "fontes": [
+    {
+      "titulo": "Ugears: história e campanhas",
+      "url": "https://ugearsmodels.com/pages/about"
+    },
+    {
+      "titulo": "Kyiv Post: campanha da Ugears",
+      "url": "https://www.kyivpost.com/technology/ukrainian-startup-ugears-crowdfunds-74000-new-range-wooden-models.html"
+    }
+  ]
+}

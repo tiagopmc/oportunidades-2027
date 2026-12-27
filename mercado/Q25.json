@@ -1,0 +1,127 @@
+{
+  "id": "Q25",
+  "ideia": "Contestação de negativação indevida, sem prometer limpar nome",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Banco de Dados e Cadastro é o 3º segmento do consumidor.gov.br; nas lojas ninguém contesta registro, só Serasa e negociação"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 2,
+      "motivo": "«Como Salir del Veraz» anuncia há 1.435 dias e outro estudo há 301: a dor se paga em anúncio"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "A Data Integral anuncia «limpia tu historial» em Datacrédito há 211 dias; o termo «Datacrédito» tem 1.031 anúncios"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "O próprio Buró de Crédito anuncia há 701 dias e ninguém vende a contestação; lojas só com birôs e empréstimos"
+    }
+  ],
+  "concorrente": {
+    "nome": "Serasa",
+    "site": "https://www.serasa.com.br/",
+    "sede": "Brasil",
+    "o_que_vende": "Consulta de CPF e negociação de dívidas com credores parceiros (Feirão Limpa Nome)",
+    "preco": "Negociação com parcelas a partir de R$ 9,90/mês",
+    "por_que_principal": "Domina a atenção no BR: 375 anúncios ativos (até 394 dias) e 806 mil avaliações na App Store; negocia a dívida, mas não contesta o registro",
+    "meta": {
+      "status": "ok",
+      "pagina": "Serasa",
+      "page_id": "327885000605205",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=327885000605205",
+      "ativos_total": 379,
+      "por_pais": {
+        "BR": 243,
+        "AR": 0,
+        "CO": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 601
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=702058225533187",
+      "inicio": "2025-05-05",
+      "dias": 601,
+      "formato": "dinâmico",
+      "titulo": "Facilite sua vida financeira.",
+      "texto": "Baixe o app da Serasa e tenha tudo para organizar sua vida financeira em um só lugar!",
+      "cta": "Install now",
+      "destino": "http://play.google.com/store/apps/details?id=br.com.serasaexperian.consumidor",
+      "pagina": "Serasa",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Eleven - Limpa Nome",
+      "meta": {
+        "status": "ok",
+        "pagina": "Eleven - Limpa Nome",
+        "page_id": "486717687853935",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=486717687853935",
+        "ativos_total": 27,
+        "por_pais": {
+          "BR": 13,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 493
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1699216450788032",
+        "dias": 493
+      }
+    },
+    {
+      "nome": "Como Salir del Veraz",
+      "meta": {
+        "status": "ok",
+        "pagina": "Credixit",
+        "page_id": "106002608552448",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106002608552448",
+        "ativos_total": 8,
+        "por_pais": {
+          "BR": 0,
+          "MX": 1,
+          "ES": 1,
+          "PT": 0
+        },
+        "mais_antigo_dias": 1438
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=8896706453702676",
+        "dias": 1438
+      }
+    }
+  ],
+  "leitura": "Brecha: quem anuncia com longevidade são assessorias de limpa nome (até 1.435 dias na AR) e ninguém vende a contestação do registro. Risco: a Meta proíbe prometer remover dado do relatório, a Súmula 385 tira o dano moral de quem tem outra negativação e não vender petição.",
+  "fontes": [
+    {
+      "titulo": "CFPB: relatório anual sobre relatórios de crédito",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf"
+    },
+    {
+      "titulo": "Meta: práticas comerciais proibidas",
+      "url": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/"
+    },
+    {
+      "titulo": "Boletim consumidor.gov.br 2025",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/Biblioteca/boletins-1/boletim-consumidor-gov-br-2025-vfinal.pdf"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "R29",
+  "ideia": "Apresentador de live por IA para vendedores (sobrepõe C2-29)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nada nas lojas BR para apresentador de live por IA; a checagem é fraca, porque o serviço B2B não vive na loja"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nada nas lojas MX; regras do TikTok Shop para avatar não foram pesquisadas"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "outros": [],
+  "leitura": "A prova vem da China: avatares da Baidu venderam ~US$ 7,65 mi numa live de 6+ horas (declarado). No BR e no MX nenhum fornecedor foi achado, então não há concorrente claro. Risco: quem controla a live pode proibir (Douyin) ou dar de graça (JD).",
+  "fontes": [
+    {
+      "titulo": "CNBC via NBC LA: live com avatares da Baidu",
+      "url": "https://www.nbclosangeles.com/news/business/money-report/ai-humans-in-china-just-proved-they-are-better-influencers-it-only-took-a-duo-7-hours-to-rake-in-more-than-7-million/3727949/?os=v"
+    },
+    {
+      "titulo": "Inside Retail Asia: JD oferece o serviço de graça",
+      "url": "https://insideretail.asia/2026/09/24/chinas-lipstick-king-takes-on-slower-growth-ai-disruption-in-livestream-retail/"
+    }
+  ]
+}

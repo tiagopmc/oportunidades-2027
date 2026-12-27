@@ -1,0 +1,142 @@
+{
+  "id": "P02",
+  "ideia": "Figura 3D colorida do desenho da criança (físico sob demanda)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum anunciante vende figura do desenho; só canetas 3D usam o gancho 'o desenho do seu filho em 3D' (a)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nenhum anunciante de figura ou pelúcia do desenho nas buscas (a)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anunciante nas buscas (a); a Figura3D.ai já envia para a UE desde dez/2026"
+    },
+    {
+      "cc": "FR",
+      "pais": "França",
+      "prioridade": 4,
+      "motivo": "Nenhum anunciante para 'dessin de votre enfant' (a); a Budsies não anuncia fora dos EUA"
+    },
+    {
+      "cc": "IT",
+      "pais": "Itália",
+      "prioridade": 5,
+      "motivo": "Nenhum anunciante para 'disegno di tuo figlio' (a)"
+    },
+    {
+      "cc": "DE",
+      "pais": "Alemanha",
+      "prioridade": 6,
+      "motivo": "Nenhum anunciante do produto para 'Kinderzeichnung' (a); o checkout alemão pede PayPal, 33% do e-commerce"
+    }
+  ],
+  "concorrente": {
+    "nome": "Figura3D.ai",
+    "site": "https://figura3d.ai",
+    "o_que_vende": "Figura 3D colorida do desenho da criança, com prévia em imagem e modelo 3D antes de pagar; também vende o arquivo para imprimir (US$ 15)",
+    "preco": "US$ 55 (5 cm), 89 (7 cm) e 139 (9 cm) + US$ 19 de frete",
+    "por_que_principal": "Vende o produto exato no Ocidente desde 17/12/2026, nos EUA e no GB, com envio para UE, Reino Unido, EUA, Canadá e Austrália: pode ocupar a Europa antes",
+    "meta": {
+      "status": "ok",
+      "pagina": "Figura3D",
+      "page_id": "1388937617633331",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1388937617633331",
+      "ativos_total": 12,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "FR": 0,
+        "IT": 0,
+        "DE": 0,
+        "PT": 0,
+        "US": 12
+      },
+      "mais_antigo_dias": 2
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1199264709511783",
+      "inicio": "2026-12-25",
+      "dias": 2,
+      "formato": "imagem",
+      "titulo": "from your drawing to your hand",
+      "texto": "you drew the character. we turn it into a one-of-a-kind 3D figurine. see it in 3D for free first.",
+      "cta": "See details",
+      "destino": "https://figura3d.ai/pages/turn-your-character-into-a-figurine",
+      "pais": "US",
+      "pagina": "Figura3D",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Budsies",
+      "site": "https://www.budsies.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Budsies",
+        "page_id": "580990948608231",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=580990948608231",
+        "ativos_total": 23,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 89
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1644055710772711",
+        "dias": 89
+      }
+    },
+    {
+      "nome": "iDooodle",
+      "site": "https://idooodle.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Idooodle",
+        "page_id": "125135493072944",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=125135493072944",
+        "ativos_total": 50,
+        "por_pais": {
+          "BR": 0,
+          "MX": 2,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 243
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=26650746554534858",
+        "dias": 243
+      }
+    }
+  ],
+  "leitura": "A figura do desenho segue sem concorrente em PT/ES e na UE, mas a Figura3D.ai acabou de entrar no Ocidente e a pelúcia já tem dono global (iDooodle). É físico: margem de ~40%, fidelidade de cor e personagem licenciado são os riscos.",
+  "fontes": [
+    {
+      "titulo": "Página de criação da Figura3D.ai",
+      "url": "https://figura3d.ai/pages/create?size=M"
+    },
+    {
+      "titulo": "Anúncio da Figura3D.ai na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1204280785282241"
+    },
+    {
+      "titulo": "Anúncio da Budsies na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1644055710772711"
+    }
+  ]
+}

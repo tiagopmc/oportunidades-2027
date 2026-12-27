@@ -1,0 +1,121 @@
+{
+  "id": "Q29",
+  "ideia": "Saída da Dívida: plano guiado por IA para renegociar",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 1,
+      "motivo": "Financiamento e investimento cresceram 63,64% e crédito pessoal 23,70% nas queixas do Portal da Queixa (14/05/2026)"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "O Resuelve tu Deuda, da Cidade do México, só lista a Colômbia no rodapé e não publica taxas: concorrência talvez fraca"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Nenhum app de negociação para «liquidar deudas» na App Store MX; a Deudio anuncia reunificação há 597 dias"
+    }
+  ],
+  "concorrente": {
+    "nome": "Repara tu Deuda",
+    "site": "https://www.reparatudeuda.es/",
+    "sede": "Espanha",
+    "o_que_vende": "Cancelamento de dívidas pela Lei da Segunda Oportunidade, com mensalidade durante o processo",
+    "preco": "€ 99 por mês",
+    "por_que_principal": "Prova o modelo e domina a ES: declara € 454 mi cancelados, 48 anúncios ativos (até 199 dias) e 14,4 mi de alcance; não anuncia em PT nem na América Latina",
+    "meta": {
+      "status": "ok",
+      "pagina": "Repara tu deuda",
+      "page_id": "300649776983600",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=300649776983600",
+      "ativos_total": 88,
+      "por_pais": {
+        "PT": 0,
+        "CO": 0,
+        "MX": 0,
+        "BR": 0,
+        "ES": 48,
+        "US": 0
+      },
+      "mais_antigo_dias": 202
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1158689509775141",
+      "inicio": "2026-06-08",
+      "dias": 202,
+      "formato": "vídeo",
+      "texto": "Las deudas no tienen por qué durar toda la vida. La Ley de la Segunda Oportunidad permite cancelar deudas y empezar una nueva etapa financiera. Miles de personas en España ya han utilizado este mecanismo legal.",
+      "cta": "Sign up",
+      "destino": "http://fb.me/",
+      "pagina": "Repara tu deuda",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Deudio",
+      "site": "https://go.deudio.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Deudio",
+        "page_id": "103409805991307",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103409805991307",
+        "ativos_total": 15,
+        "por_pais": {
+          "BR": 13,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 170
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1525443755786544",
+        "dias": 170
+      }
+    },
+    {
+      "nome": "Resuelve tu Deuda",
+      "site": "http://www.resuelvetudeuda.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Resuelve Tu Deuda",
+        "page_id": "427189267140274",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=427189267140274",
+        "ativos_total": 11,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 29
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1953936935565367",
+        "dias": 29
+      }
+    }
+  ],
+  "leitura": "Brecha: a dívida já se paga em anúncio na ES e no BR, por isso o alvo é PT, CO e MX, onde o plano guiado ainda é fraco. Risco: a Meta proíbe prometer corte de dívida em prazo, o WhatsApp proíbe cobrança e insolvência exige advogado.",
+  "fontes": [
+    {
+      "titulo": "Repara tu Deuda",
+      "url": "https://www.reparatudeuda.es/"
+    },
+    {
+      "titulo": "Portal da Queixa: crédito soma mais de 4 mil reclamações",
+      "url": "https://portaldaqueixa.com/news/credito-soma-mais-de-4-mil-reclamacoes-cartoes-no-epicentro-do-conflito"
+    },
+    {
+      "titulo": "Meta: práticas comerciais proibidas",
+      "url": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/"
+    }
+  ]
+}

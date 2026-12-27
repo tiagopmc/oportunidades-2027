@@ -1,0 +1,80 @@
+{
+  "id": "R04",
+  "ideia": "Coach de recuperação e sono com dados do relógio",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Livity já está em 27 idiomas, inclusive PT; brecha só para relógios Android populares via Health Connect"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Líder já localizado; a cunha seria relógios Android (Xiaomi, Amazfit, Samsung), hipótese da rodada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Livity",
+    "site": "https://apps.apple.com/us/app/id6498938838",
+    "o_que_vende": "Junta dados de Apple Watch, Garmin, Fitbit, Oura e Apple Health em notas diárias de recuperação, sono, esforço e estresse, com coach de IA",
+    "por_que_principal": "MRR de US$ 111.009 verificado por RevenueCat, caindo desde agosto (TrustMRR); está à venda, e outra página «livity» mostra US$ 2.775 e nenhuma assinatura",
+    "meta": {
+      "status": "ok",
+      "pagina": "Livity",
+      "page_id": "272486202619366",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=272486202619366",
+      "ativos_total": 21,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "ES": 19,
+        "PT": 19,
+        "US": 19
+      },
+      "mais_antigo_dias": 36
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1459003446378218",
+      "inicio": "2026-11-21",
+      "dias": 36,
+      "formato": "vídeo",
+      "titulo": "Turn your Apple Watch into a full recovery & performance tracker — no extra device needed. ⌚",
+      "texto": "Stop Guessing How Your Body Feels — Get a Daily Readiness Score Based on Your HRV, Sleep & Heart Rate. 🎯",
+      "cta": "See details",
+      "destino": "https://livity-app.com/apple-health",
+      "pais": "ES",
+      "pagina": "Livity",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Bevel",
+      "site": "https://apps.apple.com/us/app/id6456176249",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha fraca: o líder já fala 27 idiomas, incluindo PT e ES, e está em queda. A cunha seria relógios Android populares na América Latina. Risco: integração de dados, alegações de saúde e prova contraditória. Sede e preço do Livity não vistos.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Livity, receita verificada",
+      "url": "https://trustmrr.com/startup/stealth-venture-15.md"
+    },
+    {
+      "titulo": "TrustMRR: outra página «livity»",
+      "url": "https://trustmrr.com/startup/livity"
+    }
+  ]
+}

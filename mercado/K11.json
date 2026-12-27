@@ -1,0 +1,96 @@
+{
+  "id": "K11",
+  "ideia": "Cardápio semanal dentro do orçamento com lista de mercado",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app em PT faz cardápio por orçamento com preço local (o MenuChef tem 26 avaliações); e-book de cardápio anuncia há 338 dias"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Whipp e TapCook têm espanhol, mas com preços de mercados dos EUA, do Canadá e do Reino Unido"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Meta lotada de marmitas (Gesgourmet, Fitness Power Food); nenhum planejador com preço de mercado anuncia"
+    }
+  ],
+  "concorrente": {
+    "nome": "Whipp",
+    "site": "https://whipp.app",
+    "o_que_vende": "Planeja a semana de jantares pelo orçamento, dieta e alergias e gera a lista de mercado por corredor, com preço e total",
+    "preco": "US$ 7,99/mês ou US$ 39,99/ano",
+    "por_que_principal": "3º no top grossing de Food & Drink dos EUA e ~US$ 280 mil em 30 dias com ~6 meses de loja (TrendApps, estimativa); não tem página de anúncios",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Nutricionista Patrícia Stênico",
+      "site": "https://rc.patriciastenico.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Nutricionista Patrícia Stênico",
+        "page_id": "107064817659875",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107064817659875",
+        "ativos_total": 65,
+        "por_pais": {
+          "BR": 59,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 342
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1204428714626576",
+        "dias": 342
+      }
+    },
+    {
+      "nome": "mise - meal planner",
+      "site": "https://apps.apple.com/us/app/id6777471316",
+      "meta": {
+        "status": "ok",
+        "pagina": "Mise - Meal Planner",
+        "page_id": "1338587289344306",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1338587289344306",
+        "ativos_total": 156,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 24
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1655181665492243",
+        "dias": 24
+      }
+    }
+  ],
+  "leitura": "Brecha: ninguém em PT tem cardápio por orçamento com preço local, e nenhum planejador anuncia no BR, MX ou ES. Risco: «cardápio semanal» caiu a 0,34 em 5 anos, tíquete de ~US$ 8/mês esbarra no CAC e o ReciMe já está em PT. Sede do Whipp não informada.",
+  "fontes": [
+    {
+      "titulo": "TrendApps: Whipp, receita estimada em 30 dias",
+      "url": "https://trendapps.dev/app/ios/6778126199/"
+    },
+    {
+      "titulo": "Top grossing de Food & Drink da App Store dos EUA",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6023/json"
+    },
+    {
+      "titulo": "E-book de cardápio anunciado no BR",
+      "url": "https://rc.patriciastenico.com.br/55-off-ads-botao-fp2/"
+    }
+  ]
+}

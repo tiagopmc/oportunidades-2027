@@ -1,0 +1,70 @@
+{
+  "id": "C3-03",
+  "ideia": "Pré-checagem de política de anúncio e página (saúde, assinatura, atributos pessoais, rótulo de IA)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O CONAR só aceita depoimento genuíno e o ECA Digital (desde 17/03/2026) proíbe perfilar menor para anúncio: mais regras a checar"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "AI Act: aviso de deepfake desde 02/08/2026 e marcação de conteúdo sintético desde 02/12/2026; nenhuma ferramenta local mapeada"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "Mesmas regras do AI Act da Espanha, na mesma língua do BR"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Maior mercado de língua espanhola da lista; as políticas da Meta de saúde e assinatura valem igual, sem ferramenta mapeada"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "A Lei 2300 limita contato publicitário (dias úteis, 7h–19h, 1 vez por semana): regra local a mais para checar"
+    }
+  ],
+  "concorrente": {
+    "nome": "Filestage",
+    "site": "https://filestage.io",
+    "o_que_vende": "Plataforma de revisão e aprovação de criativos e documentos antes da publicação, citada entre as ferramentas de conformidade de rótulo de IA",
+    "preco": "US$ 199–399/mês",
+    "por_que_principal": "Vizinho mais próximo nas notas: ninguém foi mapeado na pré-checagem de política; o Filestage cobre a revisão antes de publicar e não tem site em PT",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "verstag",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Dor plausível (regras de saúde reescritas em 22/07/2026, assinatura e rótulo de IA), mas concorrência e disposição a pagar não foram verificadas, e o Gerenciador da Meta já avisa se haverá rótulo de IA. Risco: responder por erro de leitura da regra.",
+  "fontes": [
+    {
+      "titulo": "Política de saúde e bem-estar da Meta",
+      "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/"
+    },
+    {
+      "titulo": "Política de assinaturas da Meta",
+      "url": "https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/subscription-services/"
+    },
+    {
+      "titulo": "AI Act, artigo 50",
+      "url": "https://artificialintelligenceact.eu/article/50/"
+    }
+  ]
+}

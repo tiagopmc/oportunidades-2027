@@ -1,0 +1,77 @@
+{
+  "id": "C2-06",
+  "ideia": "Site, reservas e posts por IA para centros de mergulho",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Pix com 154 mi de pessoas e 14 mi de empresas ativas (out/2026) para cobrar o sinal; a WaveBook só testa na Espanha"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Mensagem de WhatsApp a ~US$ 0,0085 e 57% dos adultos da região já falaram com marcas pelo app; pontos de mergulho (hipótese)"
+    },
+    {
+      "cc": "CR",
+      "pais": "Costa Rica",
+      "prioridade": 3,
+      "motivo": "Candidato das notas: destino de mergulho com WhatsApp dominante e mensagem barata (hipótese)"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "Mensagem de serviço do WhatsApp a ~US$ 0,0008, a mais barata da lista (sobe em 01/01/2027)"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 5,
+      "motivo": "MB WAY com mais de 6,5 milhões de usuários para o sinal e WhatsApp em mais de 90% dos internautas"
+    }
+  ],
+  "concorrente": {
+    "nome": "WaveBook",
+    "site": "https://www.wavebook.app/",
+    "o_que_vende": "Site, reservas e conteúdo feitos por IA para centros de mergulho; em piloto com um centro na Costa del Sol (Espanha)",
+    "preco": "Sem preço público",
+    "por_que_principal": "É o único que vende o modelo pronto (site, reservas e posts por IA) e declara que cliques e reservas 'quase triplicaram' na temporada do piloto",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "DivePlanner Pro",
+      "site": "https://diveplannerpro.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Dive Admin",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Modelo pronto com um único caso, ainda em piloto (b); a gestão em inglês já tem Dive Admin e DivePlanner. Riscos: canal fragmentado e centros pequenos que compram pouco software; a PADI somava 6.600 centros em 186 países (2021).",
+  "fontes": [
+    {
+      "titulo": "WaveBook",
+      "url": "https://www.wavebook.app/"
+    },
+    {
+      "titulo": "Dive Admin no Capterra",
+      "url": "https://www.capterra.com/p/10042096/Dive-Admin/"
+    },
+    {
+      "titulo": "PADI na Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Professional_Association_of_Diving_Instructors"
+    }
+  ]
+}

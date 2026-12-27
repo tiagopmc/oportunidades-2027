@@ -1,0 +1,135 @@
+{
+  "id": "K16",
+  "ideia": "Bloqueador físico de apps por NFC com app próprio",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Na Meta, nenhum anunciante do objeto; Brick e Bloom não anunciam no país, e o Play só tem bloqueio por software"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Na Meta, só o app «be present» (117 anúncios, 37 dias); nenhum objeto NFC anuncia"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Monk Tag a 54,95 € tem 323 anúncios, mas nenhum cartão com 60+ dias; o Brick só começou na UE em 18/12"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Português reaproveita marca e app do BR; Portugal não foi checado"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Espanhol reaproveita a versão do MX; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Brick",
+    "site": "https://getbrick.com/",
+    "sede": "EUA",
+    "o_que_vende": "Peça com chip NFC: ao encostar o celular, os apps escolhidos travam, e só destravam encostando de novo; sem assinatura",
+    "preco": "US$ 59; Brick Night US$ 129; pacote com 3 por US$ 159",
+    "por_que_principal": "Receita de «multiple eight figures» (Entrepreneur, só trecho) e 63.947 avaliações na App Store dos EUA; 363 anúncios ativos, nenhum no BR ou no MX",
+    "meta": {
+      "status": "ok",
+      "pagina": "Brick - Take Back Your Time",
+      "page_id": "110679378676446",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110679378676446",
+      "ativos_total": 594,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 35,
+        "PT": 37,
+        "AR": 0,
+        "US": 290
+      },
+      "mais_antigo_dias": 61
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1624553579421204",
+      "inicio": "2026-10-27",
+      "dias": 61,
+      "formato": "dinâmico",
+      "titulo": "Save 30% on Brick with HSA/FSA",
+      "texto": "Tired of constant interruptions? Your wellness budget has your back. Brick is now HSA/FSA eligible, so you can use pre-tax dollars to save up to 30% while ending mindless doomscrolling and notification fatigue. Choose…",
+      "cta": "Shop now",
+      "destino": "https://getbrick.com/pages/fsa-hsa",
+      "pais": "US",
+      "pagina": "Brick - Take Back Your Time",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Bloom",
+      "site": "https://bloom.inc",
+      "meta": {
+        "status": "ok",
+        "pagina": "Findyourbloom",
+        "page_id": "433635879827604",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=433635879827604",
+        "ativos_total": 90,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 270
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1301023615248408",
+        "dias": 270
+      }
+    },
+    {
+      "nome": "Monk Tag",
+      "site": "https://monktag.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Monk Tag",
+        "page_id": "747548858439730",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=747548858439730",
+        "ativos_total": 329,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 320,
+          "PT": 0
+        },
+        "mais_antigo_dias": 45
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=28497696649908658",
+        "dias": 45
+      }
+    }
+  ],
+  "leitura": "Brecha mais limpa do lote: nenhum objeto NFC anuncia no BR, e Brick e Bloom não entregam aqui. Risco: o Brick envia para o mundo e já entrou na UE, um adesivo de R$ 2 com app grátis imita a função e a Apple precisa liberar o Family Controls.",
+  "fontes": [
+    {
+      "titulo": "Fortune: Bloom, Brick e bloqueadores físicos",
+      "url": "https://fortune.com/2026/02/13/analog-gen-z-phone-addiction-bloom-brick-app-blockers-dumb-phones-social-media/"
+    },
+    {
+      "titulo": "Anúncio do Brick na Biblioteca da Meta",
+      "url": "https://www.facebook.com/ads/library/?id=1624553579421204"
+    },
+    {
+      "titulo": "Monk Tag, concorrente na Espanha",
+      "url": "https://monktag.com/"
+    }
+  ]
+}

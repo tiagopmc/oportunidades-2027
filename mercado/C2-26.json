@@ -1,0 +1,83 @@
+{
+  "id": "C2-26",
+  "ideia": "Estúdio de micro-drama nativo de IA em PT/ES para plataformas",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "24 mi de usuários/mês de micro-drama (Omdia, estimativa) e o ReelShort quer 3 títulos por mês no BR; DramaBox no top grossing"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "20 mi de usuários/mês, downloads +170% e o ViX planeja 300 títulos em 2026"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "O DramaBox prepara adaptações para a Colômbia"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos (hispânicos)",
+      "prioridade": 4,
+      "motivo": "Público hispânico num mercado de US$ 1,2 bi (McCann), mas as compras no app caíram de 7% a 33%"
+    }
+  ],
+  "concorrente": {
+    "nome": "Dashverse",
+    "site": "https://dashverse.ai",
+    "sede": "Índia",
+    "o_que_vende": "Estúdio e plataforma de micro-drama nativos de IA (app DashReels e suíte de produção Manto)",
+    "preco": "US$ 20–30 mil por hora de conteúdo com IA",
+    "por_que_principal": "Prova o modelo de estúdio de micro-drama feito com IA, a US$ 20–30 mil por hora (TheWrap, 11/06/2026), com app próprio de 10 mi de usuários/mês",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=965087016293974",
+      "inicio": "2026-11-06",
+      "dias": 51,
+      "formato": "vídeo",
+      "texto": "🎬✨ O Varanda é cenário de grandes histórias com a @cromaticafilmes Hoje, nossas paredes ganham vida com a gravação de cenas de uma novela vertical! 🎥 É muito especial ver o Varanda se transformando em espaço para a…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "varandaestudiopatrocinio",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Banijay (Endemol Shine Brasil)",
+      "site": "https://www.banijay.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Kunlun Tech",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Plataformas pedem volume local, mas só 1 em 200 séries vira sucesso e a dublagem por IA a partir de 2 yuans por minuto barateia o conteúdo importado. A licença por série não tem preço público.",
+  "fontes": [
+    {
+      "titulo": "Señal/Omdia: Brasil e México lideram micro-drama fora da China",
+      "url": "https://senalnews.com/en/data/brazil-and-mexico-are-the-worlds-largest-microdrama-markets-outside-china/amp"
+    },
+    {
+      "titulo": "TheWrap sobre micro-dramas feitos com IA",
+      "url": "https://www.thewrap.com/media-platforms/tv/ai-generated-microdramas-could-be-the-future-of-mobile-entertainment/"
+    },
+    {
+      "titulo": "CartaCapital sobre o ReelShort no Brasil",
+      "url": "https://www.cartacapital.com.br/?p=615503"
+    }
+  ]
+}

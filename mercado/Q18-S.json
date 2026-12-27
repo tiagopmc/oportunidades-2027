@@ -1,0 +1,68 @@
+{
+  "id": "Q18-S",
+  "ideia": "Cobrança por e-mail e SMS com aceite formal e carta, sem robô no WhatsApp (sob condição do Q18)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Apps de fiado com 0 a 63 avaliações; o autônomo pode ir ao Juizado sem advogado até 20 salários mínimos"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Só apps pequenos de cobrança no Play do México (Cobro Express, 189 avaliações)"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos",
+      "prioridade": 3,
+      "motivo": "Depois: a lei «Freelance Isn't Free» de Nova York dá dano em dobro por atraso; acordo com o BuzzFeed em 05/06/2025"
+    }
+  ],
+  "concorrente": {
+    "nome": "Chaser",
+    "site": "https://www.chaserhq.com/",
+    "sede": "Reino Unido",
+    "o_que_vende": "Software que automatiza a cobrança de faturas de pequenas e médias empresas, com lembretes e régua",
+    "preco": "£ 199 a 899 por mês",
+    "por_que_principal": "Prova a régua por e-mail para PME (10 mil+ usuários, £ 199 a 899/mês); a Garfield.Law cobra £ 2 por carta. Nenhum dos dois atende o autônomo em PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1700298784747214",
+      "inicio": "2026-05-15",
+      "dias": 226,
+      "formato": "vídeo",
+      "texto": "A gente sabe: entre gerir o caixa, cobrar cliente e planejar o próximo passo, estudar parece um luxo distante. Mas e se aprender inglês fosse mais sobre estratégia do que sobre horas sentado em uma cadeira? 🎙️ A Carol…",
+      "cta": "See details",
+      "destino": "https://blog.cora.com.br/blog/fala-pj/ep-41-carol-mauro/",
+      "pais": "BR",
+      "pagina": "Cora",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Garfield.Law",
+      "site": "https://www.garfield.law/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: o modelo legal (e-mail, SMS, aceite formal e carta) se paga no RU, mas ninguém vende ao autônomo em PT/ES. Risco: contra-evidência no Reclame Aqui, bancos digitais podem dar régua grátis e não vender petição pronta (TRF2, 14/10/2026).",
+  "fontes": [
+    {
+      "titulo": "Chaser: preços",
+      "url": "https://www.chaserhq.com/pricing"
+    },
+    {
+      "titulo": "SRA autoriza a Garfield.Law",
+      "url": "https://www.sra.org.uk/sra/news/press/garfield-ai-authorised/"
+    }
+  ]
+}

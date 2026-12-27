@@ -1,0 +1,101 @@
+{
+  "id": "R19",
+  "ideia": "Assistente de IA para professores",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Não pesquisado nesta rodada: brecha hipotética para ferramenta de professor em espanhol"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Não pesquisado nesta rodada; venda a escolas e redes tem ciclo longo"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "MagicSchool",
+    "site": "https://www.magicschool.ai/",
+    "sede": "EUA",
+    "o_que_vende": "Ferramentas de IA para professores (planos de aula, atividades), vendidas sobretudo a distritos escolares",
+    "preco": "Pilotos de US$ 1.000 por escola e US$ 2.000 por distrito",
+    "por_que_principal": "US$ 44,9 mi de ARR contra ~US$ 3,7 mi por mês na mesma fonte (estimativa conflitante) e «US$ 10 mi de ARR em 1 ano» (ARR.Club)",
+    "meta": {
+      "status": "ok",
+      "pagina": "MagicSchool.ai",
+      "page_id": "111955471894338",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111955471894338",
+      "ativos_total": 30,
+      "por_pais": {
+        "MX": 0,
+        "ES": 0,
+        "CO": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 23
+      },
+      "mais_antigo_dias": 255
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=956595063774117",
+      "inicio": "2026-04-16",
+      "dias": 255,
+      "formato": "imagem",
+      "titulo": "Less Burnout, More Breathing Room.",
+      "texto": "Classwriting feedback, quizzes, planning, assessment etc. made easy. Turn hours of prep into minutes with MagicSchool.",
+      "cta": "See details",
+      "destino": "https://www.magicschool.ai/magicschool",
+      "pais": "US",
+      "pagina": "MagicSchool.ai",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Teachy",
+      "site": "https://www.teachy.ai/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Teachy",
+        "page_id": "104783335825869",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104783335825869",
+        "ativos_total": 31,
+        "por_pais": {
+          "BR": 26,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 249
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1296092802484312",
+        "dias": 249
+      }
+    }
+  ],
+  "leitura": "No BR a vaga é da Teachy (3 mi+ de usuários, com IA). MX e ES não foram pesquisados, então a brecha é hipótese. Risco: venda a escolas tem ciclo longo e há ferramentas grátis. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "OpenAIToolsHub: receita estimada da MagicSchool",
+      "url": "https://www.openaitoolshub.org/ai-product-research/magicschool-ai"
+    },
+    {
+      "titulo": "ARR.Club: MagicSchool",
+      "url": "https://www.arr.club/magicschool-ai/magicschool-ai-hit-10m-arr-in-1-year-with-rapid-adoption-in-k-12-education"
+    },
+    {
+      "titulo": "Data Hackers: Teachy no Brasil",
+      "url": "https://www.datahackers.news/p/por-que-mais-de-3-milh-es-de-professores-est-o-usando-teachy-ai"
+    }
+  ]
+}

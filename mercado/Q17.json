@@ -1,0 +1,121 @@
+{
+  "id": "Q17",
+  "ideia": "Leitura da prestação de contas do condomínio do lado do morador",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~18 reclamações no Reclame Aqui por contas sem nota e assembleia sem quórum; nenhum app do lado do morador nas lojas"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Idioma: mesmo produto do BR; Portugal não foi pesquisado para esta ideia"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "A OCU registra aumento de queixas contra administradores de fincas; na Meta só o lado do administrador (CAFMadrid, 98 dias)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "Na Meta só administradoras de condomínio (CondoVive, 539 dias); ninguém fala com o morador"
+    }
+  ],
+  "concorrente": {
+    "nome": "CondoVive",
+    "site": "https://condovive.com/",
+    "o_que_vende": "Software de administração de condomínios para administradoras e síndicos",
+    "por_que_principal": "Vizinho: vende ao lado do síndico e da administradora, com anúncio de 539 dias no MX. Do lado do morador ninguém anuncia nem tem app com tração",
+    "meta": {
+      "status": "ok",
+      "pagina": "CondoVive",
+      "page_id": "166526970132511",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=166526970132511",
+      "ativos_total": 6,
+      "por_pais": {
+        "BR": 0,
+        "PT": 0,
+        "ES": 0,
+        "MX": 3,
+        "US": 0
+      },
+      "mais_antigo_dias": 542
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1180767810470298",
+      "inicio": "2025-07-03",
+      "dias": 542,
+      "formato": "dinâmico",
+      "titulo": "Software para Condominio #1 en México!",
+      "texto": "¿Buscas el mejor software para administrar tu condominio en LATAM? Descubre por qué CondoVive es la opción #1 entre los expertos.",
+      "cta": "Sign up",
+      "destino": "https://condovive.com/demo/",
+      "pais": "MX",
+      "pagina": "CondoVive",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Fincas Vive",
+      "meta": {
+        "status": "ok",
+        "pagina": "Fincas Vive",
+        "page_id": "1066350086555187",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1066350086555187",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 1,
+          "PT": 0
+        },
+        "mais_antigo_dias": 206
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1690183552295410",
+        "dias": 206
+      }
+    },
+    {
+      "nome": "CereusTech",
+      "site": "https://cereustech.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "CereusTech",
+        "page_id": "1029546433570743",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1029546433570743",
+        "ativos_total": 8,
+        "por_pais": {
+          "BR": 8,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 73
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1778531320145966",
+        "dias": 73
+      }
+    }
+  ],
+  "leitura": "Brecha: a mídia e as lojas falam com o síndico e a administradora; o morador não tem produto em PT/ES. Risco: «auditoria» pode ser termo reservado a contador (chamar de leitura), acusar o síndico pelo nome gera processo e o acesso aos papéis depende dele.",
+  "fontes": [
+    {
+      "titulo": "OCU: aumento de queixas contra administradores de fincas",
+      "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/admfincascat280125"
+    },
+    {
+      "titulo": "Prestação de contas sem notas no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/fernando-e-fernandes-imobiliaria/administradora-de-condominio-nao-disponibiliza-notas-fiscais-e-prestacoes-de-contas-para-acesso-dos-proprietarios_AipGLaAmIsjebULU/"
+    }
+  ]
+}

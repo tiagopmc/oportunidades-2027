@@ -1,0 +1,139 @@
+{
+  "id": "C1-28",
+  "ideia": "Atividades pais e filhos geradas por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app do formato em PT nas lojas (a/b); o vizinho Kinedu, de atividades para bebês, é #10 em Educação no BR (23/09/2026)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Hearty, só em inglês, entrou no top 100 de Educação do MX (#96) em 23/09/2026; Dia das Crianças em 30/04"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "O Hearty está em #56 em Educação na Espanha mesmo sem espanhol (23/09/2026), o melhor rank fora dos EUA"
+    },
+    {
+      "cc": "IT",
+      "pais": "Itália",
+      "prioridade": 4,
+      "motivo": "O Hearty está em #76 em Educação na Itália só em inglês (23/09/2026); nenhum rival em italiano foi pesquisado"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Espanhol sem app equivalente nas lojas (a/b); Dia das Crianças em 24/04; cobrança local por EBANX ou dLocal Go"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 6,
+      "motivo": "Espanhol sem app equivalente nas lojas (a/b); Dia das Crianças em 15/08; Mercado Pago é 34% do e-commerce"
+    }
+  ],
+  "concorrente": {
+    "nome": "Hearty",
+    "site": "https://hearty-app.com",
+    "o_que_vende": "App em inglês de brincadeiras diárias para pais e filhos (Hearty App: Everyday Bonding), vendido por assinatura semanal, semestral ou anual",
+    "preco": "US$ 6,99/semana; US$ 39,99–49,99/ano",
+    "por_que_principal": "Único app do formato nas notas: só em inglês, com 3 mil avaliações, e mesmo assim no top 100 de Educação da Espanha (#56), da Itália (#76) e do México (#96)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Hearty App",
+      "page_id": "108346151296722",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108346151296722",
+      "ativos_total": 280,
+      "por_pais": {
+        "BR": 256,
+        "MX": 239,
+        "ES": 201,
+        "IT": 223,
+        "CO": 209,
+        "AR": 184,
+        "PT": 167,
+        "US": 223
+      },
+      "mais_antigo_dias": 113
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=999260466466038",
+      "inicio": "2026-09-05",
+      "dias": 113,
+      "formato": "dinâmico",
+      "titulo": "Hearty App",
+      "cta": "Learn more",
+      "destino": "https://app.pathfinder.vision/store",
+      "pagina": "Hearty App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Kinedu",
+      "meta": {
+        "status": "ok",
+        "pagina": "Kinedu",
+        "page_id": "443378469063877",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=443378469063877",
+        "ativos_total": 264,
+        "por_pais": {
+          "BR": 45,
+          "MX": 52,
+          "ES": 63,
+          "PT": 16
+        },
+        "mais_antigo_dias": 153
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1695834831642412",
+        "dias": 153
+      }
+    },
+    {
+      "nome": "Lingokids",
+      "site": "https://lingokids.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Lingokids",
+        "page_id": "497983453648415",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=497983453648415",
+        "ativos_total": 133,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 81
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2220583892204737",
+        "dias": 81
+      }
+    }
+  ],
+  "leitura": "Brecha de idioma nas lojas, mas a evidência é um ranking de setembro não reconfirmado, e o grátis (Pinterest, YouTube, ChatGPT) é o substituto. No BR, app infantil não pode ter link de compra: vender aos pais, na web.",
+  "fontes": [
+    {
+      "titulo": "Hearty na App Store dos EUA",
+      "url": "https://apps.apple.com/us/app/id1567076603"
+    },
+    {
+      "titulo": "Site do Hearty",
+      "url": "https://hearty-app.com"
+    },
+    {
+      "titulo": "Apple: regras do iOS no Brasil (jun/2026)",
+      "url": "https://www.apple.com/br/newsroom/2026/06/apple-announces-changes-to-ios-in-brazil/"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "P03",
+  "ideia": "Jogo de festa sobre o homenageado (quiz no celular via QR e placar na TV)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Só kits para imprimir (Festa Pronta, 12 brincadeiras por R$ 27) e gerador grátis; a versão com IA não apareceu (a)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Animadores ao vivo anunciam o ano todo ('Show 100 Mamis Dijeron', até 287 dias); um jogo digital pronto ainda não"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anunciante nas buscas de 'juegos despedida de soltera' (a); mercado ainda pouco pesquisado"
+    },
+    {
+      "cc": "FR",
+      "pais": "França",
+      "prioridade": 4,
+      "motivo": "Poucos anunciantes ('jeux baby shower' com 3 anúncios) e nenhum quiz digital com IA (a)"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos (hispânicos)",
+      "prioridade": 5,
+      "motivo": "Factile e Kahoot fazem o quiz com IA em inglês; o público hispânico segue sem versão em espanhol (hipótese)"
+    }
+  ],
+  "concorrente": {
+    "nome": "Factile",
+    "site": "https://www.playfactile.com/",
+    "o_que_vende": "Jogo de perguntas estilo Jeopardy montado com IA sobre o homenageado, com o celular dos convidados como campainha",
+    "preco": "Grátis para começar (a página de preços não carregou)",
+    "por_que_principal": "Faz o formato exato com IA: 'a custom Jeopardy game about the guest of honor', com '2M+ hosts' e 10 milhões de jogos desde 2017 (declarado)",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2321495708412097",
+      "inicio": "2026-12-07",
+      "dias": 20,
+      "formato": "vídeo",
+      "texto": "Já ouviu como fica o nome do seu filho nas nossas músicas? Prepare-se para se emocionar! Nossas Músicas Infantis Personalizadas transformam festas de aniversário, chás de bebê, vídeos e brincadeiras educativas em…",
+      "cta": "Listen now",
+      "destino": "https://allbabymusica.com/",
+      "pais": "BR",
+      "pagina": "Música Infantil Personalizada - Vic e Família",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Kahoot!",
+      "site": "https://kahoot.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Festa Pronta",
+      "site": "https://kit-cha-de-bebe.netlify.app/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Festa Pronta",
+        "page_id": "1344610702073144",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1344610702073144",
+        "ativos_total": 2,
+        "por_pais": {
+          "BR": 2,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 62
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1594406705799488",
+        "dias": 62
+      }
+    }
+  ],
+  "leitura": "A versão com IA já existe em inglês, e no BR e no MX a âncora é o kit de R$ 27 ou o grátis (VISU, Kahoot). A demanda também cai: no Trends, 'brincadeiras chá de bebê' foi de 43 para 7 em 5 anos.",
+  "fontes": [
+    {
+      "titulo": "Factile para anfitriões de trivia",
+      "url": "https://www.playfactile.com/use-cases/for-trivia-hosts"
+    },
+    {
+      "titulo": "Anúncio da Festa Pronta na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=1594406705799488"
+    },
+    {
+      "titulo": "Anúncio da Let's Go Party Mty na Biblioteca de Anúncios",
+      "url": "https://www.facebook.com/ads/library/?id=28158575560418849"
+    }
+  ]
+}

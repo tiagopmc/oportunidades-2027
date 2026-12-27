@@ -1,0 +1,134 @@
+{
+  "id": "Q01",
+  "ideia": "Escudo antigolpe pessoal pelo WhatsApp (mensagem, link, boleto, chave Pix e aluguel de temporada)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Desde 11/03/2026 a Meta libera IA como produto no WhatsApp no BR; ~24 mi de vítimas de golpe por Pix ou boleto; ninguém anuncia a checagem há 60+ dias"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "IA no WhatsApp também liberada no EEE; o Guardio só teve 1 anúncio de 6 dias; apps antigolpe locais em PT com 0 a 1 avaliação"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "IA no WhatsApp liberada no EEE; só a Bitdefender anuncia um checador de golpe (Scamio, 7 anúncios de até 38 dias)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 4,
+      "motivo": "IA como produto no WhatsApp barrada no MX, então entra por PWA; Bitdefender com 7 anúncios de até 41 dias; apps locais de 2026 sem tração"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Também por PWA (IA barrada no WhatsApp); a operadora Claro anuncia o antigolpe Estafita há 171 dias, sinal de demanda"
+    }
+  ],
+  "concorrente": {
+    "nome": "Guardio",
+    "site": "https://guard.io/",
+    "sede": "Israel",
+    "o_que_vende": "Proteção contra golpes, phishing e sites falsos para consumidores, por assinatura",
+    "preco": "Sem preço na página inicial; site só em inglês",
+    "por_que_principal": "Prova o modelo: US$ 150 mi de receita recorrente e 1 mi de pagantes (03/09/2026). Sem página própria com anúncio achada: aparece por advertoriais e 1 anúncio de 6 dias em ES e PT",
+    "meta": {
+      "status": "ok",
+      "pagina": "Guardio",
+      "page_id": "158998401556095",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=158998401556095",
+      "ativos_total": 1584,
+      "por_pais": {
+        "BR": 0,
+        "PT": 0,
+        "ES": 0,
+        "MX": 0,
+        "CO": 0,
+        "US": 1413
+      },
+      "mais_antigo_dias": 68
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1856903292116655",
+      "inicio": "2026-10-20",
+      "dias": 68,
+      "formato": "vídeo",
+      "titulo": "That Deal Might Be a Scam",
+      "texto": "Guardio checks online stores before you buy. Fake shops get flagged fast.",
+      "cta": "Learn more",
+      "destino": "https://guard.io/n/quiz",
+      "pagina": "Guardio",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Aura",
+      "site": "https://www.aura.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Aura Company",
+        "page_id": "2226574830725298",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2226574830725298",
+        "ativos_total": 105,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 53
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1144073814730356",
+        "dias": 53
+      }
+    },
+    {
+      "nome": "Bitdefender (Scamio)",
+      "site": "https://www.bitdefender.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Bitdefender",
+        "page_id": "120189635022",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=120189635022",
+        "ativos_total": 135,
+        "por_pais": {
+          "BR": 0,
+          "MX": 7,
+          "ES": 7,
+          "PT": 0
+        },
+        "mais_antigo_dias": 431
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1842664697238694",
+        "dias": 431
+      }
+    }
+  ],
+  "leitura": "Brecha: ninguém vende a checagem antigolpe em PT/ES com anúncio de 60+ dias e os líderes americanos não compram mídia aqui. Risco: globais já estão nas lojas em PT, a IA no WhatsApp só vale no BR e no EEE e não dá para prometer que algo é seguro.",
+  "fontes": [
+    {
+      "titulo": "Guardio chega a US$ 1,1 bi de avaliação (PR Newswire, 03/09/2026)",
+      "url": "https://www.prnewswire.com/il/news-releases/consumer-cybersecurity-pioneer-guardio-reaches-1-1-billion-valuation-302868923.html"
+    },
+    {
+      "titulo": "Aura: resultados do 3º trimestre de 2026",
+      "url": "https://www.aura.com/press/release/third-quarter-2026-financial-results"
+    },
+    {
+      "titulo": "Meta: regras para provedores de IA no WhatsApp Business",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers"
+    }
+  ]
+}

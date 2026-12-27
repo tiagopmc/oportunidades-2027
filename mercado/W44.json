@@ -1,0 +1,127 @@
+{
+  "id": "W44",
+  "ideia": "Joia com a foto escondida, com brindes no lugar de desconto",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Lotado: a Memórias de Ouro vende o colar com foto escondida há 240 dias; só com outro ângulo."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "A Recuerdos de Oro anuncia a mesma copy há 271 dias e a Moments Love há 149."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Recuerdos de Oro com 62 anúncios e 281 dias; a Feyral já tem 43 anúncios."
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "O menos ocupado: Presentaço com 103 dias e lojas recentes."
+    }
+  ],
+  "concorrente": {
+    "nome": "Memórias de Ouro",
+    "site": "https://memoriasdeouro.com.br",
+    "sede": "Brasil",
+    "o_que_vende": "Colar com foto secreta que aparece com a luz, com 50% de desconto na copy.",
+    "por_que_principal": "É o anunciante local durável do país de entrada: 39 anúncios ativos, o mais antigo de 241 dias, com a mesma copy 'foto escondida' usada no México e na Espanha.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Memórias de Ouro",
+      "page_id": "1075568062306719",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1075568062306719",
+      "ativos_total": 56,
+      "por_pais": {
+        "BR": 39,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 241
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=25228593310172671",
+      "inicio": "2026-04-30",
+      "dias": 241,
+      "formato": "vídeo",
+      "titulo": "Colar com coração gravado personalizado ✨",
+      "texto": "Apenas hoje, ganhe 50% de desconto no nosso colar com coração gravado personalizado! ✨❤️",
+      "cta": "Shop now",
+      "destino": "https://memoriasdeouro.com.br/products/colar-coracao-gravado",
+      "pais": "BR",
+      "pagina": "Memórias de Ouro",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Recuerdos de Oro",
+      "site": "https://recuerdosdeoro.es",
+      "meta": {
+        "status": "ok",
+        "pagina": "Recuerdos de Oro",
+        "page_id": "624037520801017",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=624037520801017",
+        "ativos_total": 108,
+        "por_pais": {
+          "BR": 0,
+          "MX": 16,
+          "ES": 62,
+          "PT": 0
+        },
+        "mais_antigo_dias": 281
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2140173316767912",
+        "dias": 281
+      }
+    },
+    {
+      "nome": "Feyral",
+      "site": "https://feyral.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Feyral",
+        "page_id": "105789582222435",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105789582222435",
+        "ativos_total": 143,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 43,
+          "PT": 0
+        },
+        "mais_antigo_dias": 562
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1092681699344188",
+        "dias": 562
+      }
+    }
+  ],
+  "leitura": "Lotado nos 6 países (66 a 281 dias), com uma operação que parece replicada por idioma (Memórias de Ouro e Recuerdos de Oro). O ângulo da Feyral é dar brindes no lugar de desconto. Joia com foto barata nos marketplaces; devolução. Preço não coletado.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Feyral",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105789582222435"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Memórias de Ouro",
+      "url": "https://www.facebook.com/ads/library/?id=1480636633738464"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Recuerdos de Oro no México",
+      "url": "https://www.facebook.com/ads/library/?id=1513095493714250"
+    }
+  ]
+}

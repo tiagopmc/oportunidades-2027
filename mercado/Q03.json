@@ -1,0 +1,113 @@
+{
+  "id": "Q03",
+  "ideia": "Caça-cobrança: a IA lê a fatura e pede o estorno do que você não contratou",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Seguro não contratado é 22,75% e venda casada 11,64% dos problemas com seguros no consumidor.gov.br (2025); só advogados anunciam (até 506 dias)"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Telecom é 34% das queixas dos 25 mais reclamados na Profeco; projeto no Senado (05/07/2026) contra seguros e membresías embutidos"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Meta quase vazia: 1 anúncio de advogado (7 dias) sobre cargos não autorizados; nas lojas só rastreadores manuais de assinatura"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Cobrança indevida foi 6,42% das 238.698 queixas do Portal da Queixa em 2025, ano recorde; lojas só com rastreadores de 0 a 1 avaliação"
+    }
+  ],
+  "concorrente": {
+    "nome": "Rocket Money",
+    "site": "https://www.rocketmoney.com/",
+    "sede": "EUA",
+    "o_que_vende": "App que acha assinaturas e cobranças recorrentes, ajuda a cancelar e, no Premium, negocia contas pelo usuário",
+    "preco": "Taxa do Premium não aparece no site",
+    "por_que_principal": "Líder que prova o modelo: declara 10 mi+ de membros e tem 418.231 avaliações no iOS dos EUA; 231 anúncios ativos no mundo e 0 em BR, MX, ES, PT, AR e CO",
+    "meta": {
+      "status": "ok",
+      "pagina": "Rocket Money",
+      "page_id": "633318986770616",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=633318986770616",
+      "ativos_total": 285,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 167
+      },
+      "mais_antigo_dias": 132
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1584736359858662",
+      "inicio": "2026-08-17",
+      "dias": 132,
+      "formato": "dinâmico",
+      "titulo": "Take control of your 💸",
+      "texto": "Take control of your $$$ 🤑 Download Rocket Money",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id1130616675",
+      "pais": "US",
+      "pagina": "Rocket Money",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Pine AI",
+      "site": "https://www.19pine.ai/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Paiva Figueiredo Advogados",
+      "site": "https://paivafigueiredo.com.br/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Paiva Figueiredo Advogados",
+        "page_id": "115364208098258",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=115364208098258",
+        "ativos_total": 3,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 509
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1500593344631864",
+        "dias": 509
+      }
+    }
+  ],
+  "leitura": "Brecha: a dor paga advogado (anúncio de 506 dias no BR), mas ninguém vende a leitura da fatura em PT/ES e o Rocket Money não anuncia aqui. Risco: conta de CAC no limite, % do estorno é zona cinzenta e a copy não pode insinuar que conhece a fatura do leitor.",
+  "fontes": [
+    {
+      "titulo": "Rocket Money: 10 milhões+ de membros",
+      "url": "https://www.rocketmoney.com/"
+    },
+    {
+      "titulo": "Boletim consumidor.gov.br 2025",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/Biblioteca/boletins-1/boletim-consumidor-gov-br-2025-vfinal.pdf"
+    },
+    {
+      "titulo": "Pine AI: preços",
+      "url": "https://www.19pine.ai/pricing"
+    }
+  ]
+}

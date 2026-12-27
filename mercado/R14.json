@@ -1,0 +1,66 @@
+{
+  "id": "R14",
+  "ideia": "Produtos digitais, templates e overlays",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Temas da Streamlabs em pt-br e packs em marketplaces; o ativo visual não depende de idioma"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Nerd or Die e packs no Gumroad e no Etsy já vendem em espanhol"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nerd or Die com página em espanhol e temas da Streamlabs em es-es"
+    }
+  ],
+  "concorrente": {
+    "nome": "Nerd or Die",
+    "site": "https://nerdordie.com/es/",
+    "o_que_vende": "Packs de overlays e alertas para lives na Twitch, Kick e YouTube, com página em espanhol",
+    "preco": "Packs de US$ 15 a 30",
+    "por_que_principal": "Vende o formato em espanhol; a prova de receita é um negócio anônimo de ativos para streamers à venda na Empire Flippers (lucro de US$ 56.154 sobre US$ 69.707)",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Streamlabs",
+      "site": "https://streamlabs.com/pt-br/themes",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "StreamGrafix",
+      "site": "https://www.etsy.com/shop/StreamGrafix",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Lotado: overlays em ES e PT-BR (Nerd or Die, Streamlabs, Etsy, Gumroad); o ativo visual não depende de idioma e o canal é marketplace e SEO, não Meta. Risco: tíquete baixo não paga o CAC. Sede do Nerd or Die não vista.",
+  "fontes": [
+    {
+      "titulo": "Empire Flippers: ativos para streamers 96846",
+      "url": "https://empireflippers.com/listing/96846/"
+    },
+    {
+      "titulo": "Nerd or Die em espanhol",
+      "url": "https://nerdordie.com/es/page/4/"
+    },
+    {
+      "titulo": "Streamlabs: temas em pt-br",
+      "url": "https://streamlabs.com/pt-br/themes"
+    }
+  ]
+}

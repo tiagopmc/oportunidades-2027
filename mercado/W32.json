@@ -1,0 +1,69 @@
+{
+  "id": "W32",
+  "ideia": "Cronograma capilar por foto com calendário da semana",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Demanda enorme (77.539 avaliações no líder), mas o líder é quiz sem foto e cobra R$ 0,90/mês."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Lojas fracas (Hair Snap com 101 avaliações) e mídia de clínicas e produtos; nenhum app por foto."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Hair Snap com 81 avaliações e mídia de clínicas capilares; nenhum app de cronograma por foto."
+    }
+  ],
+  "concorrente": {
+    "nome": "Meu Cronograma Capilar",
+    "site": "https://apps.apple.com/br/app/id1208584232",
+    "sede": "Brasil",
+    "o_que_vende": "App de cronograma capilar por questionário, sem análise por foto, que vive de anúncios.",
+    "preco": "R$ 0,90/mês; R$ 2,90 para tirar os anúncios",
+    "por_que_principal": "Domina o país de entrada: 77.539 avaliações no iOS do Brasil e 235,3 mil no Google Play.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=948881494197532",
+      "inicio": "2026-03-24",
+      "dias": 278,
+      "formato": "dinâmico",
+      "titulo": "Máscara De Hidratação Siàge Terapia dos Fios Cronograma Capilar 60ml",
+      "texto": "Outlet Eudora: seus favoritos com descontos de até 60% OFF! 💥",
+      "cta": "Shop now",
+      "destino": "https://www.eudora.com.br/outlet-online-eudora/",
+      "pais": "BR",
+      "pagina": "Eudora",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Hair Snap",
+      "site": "https://apps.apple.com/app/id6736712385",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "O público foi treinado a pagar centavos e a prática é brasileira, viaja pouco. A brecha é a análise por foto, que nenhum líder tem. Risco: regra da Apple (1.4.1) se tratar queda de cabelo. O líder não foi buscado na Meta.",
+  "fontes": [
+    {
+      "titulo": "App Store Brasil: Meu Cronograma Capilar",
+      "url": "https://apps.apple.com/br/app/id1208584232"
+    },
+    {
+      "titulo": "AppGoblin: Hair Snap",
+      "url": "https://appgoblin.info/apps/6736712385"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "Q46",
+  "ideia": "Consórcio às Claras: promessa do vendedor contra o lance real (e autofinanciamiento no México)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "~18 reclamações por promessa de contemplação; duas administradoras com 1.002 e 699 reclamações em 6 meses; lojas só com apps delas"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Queixas de autofinanciamiento subiram 39% na Baixa Califórnia; «cancelar autofinanciamiento» tem 0 anúncios na Meta"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Uma página de defesa do consumidor anuncia há 332 dias contra a «Cuota 85» dos autoplanes; o governo abriu canal de denúncias"
+    }
+  ],
+  "concorrente": {
+    "por_que_principal": "Ninguém avalia o consórcio antes de assinar; quem anuncia são as administradoras e advogados de desistência"
+  },
+  "outros": [
+    {
+      "nome": "Pontes & Portella Nunes Advogados",
+      "meta": {
+        "status": "ok",
+        "pagina": "Pontes & Portella Nunes Advogados Associados S/S",
+        "page_id": "375775872296125",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=375775872296125",
+        "ativos_total": 1,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 38
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1616581956337584",
+        "dias": 38
+      }
+    }
+  ],
+  "leitura": "Sem concorrente claro: o comprador só ouve o vendedor da administradora, e os advogados aparecem depois, na desistência. Risco: o kit de desistência encosta na OAB, dados de lance nem sempre são públicos e consórcio é categoria financeira na Meta.",
+  "fontes": [
+    {
+      "titulo": "Queixas de autofinanciamiento na Profeco (El Imparcial, 20/01/2026)",
+      "url": "https://www.elimparcial.com/tij/tijuana/2026/01/20/aquejan-al-consumidor-financiamiento-de-autos-profeco/"
+    },
+    {
+      "titulo": "Governo argentino recebe denúncias contra planes de ahorro (iProfesional)",
+      "url": "https://www.iprofesional.com/autos/437377-el-gobierno-recibira-denuncias-contra-los-planes-de-ahorro-como-funciona"
+    },
+    {
+      "titulo": "Promessa de contemplação rápida no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/mycon/vendedor-prometeu-contemplacao-rapida-com-lance-embutido-em-consorcio-mas-cliente-nao-foi-contemplado-apos-sete-meses_BztnBPNN2oFBY5Ds/"
+    }
+  ]
+}

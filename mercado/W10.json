@@ -1,0 +1,114 @@
+{
+  "id": "W10",
+  "ideia": "Mockup 3D de roupa por IA: a estampa vira peça vestida em vários ângulos",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O 3DMockups não anuncia no Brasil e não tem português; o Subli AI, vizinho, mostra que confecções pagam por arte com IA."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O 3DMockups tem 1,1 mil avaliações no México sem espanhol: demanda sem produto local."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "Nenhum anúncio na frase exata e lojas fracas; nenhum mockup 3D anuncia na Espanha."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Zero anúncios na frase exata 'mockup 3d' na Argentina."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Zero anúncios na frase exata na Colômbia; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "3DMockups",
+    "site": "https://apps.apple.com/us/app/id6739668223",
+    "o_que_vende": "App que veste a estampa em camiseta, moletom e outras peças em 3D, em vários ângulos; sem português nem espanhol.",
+    "por_que_principal": "Prova a demanda: top 100 de Graphics & Design em 2 países ricos (28º na Austrália), 1,1 mil avaliações no México e 33 anúncios nos EUA, o mais antigo de 153 dias.",
+    "meta": {
+      "status": "ok",
+      "pagina": "3DMockups",
+      "page_id": "751160534755547",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=751160534755547",
+      "ativos_total": 38,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "CO": 0,
+        "PT": 0,
+        "US": 33
+      },
+      "mais_antigo_dias": 153
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1757745958743172",
+      "inicio": "2026-07-27",
+      "dias": 153,
+      "formato": "vídeo",
+      "texto": "Design in 3D on your phone 📱 Comment “app” and we’ll send you the link 🔗 #3dmockups #itsnicethat #designfeed #graphicdesigner #designresources #streetwear #graphicinspired #selectedwork #grafikradar #eyeondesign…",
+      "cta": "Install now",
+      "destino": "http://itunes.apple.com/app/id6739668223",
+      "pais": "US",
+      "pagina": "3DMockups",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Subli AI",
+      "site": "https://subliai.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Subli AI",
+        "page_id": "1366912206502089",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1366912206502089",
+        "ativos_total": 25,
+        "por_pais": {
+          "BR": 17,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 88
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1406742247715673",
+        "dias": 88
+      }
+    },
+    {
+      "nome": "Placeit",
+      "site": "https://placeit.net",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Mídia e lojas vazias em PT/ES, mas a demanda local só aparece em avaliações, sem prova de pagamento. Canva e Placeit já fazem mockup de modelo pronto. Sede e preço do 3DMockups não verificados.",
+  "fontes": [
+    {
+      "titulo": "App Store Austrália: ranking de Graphics & Design",
+      "url": "https://itunes.apple.com/au/rss/topgrossingapplications/limit=200/genre=6027/json"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: 3DMockups",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=751160534755547"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "W25",
+  "ideia": "Visagismo masculino com plano de 90 dias, sem nota de beleza",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Só 5 anúncios de 'looksmaxxing', de vizinhos; o Umax tem 3.679 avaliações no México com interface só em inglês."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Nenhum vendedor de visagismo anuncia; o Umax tem 1.559 avaliações na Espanha sem espanhol."
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 3,
+      "motivo": "Barbearias vendem visagismo há 255 dias e o Umax tem 4.049 avaliações; o LooxUP já fala português."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "O líder é só em inglês; entra com a versão em espanhol."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "O líder é só em inglês; entra com a versão feita para o México."
+    }
+  ],
+  "concorrente": {
+    "nome": "Umax",
+    "site": "https://apps.apple.com/app/id6471026798",
+    "sede": "EUA",
+    "o_que_vende": "App de 'glow-up' masculino que analisa o rosto por selfie e dá um plano; título em espanhol no México, app só em inglês.",
+    "preco": "US$ 3,99–9,99/semana ou US$ 9,99–24,99/mês",
+    "por_que_principal": "É o líder que prova o modelo: ~US$ 200 mil em 30 dias (estimativa de terceiro) e US$ 350 a 500 mil/mês declarados em 2024; sem página de anúncios achada.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1745158129807173",
+      "inicio": "2026-04-16",
+      "dias": 255,
+      "formato": "vídeo",
+      "texto": "Na Consultoria de Visagismo, analisamos cada detalhe para criar um visual que reflete sua essência e transforma a forma como você se vê. Mais de 250 pessoas já passaram por essa experiência e descobriram o impacto de…",
+      "cta": "Send WhatsApp message",
+      "pais": "BR",
+      "pagina": "Kaizen Barbearia",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Moggr",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Kaizen Barbearia",
+      "meta": {
+        "status": "ok",
+        "pagina": "Kaizen Barbearia",
+        "page_id": "106966248547876",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106966248547876",
+        "ativos_total": 18,
+        "por_pais": {
+          "BR": 17,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 255
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1517699626359003",
+        "dias": 255
+      }
+    }
+  ],
+  "leitura": "Lojas lotadas (Moggr com 110,3 mil avaliações) e risco alto: a imprensa ligou apps de 'looksmax' a danos à saúde mental de adolescentes. Só 18+, sem nota de beleza e sem autoimagem negativa na copy.",
+  "fontes": [
+    {
+      "titulo": "trendapps: Umax",
+      "url": "https://trendapps.dev/app/ios/6471026798/"
+    },
+    {
+      "titulo": "Fortune: apps de looksmaxxing (2024)",
+      "url": "https://fortune.com/2024/07/01/looksmaxxing-apps-rate-teen-boys-faces-mental-health/"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio de visagismo em barbearia",
+      "url": "https://www.facebook.com/ads/library/?id=1745158129807173"
+    }
+  ]
+}

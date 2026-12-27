@@ -1,0 +1,94 @@
+{
+  "id": "Q27",
+  "ideia": "Agente que chega a um humano no SAC e monta o dossiê, com reembolso de delivery",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 1,
+      "motivo": "A partir de 28/12/2026, 95% das chamadas atendidas em menos de 3 minutos e negociação prévia obrigatória; o Klaimit tem só 5 avaliações"
+    },
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 2,
+      "motivo": "Atendimento é 12,8% das queixas de 1 estrela no Play BR; na Meta só advogados e vizinhos (até 212 dias), nenhum agente"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Atendimento é 8,9% das queixas de 1 estrela no Play MX; no Uber Eats, «es imposible hablar con un ser humano» teve 124 votos"
+    }
+  ],
+  "concorrente": {
+    "nome": "Pine AI",
+    "site": "https://www.19pine.ai/",
+    "sede": "EUA",
+    "o_que_vende": "Agente de IA que liga e negocia com empresas pelo usuário: cancela, contesta e pede reembolso",
+    "preco": "US$ 99,90 a 291,60 por mês (plano anual)",
+    "por_que_principal": "Prova o agente de voz: declara US$ 3 mi+ economizados. Sem página com anúncio ativo achada e preço alto para PT/ES",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1097866653312674",
+      "inicio": "2026-12-16",
+      "dias": 11,
+      "formato": "imagem",
+      "titulo": "Reclamación estimada",
+      "texto": "Reclamación recibida. Resolución: estimada. Su título cumple el requisito para optar a una plaza fija en el Estado.",
+      "cta": "Sign up",
+      "destino": "https://live.verticeoposiciones.com/optin-0-gace/",
+      "pais": "ES",
+      "pagina": "Vértice Oposiciones",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Klaimit",
+      "site": "https://apps.apple.com/es/app/id6776886075",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "AGF Advocacia",
+      "meta": {
+        "status": "ok",
+        "pagina": "AGF Advocacia",
+        "page_id": "289540490912573",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=289540490912573",
+        "ativos_total": 46,
+        "por_pais": {
+          "BR": 42,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 215
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1482107812940105",
+        "dias": 215
+      }
+    }
+  ],
+  "leitura": "Brecha: o consumidor reclama de robô no SAC e ninguém vende o agente do lado dele em PT/ES; no BR só advogados anunciam (até 212 dias). Risco: o consumidor.gov.br resolve 81,43% de graça, a voz de IA tem de se identificar e o concierge humano come a margem.",
+  "fontes": [
+    {
+      "titulo": "Pine AI: preços",
+      "url": "https://www.19pine.ai/pricing"
+    },
+    {
+      "titulo": "Lei Orgânica 1/2025 da Espanha (BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76"
+    },
+    {
+      "titulo": "Avaliação do Uber Eats no Play do México",
+      "url": "https://play.google.com/store/apps/details?id=com.ubercab.eats&hl=es&gl=MX&reviewId=0c1bddcd-73b4-4029-88a0-152baed2c1ba"
+    }
+  ]
+}

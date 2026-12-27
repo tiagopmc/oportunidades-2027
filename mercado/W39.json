@@ -1,0 +1,122 @@
+{
+  "id": "W39",
+  "ideia": "Coreano por vídeos curtos para fãs de K-drama",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Fandom grande e cursos anunciando há 248 dias; nenhum app de coreano por vídeos curtos anuncia."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Escolas de coreano anunciam (até 80 dias); nenhum app de vídeos curtos."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "O Norae só anuncia nos EUA e no Reino Unido; entra com a versão em espanhol."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 4,
+      "motivo": "O Norae só anuncia nos EUA e no Reino Unido; entra com a versão em espanhol."
+    }
+  ],
+  "concorrente": {
+    "nome": "Norae",
+    "o_que_vende": "App que transforma vídeos curtos em coreano em lições, para quem já passa o tempo rolando o feed.",
+    "por_que_principal": "É o anunciante que prova o formato: 57 anúncios, o mais antigo com 71 dias, nos EUA e no Reino Unido; nenhum nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Norae",
+      "page_id": "1277905842076481",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1277905842076481",
+      "ativos_total": 57,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "AR": 0,
+        "CO": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 51
+      },
+      "mais_antigo_dias": 71
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2206553963575659",
+      "inicio": "2026-10-17",
+      "dias": 71,
+      "formato": "imagem",
+      "titulo": "Learn Korean by scrolling",
+      "texto": "You're already scrolling. Might as well learn Korean while you do it. Norae turns short Korean videos into Korean you actually understand. Try it free.",
+      "cta": "Install now",
+      "destino": "https://play.google.com/store/apps/details?id=dev.tcfusion.norae",
+      "pais": "US",
+      "pagina": "Norae",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Korean aí vou eu",
+      "site": "https://koreanaivoueu.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Korean aí vou eu",
+        "page_id": "683651208156304",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=683651208156304",
+        "ativos_total": 53,
+        "por_pais": {
+          "BR": 50,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 261
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=26309059435444165",
+        "dias": 261
+      }
+    },
+    {
+      "nome": "Falou",
+      "meta": {
+        "status": "ok",
+        "pagina": "Falou",
+        "page_id": "2298003390458993",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2298003390458993",
+        "ativos_total": 195,
+        "por_pais": {
+          "BR": 134,
+          "MX": 127,
+          "ES": 127,
+          "PT": 117
+        },
+        "mais_antigo_dias": 423
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1495509318265626",
+        "dias": 423
+      }
+    }
+  ],
+  "leitura": "Sinal novo (71 dias) e risco decisivo de direito autoral dos clipes: sem licença, só conteúdo próprio, o que tira o uau. Lojas lotadas (79,4 mil avaliações). Site, sede e preço do Norae não verificados.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Norae",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1277905842076481"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Korean aí vou eu",
+      "url": "https://www.facebook.com/ads/library/?id=1278936780553722"
+    }
+  ]
+}

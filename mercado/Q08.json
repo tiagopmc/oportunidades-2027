@@ -1,0 +1,129 @@
+{
+  "id": "Q08",
+  "ideia": "Cancelador de assinaturas e contratos com vigia de teste grátis e de aumento",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Só o Povoa.me anuncia (12 dias); o Subee, com 8,2 mil avaliações no Play, não cancela por você; telecom tem 14,07% de cobrança para cancelar"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Nenhum dos 10 apps vistos na App Store ES cancela pelo usuário; baixa pelo canal de entrada obrigatória a partir de 28/12/2026"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 3,
+      "motivo": "Nenhum dos 9 apps vistos na App Store PT cancela pelo usuário; na Meta só 2 anúncios, nenhum do tema"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Telecom (Personal, a mais denunciada) cobra depois do pedido de baixa; a Feenko entrou há 17 dias por página de terceiro"
+    }
+  ],
+  "concorrente": {
+    "nome": "Feenko",
+    "site": "https://apps.apple.com/mx/app/feenko-cancel-subscription/id6747262759",
+    "sede": "Reino Unido",
+    "o_que_vende": "App que acha pagamentos recorrentes no extrato e ajuda a cancelar o que não se usa, com assessor de IA pago à parte",
+    "preco": "US$ 9,99 por semana (MXN 199 por semana no México)",
+    "por_que_principal": "Quem ocupa a mídia agora: anúncios de 197 dias nos 6 países, em inglês, e 479 anúncios que citam a marca no MX, quase todos pela página Sub Manager Gotyourback",
+    "meta": {
+      "status": "ok",
+      "pagina": "Feenko Smart App",
+      "page_id": "958412394014552",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=958412394014552",
+      "ativos_total": 17,
+      "por_pais": {
+        "BR": 0,
+        "ES": 5,
+        "PT": 9,
+        "AR": 11,
+        "MX": 13,
+        "US": 17
+      },
+      "mais_antigo_dias": 53
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1855410885874240",
+      "inicio": "2026-11-04",
+      "dias": 53,
+      "formato": "vídeo",
+      "titulo": "Still paying for subscriptions you forgot about?",
+      "texto": "Feenko finds every recurring payment automatically and helps you cancel what you don't need in a few taps. No customer service calls - the app does the digging so you know exactly where your money goes each month.",
+      "cta": "See details",
+      "destino": "https://get.watchsubs.app/go/meta",
+      "pais": "US",
+      "pagina": "Feenko Smart App",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Rocket Money",
+      "site": "https://www.rocketmoney.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Rocket Money",
+        "page_id": "633318986770616",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=633318986770616",
+        "ativos_total": 285,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 132
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1584736359858662",
+        "dias": 132
+      }
+    },
+    {
+      "nome": "Povoa.me",
+      "site": "https://povoa.me/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Povoa.me",
+        "page_id": "1518143774720183",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1518143774720183",
+        "ativos_total": 9,
+        "por_pais": {
+          "BR": 9,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 15
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1186131117277825",
+        "dias": 15
+      }
+    }
+  ],
+  "leitura": "Brecha: o BR ainda está quase vazio na Meta, mas a janela é estreita: Feenko, SubGuard e CancelMate entraram em MX, ES, AR e CO há 1 a 33 dias. Risco: o Play proíbe agente que age sozinho pela Acessibilidade e algumas empresas barram agentes de IA.",
+  "fontes": [
+    {
+      "titulo": "Feenko na App Store do México",
+      "url": "https://apps.apple.com/mx/app/feenko-cancel-subscription/id6747262759"
+    },
+    {
+      "titulo": "Volders: 3 mi de rescisões",
+      "url": "https://www.volders.de/"
+    },
+    {
+      "titulo": "Boletim consumidor.gov.br 2025",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/Biblioteca/boletins-1/boletim-consumidor-gov-br-2025-vfinal.pdf"
+    }
+  ]
+}

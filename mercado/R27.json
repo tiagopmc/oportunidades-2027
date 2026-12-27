@@ -1,0 +1,81 @@
+{
+  "id": "R27",
+  "ideia": "Coach financeiro com IA só por assinatura (México primeiro)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "Poucos concorrentes: Kebo com 335 avaliações e Ozzie no WhatsApp; 100% da receita da Cleo vem dos EUA"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 2,
+      "motivo": "Espanhol reaproveita a versão do MX; concorrência colombiana não checada"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não checado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Cleo",
+    "site": "https://meetcleo.com",
+    "sede": "Reino Unido",
+    "o_que_vende": "Assistente financeiro com IA para jovens nos EUA, com chat, voz e «roast» dos gastos; vende assinatura e adiantamento de salário",
+    "por_que_principal": "US$ 254,1 mi de receita em 2025 (Sacra, estimativa) e ARR de US$ 250 mi (declarado); 61,7% da receita vem do adiantamento de salário, que é crédito",
+    "meta": {
+      "status": "ok",
+      "pagina": "Cleo",
+      "page_id": "1027621033925129",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1027621033925129",
+      "ativos_total": 273,
+      "por_pais": {
+        "MX": 1,
+        "CO": 2,
+        "AR": 1,
+        "BR": 3,
+        "ES": 0,
+        "PT": 0,
+        "US": 115
+      },
+      "mais_antigo_dias": 228
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4292312401028476",
+      "inicio": "2026-05-13",
+      "dias": 228,
+      "formato": "dinâmico",
+      "titulo": "Join 7+ million people today!",
+      "texto": "⭐ ⭐ ⭐ ⭐ ⭐ We’re rated 4.6 stars on the App Store from 100K+ reviews. Check your eligibility faster than your phone dies at 1%.",
+      "cta": "Download",
+      "destino": "https://web.meetcleo.com/landing-page/ewa-completereg",
+      "pagina": "Cleo",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Kebo",
+      "site": "https://kebo.app",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Prova alta, mas sem o adiantamento de salário (61,7% da receita da Cleo) sobra só a assinatura. Poucos concorrentes no México; no BR, Pierre e Organizze ocupam. Risco: dados financeiros e crédito regulados. Preço da Cleo não verificado.",
+  "fontes": [
+    {
+      "titulo": "Sacra: receita estimada da Cleo",
+      "url": "https://sacra.com/c/cleo"
+    },
+    {
+      "titulo": "TNW: ARR declarado da Cleo",
+      "url": "https://thenextweb.com/news/cleo-launches-ai-money-coach-fix-spending-habits"
+    }
+  ]
+}

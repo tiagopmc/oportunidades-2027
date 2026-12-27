@@ -1,0 +1,142 @@
+{
+  "id": "Q12",
+  "ideia": "Check-up de continuidade digital do negócio (Instagram, WhatsApp, Google e domínio)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Instagram com 58.760 reclamações em 6 meses e 0% de resposta no Reclame Aqui; WhatsApp com 15.433; nenhum SaaS preventivo anuncia"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "O WhatsApp tem 9,7% de solução no Portal da Queixa; na Meta só Wati e WhatChimp vendendo a API oficial"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "A Mercately vende a API oficial contra bloqueio (124 dias) e um «recuperador» suspeito anuncia há 267 dias; ninguém vende prevenção"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Na Meta só provedores da API oficial (WhatChimp, Zernio, YCloud, até 49 dias) e um «recuperador» suspeito; nada preventivo"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 5,
+      "motivo": "Provedores da API oficial anunciam (Neurolinks, 170 dias, «WhatsApp bloqueado»); nenhum check-up de risco"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 6,
+      "motivo": "Provedores da API oficial anunciam (Mercately, 124 dias); nenhum check-up preventivo para micro negócio"
+    }
+  ],
+  "concorrente": {
+    "nome": "Meta Verified",
+    "site": "https://about.meta.com/technologies/meta-verified/",
+    "sede": "EUA",
+    "o_que_vende": "Assinatura da própria Meta com selo verificado, proteção contra falsificação e suporte para contas de Instagram e Facebook",
+    "preco": "US$ 11,99 a 499,99 por mês",
+    "por_que_principal": "É o concorrente oferecido pela dona das contas: vende selo, proteção e suporte por assinatura. Não há SaaS preventivo para micro negócio em PT/ES",
+    "meta": {
+      "status": "ok",
+      "pagina": "Meta for Business",
+      "page_id": "74100576336",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=74100576336",
+      "ativos_total": 13466,
+      "por_pais": {
+        "BR": 3770,
+        "PT": 3294,
+        "MX": 3896,
+        "ES": 3596,
+        "AR": 3526,
+        "CO": 3440,
+        "US": 2760
+      },
+      "mais_antigo_dias": 68
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=4688156404838477",
+      "inicio": "2026-10-20",
+      "dias": 68,
+      "formato": "carrossel",
+      "titulo": "Meta for Business",
+      "texto": "Build trust, save time and know what works with Meta One – the subscription designed to help you grow your business. Terms apply. Plans, benefits, features and availability vary. Cancel at any time.",
+      "cta": "Subscribe",
+      "destino": "https://www.fb.com/business/m/meta-one/business",
+      "pais": "PT",
+      "pagina": "Meta for Business",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Poli Digital",
+      "site": "https://poli.digital/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Poli Digital",
+        "page_id": "383029018788924",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=383029018788924",
+        "ativos_total": 61,
+        "por_pais": {
+          "BR": 43,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 334
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=2362466747537448",
+        "dias": 334
+      }
+    },
+    {
+      "nome": "Wati",
+      "site": "https://www.wati.io/",
+      "meta": {
+        "status": "ok",
+        "pagina": "WATI - WhatsApp Team Inbox",
+        "page_id": "100533854758063",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100533854758063",
+        "ativos_total": 117,
+        "por_pais": {
+          "BR": 0,
+          "MX": 3,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 53
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1820955352437818",
+        "dias": 53
+      }
+    }
+  ],
+  "leitura": "Brecha: ninguém vende o check-up preventivo; a mídia tem advogados, «recuperadores» suspeitos e provedores da API oficial (Poli Digital, 329 dias). Risco: «recuperamos sua conta» tende a ser reprovado, as APIs não mostram 2FA nem login e o Meta Verified concorre.",
+  "fontes": [
+    {
+      "titulo": "Meta Verified",
+      "url": "https://about.meta.com/technologies/meta-verified/"
+    },
+    {
+      "titulo": "Conta de WhatsApp banida no Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/mw-soft/conta-whatsapp-banida-por-uso-de-plataforma-nao-oficial-solicitacao-de-regularizacao-e-esclarecimentos_bcdgrIZio1BvD31N/"
+    },
+    {
+      "titulo": "Suporte de IA da Meta enganado para entregar contas (TechCrunch, 01/06/2026)",
+      "url": "https://techcrunch.com/2026/06/01/hackers-hijacked-instagram-accounts-by-tricking-meta-ai-support-chatbot-into-granting-access/"
+    }
+  ]
+}

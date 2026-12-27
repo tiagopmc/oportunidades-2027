@@ -1,0 +1,65 @@
+{
+  "id": "P17",
+  "ideia": "Micro-novela de marca com IA híbrida (rosto real, cenário por IA)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Mercado Ads e Dako lançaram 40 episódios (01/11/2026) e a Banijay fez 10+ títulos com o Kwai para 9 marcas: marcas já compram"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "20 mi de usuários/mês de micro-drama e downloads +170%; não há dado de oferta para marcas no México"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "O DramaBox prepara adaptações para a Colômbia; oferta local para marcas não mapeada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Banijay (Endemol Shine Brasil)",
+    "site": "https://www.banijay.com",
+    "o_que_vende": "Grupo de produção que faz micro-novelas para marcas no Brasil, em parceria com o Kwai",
+    "preco": "Sem preço público",
+    "por_que_principal": "Produz micro-novela de marca em escala no BR: 10+ títulos com o Kwai para 9 marcas (Señal, 17/03/2026); não há preço para marca média",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Kwai",
+      "site": "https://www.kwai.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Mercado Ads",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Marcas já encomendam (Dako, 40 episódios; cota da Globo até R$ 2,3 mi), mas não há preço público para marca média e o retorno não é medido. Série feita só com IA traz risco de imagem: a da Skechers foi ridicularizada.",
+  "fontes": [
+    {
+      "titulo": "Mercado Ads e Dako lançam micro-drama",
+      "url": "https://marcaspelomundo.com.br/anunciantes/mercado-ads-e-dako-lancam-microdrama-que-conecta-entretenimento-e-comercio-digital/"
+    },
+    {
+      "titulo": "Señal sobre a Banijay e os micro-dramas no Brasil",
+      "url": "https://senalnews.com/en/content/banijay-americas-expands-microdrama-push-in-brazil/amp"
+    },
+    {
+      "titulo": "Sprites.ai sobre micro-drama de marca",
+      "url": "https://www.sprites.ai/microdrama/how-to-make-money"
+    }
+  ]
+}

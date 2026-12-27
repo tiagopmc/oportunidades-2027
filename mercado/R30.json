@@ -1,0 +1,101 @@
+{
+  "id": "R30",
+  "ideia": "Comedouro com câmera e IA que identifica aves",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Nenhum app Bird Buddy no Play BR; só o Birdfy e apps de canto de pássaros"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Não verificado; a cunha seria app treinado em espécies mexicanas"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Extensão natural em espanhol; não verificado nesta rodada"
+    }
+  ],
+  "concorrente": {
+    "nome": "Bird Buddy",
+    "site": "https://mybirdbuddy.com",
+    "sede": "EUA",
+    "o_que_vende": "Comedouro com câmera que fotografa as aves e identifica a espécie por IA (e pelo canto no Birdbuddy 2)",
+    "preco": "Birdbuddy 2 US$ 199; 2 Mini US$ 129",
+    "por_que_principal": "350 mil comedouros vendidos desde 2022 (declarado) e ~US$ 10 mi em crowdfunding; lança modelos novos com pré-venda esgotada",
+    "meta": {
+      "status": "ok",
+      "pagina": "Birdbuddy",
+      "page_id": "100118105129161",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100118105129161",
+      "ativos_total": 67,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "CO": 0,
+        "ES": 0,
+        "PT": 0,
+        "US": 65
+      },
+      "mais_antigo_dias": 22
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2675980182873984",
+      "inicio": "2026-12-05",
+      "dias": 22,
+      "formato": "imagem",
+      "titulo": "Birdbuddy Nook $59 · Solar $79",
+      "texto": "Not a typo: Birdbuddy Nook is $59 right now, 65% off its $169 launch price. A bird feeder with a 2K HDR camera and lifetime AI species ID. Nook Solar, which you never have to charge, is $79.",
+      "cta": "Shop now",
+      "destino": "https://www.mybirdbuddy.com/go/nook-59-solar-79-gsoq/product/birdbuddy-nook-b/",
+      "pais": "US",
+      "pagina": "Birdbuddy",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Birdfy",
+      "site": "https://www.birdfy.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Birdfy",
+        "page_id": "111056708194535",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111056708194535",
+        "ativos_total": 412,
+        "por_pais": {
+          "BR": 1,
+          "MX": 0,
+          "ES": 33,
+          "PT": 0
+        },
+        "mais_antigo_dias": 102
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1661287385605592",
+        "dias": 102
+      }
+    }
+  ],
+  "leitura": "Demonstração forte, mas é hardware Wi-Fi importado: logística, imposto, garantia e homologação na Anatel. O Birdfy, líder global, já está na loja BR. Risco: encaixe baixo para operação enxuta. Anúncios não checados.",
+  "fontes": [
+    {
+      "titulo": "Yahoo: Bird Buddy e comedouros inteligentes",
+      "url": "https://www.yahoo.com/news/smart-bird-feeders-gain-popularity-051416972.html"
+    },
+    {
+      "titulo": "TechCrunch: crowdfunding e rodada da Bird Buddy",
+      "url": "https://techcrunch.com/2021/12/09/bird-buddy-smart-bird-feeder-funding/"
+    },
+    {
+      "titulo": "Google Play BR: busca «comedouro de pássaros com câmera»",
+      "url": "https://play.google.com/store/search?q=comedouro%20de%20p%C3%A1ssaros%20com%20c%C3%A2mera&c=apps&hl=pt_BR&gl=BR"
+    }
+  ]
+}

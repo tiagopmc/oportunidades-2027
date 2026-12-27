@@ -1,0 +1,127 @@
+{
+  "id": "W42",
+  "ideia": "Azulejo ou talavera feito da foto, com prévia por IA",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "A talavera é ícone local e 'talavera personalizada' tem só 1 anúncio; ninguém vende a foto em talavera."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 2,
+      "motivo": "Zero anúncios de azulejo ou cerâmica personalizada na Argentina."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Zero anúncios de azulejo ou cerâmica personalizada na Colômbia."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "Só 2 lojas, com 10 e 11 dias, vendem o azulejo da foto; nenhuma durável."
+    }
+  ],
+  "concorrente": {
+    "nome": "Where It Happened",
+    "site": "https://whereithappened.nl",
+    "sede": "Holanda",
+    "o_que_vende": "Azulejo de Delft feito da foto do cliente (pet, casa, casal), com o desenho mostrado antes da compra.",
+    "por_que_principal": "Prova o modelo na Meta: 75 anúncios, um de 152 dias, e 3,04 mi de alcance na UE (Holanda e Bélgica); nenhum nos países-alvo.",
+    "meta": {
+      "status": "ok",
+      "pagina": "Where It Happened NL",
+      "page_id": "102074358583917",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102074358583917",
+      "ativos_total": 72,
+      "por_pais": {
+        "MX": 0,
+        "AR": 0,
+        "CO": 0,
+        "ES": 0,
+        "BR": 0,
+        "PT": 0,
+        "US": 0
+      },
+      "mais_antigo_dias": 152
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=971473869240641",
+      "inicio": "2026-07-28",
+      "dias": 152,
+      "formato": "dinâmico",
+      "titulo": "Jouw stad, straat voor straat",
+      "cta": "Shop now",
+      "destino": "https://whereithappened.nl/product/stadskaart-tegeltje/",
+      "pagina": "Where It Happened NL",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Azulejo.art",
+      "site": "https://azulejo.art",
+      "meta": {
+        "status": "ok",
+        "pagina": "Azulejo.art",
+        "page_id": "959848217211858",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=959848217211858",
+        "ativos_total": 9,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 3
+        },
+        "mais_antigo_dias": 235
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=737970502738751",
+        "dias": 235
+      }
+    },
+    {
+      "nome": "Indigo & Ivory",
+      "site": "https://indigo-ivory.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Indigo & Ivory",
+        "page_id": "989104240961513",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=989104240961513",
+        "ativos_total": 5,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 101
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=939871425308778",
+        "dias": 101
+      }
+    }
+  ],
+  "leitura": "No Brasil e em Portugal já há vendedores locais de 97 a 99 dias; por isso a entrada é pela talavera na América hispânica. Depende de parceiro de produção; quebra e frete. A Indigo & Ivory usa 'ferramenta de IA' e cobra desde £ 19,99. Preço do líder não coletado.",
+  "fontes": [
+    {
+      "titulo": "Biblioteca de Anúncios: Where It Happened NL",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102074358583917"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do Azulejo.art",
+      "url": "https://www.facebook.com/ads/library/?id=1635667468095518"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: Indigo & Ivory",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=989104240961513"
+    }
+  ]
+}

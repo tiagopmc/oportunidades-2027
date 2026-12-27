@@ -1,0 +1,97 @@
+{
+  "id": "Q09",
+  "ideia": "Vigia do Perfil da Empresa no Google contra suspensão e golpe do falso parceiro",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Google responde 0% das reclamações no Reclame Aqui e o golpe do falso parceiro acaba em protesto; na Meta só agências e lojas"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 2,
+      "motivo": "Portal da Queixa com 10,4% de solução; na Meta só agências e cursos citando o Perfil da Empresa"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 3,
+      "motivo": "Meta quase vazia: 3 anúncios de «Perfil de Empresa en Google», só de agências de SEO; a Localo não anuncia aqui"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 4,
+      "motivo": "A Localo tem interface em espanhol, sem foco em suspensão, e 0 anúncios na ES; na Meta só agências"
+    }
+  ],
+  "concorrente": {
+    "nome": "Localo",
+    "site": "https://localo.com/",
+    "sede": "Polônia",
+    "o_que_vende": "SaaS de SEO local para o Perfil da Empresa no Google, com auditoria do perfil e da concorrência",
+    "preco": "US$ 39 a 49 por mês por negócio",
+    "por_que_principal": "SaaS mais próximo e com mídia: 338 anúncios ativos, só na Polônia e na Alemanha. Tem interface em PT/ES, mas não foca em suspensão nem anuncia nos 6 países",
+    "meta": {
+      "status": "ok",
+      "pagina": "Localo",
+      "page_id": "106124187925321",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106124187925321",
+      "ativos_total": 343,
+      "por_pais": {
+        "BR": 0,
+        "PT": 0,
+        "MX": 0,
+        "ES": 0,
+        "US": 64
+      },
+      "mais_antigo_dias": 80
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=965988043223981",
+      "inicio": "2026-10-08",
+      "dias": 80,
+      "formato": "vídeo",
+      "titulo": "Zobacz luki w wizytówkach klientów",
+      "texto": "Ręczny audyt wizytówki to godzina klikania po profilu klienta i po konkurencji. Razy każdy klient. Co miesiąc. W Localo audyt robi się sam: co 7 dni każda wizytówka klienta jest sprawdzana w 17 analizach i porównywana…",
+      "cta": "See details",
+      "destino": "https://localo.com/pl/funkcje/audyt-wizytowki-google",
+      "pagina": "Localo",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "Sterling Sky",
+      "site": "https://www.sterlingsky.ca/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Whitespark",
+      "site": "https://whitespark.ca/",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Brecha: no BR, em PT e na ES ninguém vende vigilância contra suspensão; quem cobra o resgate são consultorias do Canadá (US$ 599 a 800 por caso). Risco: a API do Perfil exige aprovação, ninguém garante a reinstalação e «recuperamos seu perfil» tende a ser reprovado.",
+  "fontes": [
+    {
+      "titulo": "Sterling Sky: resgate de perfil suspenso",
+      "url": "https://www.sterlingsky.ca/google-business-profile-suspension-help/"
+    },
+    {
+      "titulo": "Whitespark: reinstatement do perfil",
+      "url": "https://whitespark.ca/gbp-reinstatement-service/"
+    },
+    {
+      "titulo": "Localo: preços",
+      "url": "https://localo.com/pricing"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "Q04",
+  "ideia": "Remoção de dados pessoais e do CPF exposto em sites de consulta",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "A Incogni não atende o BR; lojas sem app de remoção; consulta de CPF de terceiros vendida a R$ 16,90 e 93.534 queixas de consulta de CPF em 2025"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "A Incogni não atende o MX; Meta e lojas vazias para remoção; os direitos ARCO dão a base legal do pedido"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "A Incogni cobre a UE, mas os líderes têm 0 anúncios na ES; a LOPDGDD aceita representante voluntário"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Meta sem quem venda remoção (só um app de busca reversa, com 22 dias); serve a mesma versão em espanhol"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 5,
+      "motivo": "Meta sem quem venda remoção de dados; serve a mesma versão em espanhol do México"
+    }
+  ],
+  "concorrente": {
+    "nome": "Incogni",
+    "site": "https://incogni.com/",
+    "sede": "EUA (Incogni Inc., Califórnia)",
+    "o_que_vende": "Envia e reenvia pedidos de remoção de dados a corretoras e sites de busca de pessoas, por assinatura",
+    "preco": "A partir de US$ 7,19/mês no plano anual",
+    "por_que_principal": "Líder que prova o modelo: declara 800M+ remoções em 420+ corretoras, mas não atende BR nem MX e tem 0 anúncios nos 6 países medidos (17 ativos no mundo)",
+    "meta": {
+      "status": "ok",
+      "pagina": "Incogni",
+      "page_id": "107563758421726",
+      "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107563758421726",
+      "ativos_total": 9,
+      "por_pais": {
+        "BR": 0,
+        "MX": 0,
+        "ES": 0,
+        "AR": 0,
+        "CO": 0,
+        "PT": 0,
+        "US": 3
+      },
+      "mais_antigo_dias": 17
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=2754029508346277",
+      "inicio": "2026-12-10",
+      "dias": 17,
+      "formato": "dinâmico",
+      "titulo": "Make the next scam caller guess",
+      "texto": "A tip I share with every friend: if a caller knows your name and address before you say hello, it may have come from a people-search site. Incogni sends removal requests to those sites, so you're a harder target. And…",
+      "cta": "Shop now",
+      "destino": "https://incogni.com/lp/scam-calls",
+      "pais": "US",
+      "pagina": "Incogni",
+      "referencia_do_tema": false
+    }
+  },
+  "outros": [
+    {
+      "nome": "DeleteMe",
+      "site": "https://joindeleteme.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "DeleteMe - remove your online personal info",
+        "page_id": "102790234987712",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102790234987712",
+        "ativos_total": 46,
+        "por_pais": {
+          "BR": 0,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 100
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1603520654540878",
+        "dias": 100
+      }
+    },
+    {
+      "nome": "Caso Megavazamento de Dados (ação coletiva)",
+      "site": "https://casomegavazamento.com/",
+      "meta": {
+        "status": "ok",
+        "pagina": "Caso Megavazamento de Dados",
+        "page_id": "795627340311909",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=795627340311909",
+        "ativos_total": 36,
+        "por_pais": {
+          "BR": 27,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 144
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1080532707745257",
+        "dias": 144
+      }
+    }
+  ],
+  "leitura": "Brecha: mídia e lojas vazias no BR e no MX, e Incogni, DeleteMe, Optery e Aura não anunciam em nenhum dos 6 países; no BR só aparece uma ação coletiva de megavazamento. Risco: os birôs têm base legal para manter dados, então a eliminação não alcança tudo.",
+  "fontes": [
+    {
+      "titulo": "Incogni: 800M+ remoções e países atendidos",
+      "url": "https://incogni.com/"
+    },
+    {
+      "titulo": "DeleteMe: 141M+ remoções",
+      "url": "https://joindeleteme.com/"
+    },
+    {
+      "titulo": "LGPD (Lei 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+  ]
+}

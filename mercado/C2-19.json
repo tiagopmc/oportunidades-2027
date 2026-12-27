@@ -1,0 +1,83 @@
+{
+  "id": "C2-19",
+  "ideia": "Canais localizados para criadores PT-ES/EN (voz clonada + revisão nativa)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "Origem dos criadores: num caso relatado, a dublagem caiu de R$ 60 mil para R$ 15 mil e rendeu +R$ 240 mil/ano a um canal"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "Público em espanhol, a 'maior audiência' para o conteúdo brasileiro segundo as notas; maior país hispânico"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Mesma audiência em espanhol; o auto-dub grátis do YouTube faz da revisão nativa o diferencial"
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Mesma audiência em espanhol; revisão nativa com variantes locais como diferencial (hipótese)"
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 5,
+      "motivo": "Espanhol da Espanha, com revisão nativa própria; só há evidência no sentido PT→ES, não no inverso"
+    },
+    {
+      "cc": "US",
+      "pais": "Estados Unidos (hispânicos)",
+      "prioridade": 6,
+      "motivo": "Hispânicos nos EUA e RPM maior: o YouTube paga 'cinco vezes mais por visualização' lá, segundo o caso relatado"
+    }
+  ],
+  "concorrente": {
+    "nome": "AIR Media-Tech",
+    "site": "https://air.io/pt/youtube-translation-labs",
+    "o_que_vende": "Serviço de tradução e dublagem de canais do YouTube para outras línguas, com página em português",
+    "preco": "Sem preço público",
+    "por_que_principal": "Maior oferta já vendida em português nas notas: diz ter dublado 'mais de 400 canais' numa rede de '3K+' canais, disputando o mesmo criador",
+    "meta": {
+      "status": "sem_pagina"
+    }
+  },
+  "outros": [
+    {
+      "nome": "Curta Hub",
+      "site": "https://www.curtahub.com",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    },
+    {
+      "nome": "Linguana",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "O auto-dub do YouTube, grátis e com PT e ES desde 04/02/2026, rebaixa a dublagem simples; o espaço é operar o canal com voz clonada e revisão nativa, por % da receita, para criadores grandes. Só funciona com canal já monetizado.",
+  "fontes": [
+    {
+      "titulo": "Forbes Brasil sobre dublagem com IA no YouTube",
+      "url": "https://forbes.com.br/forbes-tech/2025/02/inteligencia-artificial-impulsiona-monetizacao-de-criadores-de-conteudo-no-youtube/"
+    },
+    {
+      "titulo": "Tubefilter sobre a Linguana",
+      "url": "https://www.tubefilter.com/2025/12/11/linguana-creators-localized-channels-ai-clone-voices/amp/"
+    },
+    {
+      "titulo": "YouTube: auto-dub para todos",
+      "url": "https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "W07",
+  "ideia": "Coloração pessoal por selfie com look do dia na sua paleta",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 1,
+      "motivo": "A Dressika é fraca no México (801 avaliações); na Meta, o lakilaki.app anuncia há até 45 dias e o resto são salões."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 2,
+      "motivo": "Dressika com 449 avaliações na Espanha; o lakilaki.app tem 16 anúncios, nenhum com 60+ dias."
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "Frase com 710 anúncios, a maioria de serviços; vendedores digitais com no máximo 25 dias (lakilaki.app, Análisis de Color)."
+    },
+    {
+      "cc": "AR",
+      "pais": "Argentina",
+      "prioridade": 4,
+      "motivo": "Frase com 430 anúncios; vendedores de análise de cor com 54 a 61 dias e nenhum app forte."
+    }
+  ],
+  "concorrente": {
+    "nome": "Dressika (Colorimetria Coloração Pessoal)",
+    "site": "https://apps.apple.com/br/app/id1536745174",
+    "sede": "Espanha (Standy Soft)",
+    "o_que_vende": "App de coloração pessoal por selfie, em português e espanhol, com análise avulsa e assinatura.",
+    "preco": "R$ 19,90/semana ou R$ 64,90/ano no Brasil; análise avulsa de R$ 22 a 169,90",
+    "por_que_principal": "Domina as lojas em PT e ES: 46,1 mil avaliações e 5 mi+ de instalações no Google Play e 8.711 avaliações no iOS do Brasil. Sem anúncios achados na Meta com o nome dela.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=766565245695354",
+      "inicio": "2025-06-03",
+      "dias": 572,
+      "formato": "vídeo",
+      "texto": "¿Sos profesional del color… y querés llevar tus servicios a otro nivel? 🌈 Asesorá con herramientas que elevan tu servicio y hacen brillar a cada persona. Especificaciones: Contiene: 🔸Una tela de Escala de contraste…",
+      "cta": "Visit Instagram profile",
+      "destino": "http://instagram.com/raizcolorm",
+      "pais": "MX",
+      "pagina": "Raiz Color",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "lakilaki.app",
+      "site": "https://lakilaki.app",
+      "meta": {
+        "status": "ok",
+        "pagina": "lakilaki.app",
+        "page_id": "544249138773790",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=544249138773790",
+        "ativos_total": 216,
+        "por_pais": {
+          "BR": 0,
+          "MX": 155,
+          "ES": 160,
+          "PT": 143
+        },
+        "mais_antigo_dias": 45
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1772201840562802",
+        "dias": 45
+      }
+    },
+    {
+      "nome": "Análisis de Color",
+      "site": "https://tucolorimetria.com",
+      "meta": {
+        "status": "ok",
+        "pagina": "Análisis de Color",
+        "page_id": "272860739251527",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=272860739251527",
+        "ativos_total": 34,
+        "por_pais": {
+          "BR": 0,
+          "MX": 8,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 54
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1141081052007035",
+        "dias": 54
+      }
+    }
+  ],
+  "leitura": "A disposição a pagar existe (a Glamour fez US$ 152.940 em 12 meses só com Meta, na Turquia), mas a receita dela caiu 83% desde maio: o laudo esfria. A brecha é de anúncio e de execução na América hispânica; o Brasil está lotado.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: Glamour",
+      "url": "https://trustmrr.com/startup/glamour.md"
+    },
+    {
+      "titulo": "App Store Brasil: Colorimetria Coloração Pessoal",
+      "url": "https://apps.apple.com/br/app/id1536745174"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: 'colorimetría' na Espanha",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=colorimetr%C3%ADa&search_type=keyword_exact_phrase&media_type=all"
+    }
+  ]
+}

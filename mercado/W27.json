@@ -1,0 +1,110 @@
+{
+  "id": "W27",
+  "ideia": "Slides com IA dentro do Google Slides e do PowerPoint",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O líder não anuncia; a Teachy vende slides com IA no Brasil há 249 dias, mas para professores."
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O HIX.AI anuncia diapositivas com IA há 66 dias; só 4 anúncios na frase exata."
+    },
+    {
+      "cc": "ES",
+      "pais": "Espanha",
+      "prioridade": 3,
+      "motivo": "HIX.AI e Adobe Acrobat ocupam os poucos anúncios de 'presentaciones con IA'."
+    }
+  ],
+  "concorrente": {
+    "nome": "MagicSlides",
+    "site": "https://www.magicslides.app",
+    "sede": "Índia",
+    "o_que_vende": "Gera apresentações prontas por IA a partir de um tema, dentro do Google Slides e do PowerPoint, em 136+ idiomas.",
+    "preco": "US$ 8, 16 e 29/mês",
+    "por_que_principal": "É o líder com receita verificada: MRR de US$ 8.808 e US$ 741.126 acumulados pela Stripe, vendendo por YouTube e SEO (declarado); sem página achada na Meta.",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1296092802484312",
+      "inicio": "2026-04-22",
+      "dias": 249,
+      "formato": "vídeo",
+      "titulo": "Crie slides melhores, viva com mais tempo.",
+      "texto": "Crie slides instantâneos agora! A Teachy é uma plataforma 100% gratuita criada por professores para professores.",
+      "cta": "Sign up",
+      "destino": "http://teachy.com.br/professores",
+      "pais": "BR",
+      "pagina": "Teachy",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "Teachy",
+      "site": "https://teachy.com.br",
+      "meta": {
+        "status": "ok",
+        "pagina": "Teachy",
+        "page_id": "104783335825869",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104783335825869",
+        "ativos_total": 31,
+        "por_pais": {
+          "BR": 26,
+          "MX": 0,
+          "ES": 0,
+          "PT": 0
+        },
+        "mais_antigo_dias": 249
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1296092802484312",
+        "dias": 249
+      }
+    },
+    {
+      "nome": "HIX.AI",
+      "site": "https://hix.ai",
+      "meta": {
+        "status": "ok",
+        "pagina": "HIX.AI",
+        "page_id": "1253680571153229",
+        "pagina_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1253680571153229",
+        "ativos_total": 19,
+        "por_pais": {
+          "BR": 0,
+          "MX": 1,
+          "ES": 1,
+          "PT": 13
+        },
+        "mais_antigo_dias": 66
+      },
+      "anuncio_modelo": {
+        "link": "https://www.facebook.com/ads/library/?id=1472665961431439",
+        "dias": 66
+      }
+    }
+  ],
+  "leitura": "Espaço ocupado: o líder já fala 136 idiomas, a mídia tem Teachy e HIX.AI, e o Google e a Microsoft embutem a função de graça no Gemini e no Copilot. A brecha é pequena.",
+  "fontes": [
+    {
+      "titulo": "TrustMRR: MagicSlides",
+      "url": "https://trustmrr.com/startup/magicslides-app"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio da Teachy",
+      "url": "https://www.facebook.com/ads/library/?id=1296092802484312"
+    },
+    {
+      "titulo": "Biblioteca de Anúncios: anúncio do HIX.AI",
+      "url": "https://www.facebook.com/ads/library/?id=1472665961431439"
+    }
+  ]
+}

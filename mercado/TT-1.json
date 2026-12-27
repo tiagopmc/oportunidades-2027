@@ -1,0 +1,76 @@
+{
+  "id": "TT-1",
+  "ideia": "App bíblico infantil em PT/ES (leitura e oração com voz e jogo, vendido aos pais)",
+  "coletado_em": "2026-12-27",
+  "paises_expandir": [
+    {
+      "cc": "BR",
+      "pais": "Brasil",
+      "prioridade": 1,
+      "motivo": "O Hallow tem o BR como 2ª loja (41,3 mil avaliações): há público cristão que paga app de fé em português"
+    },
+    {
+      "cc": "MX",
+      "pais": "México",
+      "prioridade": 2,
+      "motivo": "O Bible Chat fatura no Android do MX (#74): o público cristão hispânico paga app de fé com IA"
+    },
+    {
+      "cc": "CO",
+      "pais": "Colômbia",
+      "prioridade": 3,
+      "motivo": "O Bible Chat é #66 no Android da CO, o melhor rank entre os países medidos"
+    },
+    {
+      "cc": "PT",
+      "pais": "Portugal",
+      "prioridade": 4,
+      "motivo": "Mesma língua do BR; mercado não pesquisado nas notas"
+    }
+  ],
+  "concorrente": {
+    "nome": "Little Ayah",
+    "o_que_vende": "App infantil de Alcorão que ensina leitura e oração à criança com voz e jogo, vendido aos pais",
+    "preco": "App pago; preço não observado",
+    "por_que_principal": "Vizinho que prova o formato em outra religião: app infantil de Alcorão com 53% de intenção nos comentários do TikTok. Nenhum app bíblico infantil pago em PT/ES foi pesquisado",
+    "meta": {
+      "status": "sem_pagina"
+    },
+    "anuncio_modelo": {
+      "link": "https://www.facebook.com/ads/library/?id=1704811991281960",
+      "inicio": "2026-11-08",
+      "dias": 49,
+      "formato": "imagem",
+      "titulo": "instagram.com",
+      "texto": "📖✨ Aprender a Bíblia pode ser divertido, leve e cheio de momentos especiais em família! O Passa ou Repassa Bíblico Kids foi criado para aproximar as crianças da Palavra de Deus através da brincadeira. 💛 São 100…",
+      "cta": "Visit Instagram profile",
+      "destino": "https://instagram.com/sementes_de_fe_para_filhos",
+      "pais": "BR",
+      "pagina": "Lar Doce Lar Josi&Bruno",
+      "referencia_do_tema": true
+    }
+  },
+  "outros": [
+    {
+      "nome": "nissali",
+      "meta": {
+        "status": "sem_pagina"
+      }
+    }
+  ],
+  "leitura": "Intenção alta, mas indireta: vem de apps islâmicos em inglês e francês. Em PT e ES há apps de Bíblia grátis, e a categoria encosta no app de fé já estudado. A Meta proíbe anúncio que pergunte a religião da pessoa.",
+  "fontes": [
+    {
+      "titulo": "Vídeo do Little Ayah no TikTok",
+      "url": "https://www.tiktok.com/@little.ayah5/video/7701882978879819038"
+    },
+    {
+      "titulo": "Vídeo do nissali no TikTok",
+      "url": "https://www.tiktok.com/@nissali.app/video/7706613356991499552"
+    },
+    {
+      "titulo": "Hallow na App Store do Brasil",
+      "url": "https://apps.apple.com/br/app/id1405323394"
+    }
+  ]
+}
